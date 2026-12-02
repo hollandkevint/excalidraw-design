@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "type": "flowchart",
+  "claim": "The policy check sends each request to approval or rejection.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "request",
+      "type": "rect",
+      "x": 0,
+      "y": 132,
+      "width": 150,
+      "height": 61,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "Request"
+    },
+    {
+      "id": "policy",
+      "type": "diamond",
+      "x": 199,
+      "y": 113,
+      "width": 200,
+      "height": 98,
+      "label": "Policy check",
+      "role": "accent"
+    },
+    {
+      "id": "approve",
+      "type": "rect",
+      "x": 522,
+      "y": 49,
+      "width": 153,
+      "height": 61,
+      "role": "success",
+      "fill": "surface",
+      "label": "Approve"
+    },
+    {
+      "id": "reject",
+      "type": "rect",
+      "x": 522,
+      "y": 214,
+      "width": 153,
+      "height": 61,
+      "role": "danger",
+      "fill": "surface",
+      "label": "Reject"
+    },
+    {
+      "id": "to-policy",
+      "type": "arrow",
+      "points": [
+        [
+          150,
+          162
+        ],
+        [
+          199,
+          162
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "yes",
+      "type": "arrow",
+      "points": [
+        [
+          399,
+          162
+        ],
+        [
+          456,
+          162
+        ],
+        [
+          456,
+          79
+        ],
+        [
+          522,
+          79
+        ]
+      ],
+      "role": "success"
+    },
+    {
+      "id": "no",
+      "type": "arrow",
+      "points": [
+        [
+          399,
+          162
+        ],
+        [
+          456,
+          162
+        ],
+        [
+          456,
+          244
+        ],
+        [
+          522,
+          244
+        ]
+      ],
+      "role": "danger"
+    },
+    {
+      "id": "yes-label",
+      "type": "text",
+      "x": 472,
+      "y": 54,
+      "width": 45,
+      "height": 22,
+      "text": "Pass",
+      "align": "left",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "no-label",
+      "type": "text",
+      "x": 472,
+      "y": 219,
+      "width": 45,
+      "height": 22,
+      "text": "Fail",
+      "align": "left",
+      "fontSize": 14,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-flowchart.html",
+    "title": "Diagram Design — flowchart example"
+  }
+}

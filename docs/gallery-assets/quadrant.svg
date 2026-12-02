@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="700" height="465" viewBox="0 0 700 465">
+<title id="claim">Option B combines higher impact with lower effort.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Option B combines higher impact with lower effort.</tspan></text>
+<polyline points="142,265 628,265" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="382,112 382,409" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" xml:space="preserve"><tspan x="137" y="424">Lower impact</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" xml:space="preserve"><tspan x="626" y="424">Higher impact</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" xml:space="preserve"><tspan x="32" y="129">Lower effort</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" xml:space="preserve"><tspan x="32" y="397">Higher effort</tspan></text>
+<ellipse cx="242" cy="202" rx="30" ry="20" fill="#edf2f6" stroke="#4f5d70" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="242" y="208.375">A</tspan></text>
+<ellipse cx="531" cy="202" rx="30" ry="20" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="531" y="208.375">B</tspan></text>
+<ellipse cx="242" cy="352" rx="30" ry="20" fill="#edf2f6" stroke="#4f5d70" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="242" y="358.375">C</tspan></text>
+<ellipse cx="531" cy="352" rx="30" ry="20" fill="#edf2f6" stroke="#4f5d70" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="531" y="358.375">D</tspan></text>
+</svg>

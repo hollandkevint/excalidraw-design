@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1084" height="259" viewBox="0 0 1084 259">
+<title id="claim">The program moves through discovery, pilot, rollout, and measurement over time.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The program moves through discovery, pilot, rollout, and measurement over time.</tspan></text>
+<polyline points="32,148 752,148" fill="transparent" stroke="#bfcbd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="122" cy="148" rx="70" ry="36" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="122" y="154.375">Discovery</tspan></text>
+<ellipse cx="307" cy="148" rx="55" ry="36" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="307" y="154.375">Pilot</tspan></text>
+<ellipse cx="507" cy="148" rx="55" ry="36" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="507" y="154.375">Rollout</tspan></text>
+<ellipse cx="707" cy="148" rx="55" ry="36" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="707" y="154.375">Measure</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="107" y="216">Q1</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="307" y="216">Q2</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="507" y="216">Q3</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="707" y="216">Q4</tspan></text>
+</svg>

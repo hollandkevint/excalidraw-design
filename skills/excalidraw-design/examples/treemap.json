@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "type": "treemap",
+  "claim": "Core platform work takes the largest share of the portfolio.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "core",
+      "type": "rect",
+      "x": 21,
+      "y": 28,
+      "width": 370,
+      "height": 270,
+      "role": "accent",
+      "fill": "accent-tint",
+      "label": "Core platform"
+    },
+    {
+      "id": "growth",
+      "type": "rect",
+      "x": 391,
+      "y": 28,
+      "width": 246,
+      "height": 143,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "Growth"
+    },
+    {
+      "id": "ops",
+      "type": "rect",
+      "x": 391,
+      "y": 171,
+      "width": 140,
+      "height": 127,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "Operations"
+    },
+    {
+      "id": "research",
+      "type": "rect",
+      "x": 531,
+      "y": 171,
+      "width": 106,
+      "height": 127,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "Research"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-treemap.html",
+    "title": "Diagram Design — Treemap example"
+  }
+}

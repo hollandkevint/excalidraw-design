@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "type": "loop",
+  "claim": "Learning from live usage feeds the next build cycle and compounds improvement.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "observe",
+      "type": "roundRect",
+      "x": 350,
+      "y": 80,
+      "width": 200,
+      "height": 58,
+      "label": "Observe",
+      "role": "surface"
+    },
+    {
+      "id": "learn",
+      "type": "roundRect",
+      "x": 580,
+      "y": 220,
+      "width": 200,
+      "height": 58,
+      "label": "Learn",
+      "role": "accent"
+    },
+    {
+      "id": "build",
+      "type": "roundRect",
+      "x": 350,
+      "y": 360,
+      "width": 200,
+      "height": 58,
+      "label": "Build",
+      "role": "surface"
+    },
+    {
+      "id": "measure",
+      "type": "roundRect",
+      "x": 120,
+      "y": 220,
+      "width": 200,
+      "height": 58,
+      "label": "Measure",
+      "role": "surface"
+    },
+    {
+      "id": "l12",
+      "type": "arrow",
+      "points": [
+        [
+          550,
+          110
+        ],
+        [
+          680,
+          220
+        ]
+      ],
+      "from": "observe",
+      "to": "learn",
+      "role": "muted"
+    },
+    {
+      "id": "l23",
+      "type": "arrow",
+      "points": [
+        [
+          680,
+          278
+        ],
+        [
+          550,
+          390
+        ]
+      ],
+      "from": "learn",
+      "to": "build",
+      "role": "muted"
+    },
+    {
+      "id": "l34",
+      "type": "arrow",
+      "points": [
+        [
+          350,
+          390
+        ],
+        [
+          220,
+          278
+        ]
+      ],
+      "from": "build",
+      "to": "measure",
+      "role": "muted"
+    },
+    {
+      "id": "l41",
+      "type": "arrow",
+      "points": [
+        [
+          220,
+          220
+        ],
+        [
+          350,
+          110
+        ]
+      ],
+      "from": "measure",
+      "to": "observe",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-loop.html",
+    "title": "Diagram Design — loop example"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "type": "deployment",
+  "claim": "The web service runs in a public edge zone while data stays in a private zone.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "edge",
+      "type": "rect",
+      "x": 70,
+      "y": 100,
+      "width": 300,
+      "height": 280,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "edge-label",
+      "type": "text",
+      "x": 90,
+      "y": 115,
+      "width": 160,
+      "height": 24,
+      "text": "Public edge",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "web",
+      "type": "roundRect",
+      "x": 120,
+      "y": 190,
+      "width": 200,
+      "height": 64,
+      "label": "Web service",
+      "role": "accent"
+    },
+    {
+      "id": "private",
+      "type": "rect",
+      "x": 470,
+      "y": 100,
+      "width": 350,
+      "height": 280,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "private-label",
+      "type": "text",
+      "x": 500,
+      "y": 115,
+      "width": 160,
+      "height": 24,
+      "text": "Private zone",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "api",
+      "type": "roundRect",
+      "x": 520,
+      "y": 160,
+      "width": 200,
+      "height": 64,
+      "label": "API",
+      "role": "surface"
+    },
+    {
+      "id": "db",
+      "type": "roundRect",
+      "x": 520,
+      "y": 280,
+      "width": 200,
+      "height": 64,
+      "label": "Database",
+      "role": "surface"
+    },
+    {
+      "id": "da",
+      "type": "arrow",
+      "points": [
+        [
+          320,
+          222
+        ],
+        [
+          520,
+          192
+        ]
+      ],
+      "from": "web",
+      "to": "api",
+      "role": "link"
+    },
+    {
+      "id": "db-arrow",
+      "type": "arrow",
+      "points": [
+        [
+          620,
+          224
+        ],
+        [
+          620,
+          280
+        ]
+      ],
+      "from": "api",
+      "to": "db",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-deployment.html",
+    "title": "Diagram Design — Deployment example"
+  }
+}

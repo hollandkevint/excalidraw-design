@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "type": "line",
+  "claim": "After a brief dip, activation rises through week six.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "line-axis",
+      "type": "line",
+      "points": [
+        [
+          110,
+          380
+        ],
+        [
+          800,
+          380
+        ]
+      ],
+      "role": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "trend",
+      "type": "line",
+      "points": [
+        [
+          130,
+          330
+        ],
+        [
+          260,
+          300
+        ],
+        [
+          390,
+          310
+        ],
+        [
+          520,
+          240
+        ],
+        [
+          650,
+          205
+        ],
+        [
+          780,
+          150
+        ]
+      ],
+      "role": "accent",
+      "strokeWidth": 4
+    },
+    {
+      "id": "lp1",
+      "type": "ellipse",
+      "x": 120,
+      "y": 320,
+      "width": 20,
+      "height": 20,
+      "role": "surface"
+    },
+    {
+      "id": "lp2",
+      "type": "ellipse",
+      "x": 250,
+      "y": 290,
+      "width": 20,
+      "height": 20,
+      "role": "surface"
+    },
+    {
+      "id": "lp3",
+      "type": "ellipse",
+      "x": 380,
+      "y": 300,
+      "width": 20,
+      "height": 20,
+      "role": "surface"
+    },
+    {
+      "id": "lp4",
+      "type": "ellipse",
+      "x": 510,
+      "y": 230,
+      "width": 20,
+      "height": 20,
+      "role": "surface"
+    },
+    {
+      "id": "lp5",
+      "type": "ellipse",
+      "x": 640,
+      "y": 195,
+      "width": 20,
+      "height": 20,
+      "role": "surface"
+    },
+    {
+      "id": "lp6",
+      "type": "ellipse",
+      "x": 770,
+      "y": 140,
+      "width": 20,
+      "height": 20,
+      "role": "success"
+    },
+    {
+      "id": "lx1",
+      "type": "text",
+      "x": 120,
+      "y": 395,
+      "width": 80,
+      "height": 24,
+      "text": "W1",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "lx2",
+      "type": "text",
+      "x": 750,
+      "y": 395,
+      "width": 80,
+      "height": 24,
+      "text": "W6",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-line.html",
+    "title": "Diagram Design — line example"
+  }
+}

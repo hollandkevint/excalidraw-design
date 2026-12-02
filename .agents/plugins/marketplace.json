@@ -1,0 +1,20 @@
+{
+  "name": "excalidraw-design",
+  "interface": {
+    "displayName": "Excalidraw Design"
+  },
+  "plugins": [
+    {
+      "name": "excalidraw-design",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

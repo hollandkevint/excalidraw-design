@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "type": "kanban",
+  "claim": "One blocked review is visible alongside work moving through the board.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "lane-0",
+      "type": "rect",
+      "x": 10,
+      "y": 23,
+      "width": 181,
+      "height": 215,
+      "role": "rule-solid",
+      "fill": "surface"
+    },
+    {
+      "id": "lane-heading-0",
+      "type": "text",
+      "x": 22,
+      "y": 37,
+      "width": 157,
+      "height": 22,
+      "text": "Backlog",
+      "align": "left",
+      "fontSize": 17,
+      "role": "ink"
+    },
+    {
+      "id": "item-0-0",
+      "type": "rect",
+      "x": 22,
+      "y": 77,
+      "width": 157,
+      "height": 47,
+      "role": "muted",
+      "fill": "paper",
+      "fontSize": 14,
+      "label": "Data contract"
+    },
+    {
+      "id": "lane-1",
+      "type": "rect",
+      "x": 210,
+      "y": 23,
+      "width": 181,
+      "height": 215,
+      "role": "rule-solid",
+      "fill": "surface"
+    },
+    {
+      "id": "lane-heading-1",
+      "type": "text",
+      "x": 222,
+      "y": 37,
+      "width": 157,
+      "height": 22,
+      "text": "In progress",
+      "align": "left",
+      "fontSize": 17,
+      "role": "ink"
+    },
+    {
+      "id": "item-1-0",
+      "type": "rect",
+      "x": 222,
+      "y": 77,
+      "width": 157,
+      "height": 47,
+      "role": "accent",
+      "fill": "paper",
+      "fontSize": 14,
+      "label": "API build"
+    },
+    {
+      "id": "item-1-1",
+      "type": "rect",
+      "x": 222,
+      "y": 135,
+      "width": 157,
+      "height": 47,
+      "role": "danger",
+      "fill": "paper",
+      "fontSize": 14,
+      "label": "Privacy review\nblocked"
+    },
+    {
+      "id": "lane-2",
+      "type": "rect",
+      "x": 410,
+      "y": 23,
+      "width": 181,
+      "height": 215,
+      "role": "rule-solid",
+      "fill": "surface"
+    },
+    {
+      "id": "lane-heading-2",
+      "type": "text",
+      "x": 422,
+      "y": 37,
+      "width": 157,
+      "height": 22,
+      "text": "Review",
+      "align": "left",
+      "fontSize": 17,
+      "role": "ink"
+    },
+    {
+      "id": "item-2-0",
+      "type": "rect",
+      "x": 422,
+      "y": 77,
+      "width": 157,
+      "height": 47,
+      "role": "muted",
+      "fill": "paper",
+      "fontSize": 14,
+      "label": "Quality check"
+    },
+    {
+      "id": "lane-3",
+      "type": "rect",
+      "x": 610,
+      "y": 23,
+      "width": 181,
+      "height": 215,
+      "role": "rule-solid",
+      "fill": "surface"
+    },
+    {
+      "id": "lane-heading-3",
+      "type": "text",
+      "x": 622,
+      "y": 37,
+      "width": 157,
+      "height": 22,
+      "text": "Done",
+      "align": "left",
+      "fontSize": 17,
+      "role": "ink"
+    },
+    {
+      "id": "item-3-0",
+      "type": "rect",
+      "x": 622,
+      "y": 77,
+      "width": 157,
+      "height": 47,
+      "role": "success",
+      "fill": "paper",
+      "fontSize": 14,
+      "label": "Source inventory"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-kanban.html",
+    "title": "Diagram Design — Kanban example"
+  }
+}

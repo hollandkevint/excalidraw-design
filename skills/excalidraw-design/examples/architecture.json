@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "type": "architecture",
+  "claim": "The data product core links sources to consumers inside a shared platform boundary.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "boundary",
+      "type": "rect",
+      "x": 60,
+      "y": 80,
+      "width": 760,
+      "height": 340,
+      "fill": "transparent",
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "sources",
+      "type": "roundRect",
+      "x": 90,
+      "y": 190,
+      "width": 150,
+      "height": 64,
+      "label": "Sources",
+      "role": "surface"
+    },
+    {
+      "id": "core",
+      "type": "roundRect",
+      "x": 330,
+      "y": 190,
+      "width": 180,
+      "height": 64,
+      "label": "Data product core",
+      "role": "accent"
+    },
+    {
+      "id": "consumers",
+      "type": "roundRect",
+      "x": 580,
+      "y": 190,
+      "width": 150,
+      "height": 64,
+      "label": "Consumers",
+      "role": "surface"
+    },
+    {
+      "id": "source-core",
+      "type": "arrow",
+      "points": [
+        [
+          240,
+          222
+        ],
+        [
+          330,
+          222
+        ]
+      ],
+      "from": "sources",
+      "to": "core",
+      "role": "muted"
+    },
+    {
+      "id": "core-consumers",
+      "type": "arrow",
+      "points": [
+        [
+          510,
+          222
+        ],
+        [
+          580,
+          222
+        ]
+      ],
+      "from": "core",
+      "to": "consumers",
+      "role": "link"
+    },
+    {
+      "id": "boundary-label",
+      "type": "text",
+      "x": 90,
+      "y": 115,
+      "width": 650,
+      "height": 32,
+      "text": "Platform boundary",
+      "role": "muted",
+      "fontSize": 14
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-architecture.html",
+    "title": "Diagram Design — Architecture example"
+  },
+  "groups": [
+    {
+      "id": "boundary-group",
+      "members": [
+        "boundary",
+        "sources",
+        "core",
+        "consumers"
+      ]
+    }
+  ]
+}

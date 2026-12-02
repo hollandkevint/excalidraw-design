@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="892" height="500" viewBox="0 0 892 500">
+<title id="claim">The product goal has an initiative branch and an outcome branch.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The product goal has an initiative branch and an outcome branch.</tspan></text>
+<rect x="302" y="112" width="200" height="60" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="402" y="148.375">Product goal</tspan></text>
+<rect x="82" y="272" width="180" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="172" y="308.375">Initiatives</tspan></text>
+<rect x="542" y="272" width="180" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="632" y="308.375">Outcomes</tspan></text>
+<rect x="32" y="412" width="160" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="112" y="446.375">Pilot shipped</tspan></text>
+<rect x="552" y="412" width="160" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="632" y="446.375">Adoption</tspan></text>
+<polyline points="402,172 172,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="184.061,272.154 172,272 180.114,263.075" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="402,172 632,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="623.886,263.075 632,272 619.939,272.154" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172,332 112,412" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="122.56,406.17 112,412 114.64,400.23" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="632,332 632,412" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="636.95,401 632,412 627.05,401" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

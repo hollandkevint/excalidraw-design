@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="784" height="500" viewBox="0 0 784 500">
+<title id="claim">Weekly active teams combine new and returning teams.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Weekly active teams combine new and returning teams.</tspan></text>
+<rect x="272" y="112" width="240" height="60" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="392" y="148.375">Weekly active teams</tspan></text>
+<rect x="32" y="272" width="220" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="142" y="308.375">New active teams</tspan></text>
+<rect x="532" y="272" width="220" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="642" y="308.375">Retained active teams</tspan></text>
+<rect x="52" y="412" width="180" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="142" y="446.375">First workflows</tspan></text>
+<rect x="552" y="412" width="180" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="642" y="446.375">Repeat workflows</tspan></text>
+<polyline points="392,172 162,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="174.061,272.154 162,272 170.114,263.075" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392,172 622,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="613.886,263.075 622,272 609.939,272.154" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="142,332 142,412" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="146.95,401 142,412 137.05,401" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="642,332 642,412" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="646.95,401 642,412 637.05,401" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#155d8c" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="371" y="264">+</tspan></text>
+</svg>

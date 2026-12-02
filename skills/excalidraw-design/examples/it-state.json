@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "type": "it-state",
+  "claim": "The current IT landscape separates legacy systems, shared services, and the modern platform by phase.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "legacy",
+      "type": "rect",
+      "x": 70,
+      "y": 100,
+      "width": 220,
+      "height": 300,
+      "label": "Legacy estate",
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "erp",
+      "type": "roundRect",
+      "x": 100,
+      "y": 180,
+      "width": 160,
+      "height": 58,
+      "label": "ERP",
+      "role": "surface"
+    },
+    {
+      "id": "batch",
+      "type": "roundRect",
+      "x": 100,
+      "y": 290,
+      "width": 160,
+      "height": 58,
+      "label": "Batch jobs",
+      "role": "surface"
+    },
+    {
+      "id": "shared",
+      "type": "rect",
+      "x": 340,
+      "y": 100,
+      "width": 220,
+      "height": 300,
+      "label": "Shared services",
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "identity",
+      "type": "roundRect",
+      "x": 370,
+      "y": 180,
+      "width": 160,
+      "height": 58,
+      "label": "Identity",
+      "role": "accent"
+    },
+    {
+      "id": "monitor",
+      "type": "roundRect",
+      "x": 370,
+      "y": 290,
+      "width": 160,
+      "height": 58,
+      "label": "Monitoring",
+      "role": "surface"
+    },
+    {
+      "id": "modern",
+      "type": "rect",
+      "x": 610,
+      "y": 100,
+      "width": 220,
+      "height": 300,
+      "label": "Modern platform",
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "lake",
+      "type": "roundRect",
+      "x": 640,
+      "y": 180,
+      "width": 160,
+      "height": 58,
+      "label": "Lakehouse",
+      "role": "surface"
+    },
+    {
+      "id": "api",
+      "type": "roundRect",
+      "x": 640,
+      "y": 290,
+      "width": 160,
+      "height": 58,
+      "label": "APIs",
+      "role": "surface"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-it-state.html",
+    "title": "Diagram Design — IT current-state example"
+  },
+  "groups": [
+    {
+      "id": "legacy-group",
+      "members": [
+        "legacy",
+        "erp",
+        "batch"
+      ]
+    },
+    {
+      "id": "shared-group",
+      "members": [
+        "shared",
+        "identity",
+        "monitor"
+      ]
+    },
+    {
+      "id": "modern-group",
+      "members": [
+        "modern",
+        "lake",
+        "api"
+      ]
+    }
+  ]
+}

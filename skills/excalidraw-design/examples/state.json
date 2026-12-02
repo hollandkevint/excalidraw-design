@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "type": "state",
+  "claim": "A case moves from intake through review to a terminal resolution or rejection.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "intake",
+      "type": "ellipse",
+      "x": 80,
+      "y": 200,
+      "width": 150,
+      "height": 70,
+      "label": "Intake",
+      "role": "surface"
+    },
+    {
+      "id": "review",
+      "type": "ellipse",
+      "x": 330,
+      "y": 200,
+      "width": 150,
+      "height": 70,
+      "label": "Review",
+      "role": "accent"
+    },
+    {
+      "id": "resolved",
+      "type": "ellipse",
+      "x": 600,
+      "y": 120,
+      "width": 170,
+      "height": 70,
+      "label": "Resolved",
+      "role": "success"
+    },
+    {
+      "id": "rejected",
+      "type": "ellipse",
+      "x": 600,
+      "y": 300,
+      "width": 170,
+      "height": 70,
+      "label": "Rejected",
+      "role": "danger"
+    },
+    {
+      "id": "i-r",
+      "type": "arrow",
+      "points": [
+        [
+          230,
+          235
+        ],
+        [
+          330,
+          235
+        ]
+      ],
+      "from": "intake",
+      "to": "review",
+      "role": "muted"
+    },
+    {
+      "id": "r-ok",
+      "type": "arrow",
+      "points": [
+        [
+          480,
+          220
+        ],
+        [
+          600,
+          155
+        ]
+      ],
+      "from": "review",
+      "to": "resolved",
+      "role": "muted"
+    },
+    {
+      "id": "r-no",
+      "type": "arrow",
+      "points": [
+        [
+          480,
+          250
+        ],
+        [
+          600,
+          335
+        ]
+      ],
+      "from": "review",
+      "to": "rejected",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-state.html",
+    "title": "Diagram Design — State machine example"
+  }
+}

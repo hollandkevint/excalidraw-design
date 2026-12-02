@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "type": "wardley",
+  "claim": "A visible user need depends on less visible, more mature capabilities.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "wx",
+      "type": "line",
+      "points": [
+        [
+          120,
+          400
+        ],
+        [
+          800,
+          400
+        ]
+      ],
+      "role": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "wy",
+      "type": "line",
+      "points": [
+        [
+          120,
+          400
+        ],
+        [
+          120,
+          100
+        ]
+      ],
+      "role": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "wl1",
+      "type": "text",
+      "x": 80,
+      "y": 100,
+      "width": 100,
+      "height": 24,
+      "text": "visible",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "wl2",
+      "type": "text",
+      "x": 60,
+      "y": 375,
+      "width": 100,
+      "height": 24,
+      "text": "invisible",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "wx1",
+      "type": "text",
+      "x": 150,
+      "y": 410,
+      "width": 140,
+      "height": 24,
+      "text": "genesis",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "wx2",
+      "type": "text",
+      "x": 360,
+      "y": 410,
+      "width": 140,
+      "height": 24,
+      "text": "custom",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "wx3",
+      "type": "text",
+      "x": 570,
+      "y": 410,
+      "width": 140,
+      "height": 24,
+      "text": "product",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "wx4",
+      "type": "text",
+      "x": 700,
+      "y": 410,
+      "width": 140,
+      "height": 24,
+      "text": "commodity",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "wuser",
+      "type": "ellipse",
+      "x": 230,
+      "y": 150,
+      "width": 100,
+      "height": 56,
+      "label": "Need",
+      "role": "accent"
+    },
+    {
+      "id": "wcap",
+      "type": "ellipse",
+      "x": 420,
+      "y": 240,
+      "width": 120,
+      "height": 56,
+      "label": "Capability",
+      "role": "surface"
+    },
+    {
+      "id": "wprod",
+      "type": "ellipse",
+      "x": 620,
+      "y": 300,
+      "width": 120,
+      "height": 56,
+      "label": "Platform",
+      "role": "surface"
+    },
+    {
+      "id": "wcomm",
+      "type": "ellipse",
+      "x": 730,
+      "y": 350,
+      "width": 100,
+      "height": 56,
+      "label": "Cloud",
+      "role": "success"
+    },
+    {
+      "id": "wa1",
+      "type": "arrow",
+      "points": [
+        [
+          330,
+          178
+        ],
+        [
+          420,
+          268
+        ]
+      ],
+      "from": "wuser",
+      "to": "wcap",
+      "role": "muted"
+    },
+    {
+      "id": "wa2",
+      "type": "arrow",
+      "points": [
+        [
+          540,
+          268
+        ],
+        [
+          620,
+          328
+        ]
+      ],
+      "from": "wcap",
+      "to": "wprod",
+      "role": "muted"
+    },
+    {
+      "id": "wa3",
+      "type": "arrow",
+      "points": [
+        [
+          740,
+          328
+        ],
+        [
+          730,
+          350
+        ]
+      ],
+      "from": "wprod",
+      "to": "wcomm",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-wardley.html",
+    "title": "Diagram Design — wardley example"
+  }
+}

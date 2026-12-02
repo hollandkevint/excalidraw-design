@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "type": "er",
+  "claim": "Each order belongs to one customer and can contain many line items.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "customers",
+      "type": "rect",
+      "x": 30,
+      "y": 60,
+      "width": 197,
+      "height": 126,
+      "role": "rule-solid",
+      "fill": "surface"
+    },
+    {
+      "id": "customers-name",
+      "type": "text",
+      "x": 44,
+      "y": 75,
+      "width": 168,
+      "height": 29,
+      "text": "Customer",
+      "align": "left",
+      "fontSize": 20,
+      "role": "ink"
+    },
+    {
+      "id": "customers-divider",
+      "type": "line",
+      "points": [
+        [
+          44,
+          109
+        ],
+        [
+          213,
+          109
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "customers-pk",
+      "type": "text",
+      "x": 44,
+      "y": 122,
+      "width": 168,
+      "height": 22,
+      "text": "PK  customer_id",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "customers-field",
+      "type": "text",
+      "x": 44,
+      "y": 151,
+      "width": 168,
+      "height": 22,
+      "text": "name",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "orders",
+      "type": "rect",
+      "x": 316,
+      "y": 60,
+      "width": 197,
+      "height": 126,
+      "role": "accent",
+      "fill": "accent-tint"
+    },
+    {
+      "id": "orders-name",
+      "type": "text",
+      "x": 330,
+      "y": 75,
+      "width": 168,
+      "height": 29,
+      "text": "Order",
+      "align": "left",
+      "fontSize": 20,
+      "role": "ink"
+    },
+    {
+      "id": "orders-divider",
+      "type": "line",
+      "points": [
+        [
+          330,
+          109
+        ],
+        [
+          499,
+          109
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "orders-pk",
+      "type": "text",
+      "x": 330,
+      "y": 122,
+      "width": 168,
+      "height": 22,
+      "text": "PK  order_id",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "orders-field",
+      "type": "text",
+      "x": 330,
+      "y": 151,
+      "width": 168,
+      "height": 22,
+      "text": "FK  customer_id",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "items",
+      "type": "rect",
+      "x": 602,
+      "y": 60,
+      "width": 197,
+      "height": 126,
+      "role": "rule-solid",
+      "fill": "surface"
+    },
+    {
+      "id": "items-name",
+      "type": "text",
+      "x": 616,
+      "y": 75,
+      "width": 168,
+      "height": 29,
+      "text": "Line item",
+      "align": "left",
+      "fontSize": 20,
+      "role": "ink"
+    },
+    {
+      "id": "items-divider",
+      "type": "line",
+      "points": [
+        [
+          616,
+          109
+        ],
+        [
+          785,
+          109
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "items-pk",
+      "type": "text",
+      "x": 616,
+      "y": 122,
+      "width": 168,
+      "height": 22,
+      "text": "PK  line_item_id",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "items-field",
+      "type": "text",
+      "x": 616,
+      "y": 151,
+      "width": 168,
+      "height": 22,
+      "text": "FK  order_id",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "customers-orders",
+      "type": "arrow",
+      "points": [
+        [
+          227,
+          122
+        ],
+        [
+          316,
+          122
+        ]
+      ],
+      "role": "muted",
+      "from": "customers",
+      "to": "orders"
+    },
+    {
+      "id": "customers-orders-relationship",
+      "type": "text",
+      "x": 231,
+      "y": 93,
+      "width": 79,
+      "height": 22,
+      "text": "1 to many",
+      "align": "center",
+      "fontSize": 13,
+      "role": "muted"
+    },
+    {
+      "id": "orders-items",
+      "type": "arrow",
+      "points": [
+        [
+          513,
+          122
+        ],
+        [
+          602,
+          122
+        ]
+      ],
+      "role": "muted",
+      "from": "orders",
+      "to": "items"
+    },
+    {
+      "id": "orders-items-relationship",
+      "type": "text",
+      "x": 517,
+      "y": 93,
+      "width": 79,
+      "height": 22,
+      "text": "1 to many",
+      "align": "center",
+      "fontSize": 13,
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-er.html",
+    "title": "Diagram Design — ER / data model example"
+  }
+}

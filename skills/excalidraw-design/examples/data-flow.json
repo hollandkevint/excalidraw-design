@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "type": "data-flow",
+  "claim": "Each role contributes a distinct step as data moves from capture to decision.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "capture",
+      "type": "roundRect",
+      "x": 80,
+      "y": 110,
+      "width": 180,
+      "height": 58,
+      "label": "Capture",
+      "role": "surface"
+    },
+    {
+      "id": "prepare",
+      "type": "roundRect",
+      "x": 320,
+      "y": 110,
+      "width": 180,
+      "height": 58,
+      "label": "Prepare",
+      "role": "accent"
+    },
+    {
+      "id": "decide",
+      "type": "roundRect",
+      "x": 560,
+      "y": 110,
+      "width": 180,
+      "height": 58,
+      "label": "Decide",
+      "role": "success"
+    },
+    {
+      "id": "role1",
+      "type": "rect",
+      "x": 80,
+      "y": 220,
+      "width": 180,
+      "height": 120,
+      "label": "Operator",
+      "role": "transparent",
+      "stroke": "rule"
+    },
+    {
+      "id": "role2",
+      "type": "rect",
+      "x": 320,
+      "y": 220,
+      "width": 180,
+      "height": 120,
+      "label": "Data team",
+      "role": "transparent",
+      "stroke": "rule"
+    },
+    {
+      "id": "role3",
+      "type": "rect",
+      "x": 560,
+      "y": 220,
+      "width": 180,
+      "height": 120,
+      "label": "Product team",
+      "role": "transparent",
+      "stroke": "rule"
+    },
+    {
+      "id": "df1",
+      "type": "arrow",
+      "points": [
+        [
+          260,
+          139
+        ],
+        [
+          320,
+          139
+        ]
+      ],
+      "from": "capture",
+      "to": "prepare",
+      "role": "muted"
+    },
+    {
+      "id": "df2",
+      "type": "arrow",
+      "points": [
+        [
+          500,
+          139
+        ],
+        [
+          560,
+          139
+        ]
+      ],
+      "from": "prepare",
+      "to": "decide",
+      "role": "link"
+    },
+    {
+      "id": "dfn1",
+      "type": "text",
+      "x": 105,
+      "y": 360,
+      "width": 130,
+      "height": 24,
+      "text": "events",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "dfn2",
+      "type": "text",
+      "x": 345,
+      "y": 360,
+      "width": 130,
+      "height": 24,
+      "text": "curated table",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "dfn3",
+      "type": "text",
+      "x": 585,
+      "y": 360,
+      "width": 130,
+      "height": 24,
+      "text": "action",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-data-flow.html",
+    "title": "Diagram Design — Data flow example"
+  }
+}

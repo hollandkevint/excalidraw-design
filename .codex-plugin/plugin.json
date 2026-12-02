@@ -1,0 +1,31 @@
+{
+  "name": "excalidraw-design",
+  "version": "0.1.0",
+  "description": "Create polished, editable Excalidraw scenes from structured input, with profiles, validation, and SVG/PNG/HTML rendering.",
+  "author": {
+    "name": "Kevin Holland",
+    "url": "https://github.com/hollandkevint"
+  },
+  "homepage": "https://github.com/hollandkevint/excalidraw-design",
+  "repository": "https://github.com/hollandkevint/excalidraw-design",
+  "license": "MIT",
+  "keywords": [
+    "excalidraw",
+    "diagrams",
+    "visualization",
+    "architecture",
+    "flowchart",
+    "design",
+    "skill"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Excalidraw Design",
+    "shortDescription": "Create polished Excalidraw diagrams",
+    "longDescription": "Create readable, editable Excalidraw scenes from a structured brief. Use bundled profiles, validate the scene, and render the same source JSON to .excalidraw, standalone .svg, layered .html, and optional .png.",
+    "developerName": "Kevin Holland",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/hollandkevint/excalidraw-design"
+  }
+}

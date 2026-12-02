@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "type": "heatmap",
+  "claim": "Monday onboarding is one of three high-load support windows.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "day-Mon",
+      "type": "text",
+      "x": 136,
+      "y": 16,
+      "width": 83,
+      "height": 22,
+      "text": "Mon",
+      "align": "center",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "day-Tue",
+      "type": "text",
+      "x": 239,
+      "y": 16,
+      "width": 83,
+      "height": 22,
+      "text": "Tue",
+      "align": "center",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "day-Wed",
+      "type": "text",
+      "x": 342,
+      "y": 16,
+      "width": 83,
+      "height": 22,
+      "text": "Wed",
+      "align": "center",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "day-Thu",
+      "type": "text",
+      "x": 445,
+      "y": 16,
+      "width": 83,
+      "height": 22,
+      "text": "Thu",
+      "align": "center",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "day-Fri",
+      "type": "text",
+      "x": 548,
+      "y": 16,
+      "width": 83,
+      "height": 22,
+      "text": "Fri",
+      "align": "center",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "phase-Onboard",
+      "type": "text",
+      "x": 24,
+      "y": 68,
+      "width": 110,
+      "height": 22,
+      "text": "Onboard",
+      "align": "left",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "c0-0",
+      "type": "rect",
+      "x": 136,
+      "y": 52,
+      "width": 83,
+      "height": 53,
+      "role": "accent",
+      "fill": "accent-tint",
+      "label": "high"
+    },
+    {
+      "id": "c0-1",
+      "type": "rect",
+      "x": 239,
+      "y": 52,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "mid"
+    },
+    {
+      "id": "c0-2",
+      "type": "rect",
+      "x": 342,
+      "y": 52,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "low"
+    },
+    {
+      "id": "c0-3",
+      "type": "rect",
+      "x": 445,
+      "y": 52,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "mid"
+    },
+    {
+      "id": "c0-4",
+      "type": "rect",
+      "x": 548,
+      "y": 52,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "low"
+    },
+    {
+      "id": "phase-Adopt",
+      "type": "text",
+      "x": 24,
+      "y": 134,
+      "width": 110,
+      "height": 22,
+      "text": "Adopt",
+      "align": "left",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "c1-0",
+      "type": "rect",
+      "x": 136,
+      "y": 118,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "mid"
+    },
+    {
+      "id": "c1-1",
+      "type": "rect",
+      "x": 239,
+      "y": 118,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "accent-tint",
+      "label": "high"
+    },
+    {
+      "id": "c1-2",
+      "type": "rect",
+      "x": 342,
+      "y": 118,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "accent-tint",
+      "label": "high"
+    },
+    {
+      "id": "c1-3",
+      "type": "rect",
+      "x": 445,
+      "y": 118,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "mid"
+    },
+    {
+      "id": "c1-4",
+      "type": "rect",
+      "x": 548,
+      "y": 118,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "low"
+    },
+    {
+      "id": "phase-Renew",
+      "type": "text",
+      "x": 24,
+      "y": 200,
+      "width": 110,
+      "height": 22,
+      "text": "Renew",
+      "align": "left",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "c2-0",
+      "type": "rect",
+      "x": 136,
+      "y": 184,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "low"
+    },
+    {
+      "id": "c2-1",
+      "type": "rect",
+      "x": 239,
+      "y": 184,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "mid"
+    },
+    {
+      "id": "c2-2",
+      "type": "rect",
+      "x": 342,
+      "y": 184,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "low"
+    },
+    {
+      "id": "c2-3",
+      "type": "rect",
+      "x": 445,
+      "y": 184,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "mid"
+    },
+    {
+      "id": "c2-4",
+      "type": "rect",
+      "x": 548,
+      "y": 184,
+      "width": 83,
+      "height": 53,
+      "role": "rule-solid",
+      "fill": "paper",
+      "label": "low"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-heatmap.html",
+    "title": "Diagram Design — heatmap example"
+  }
+}

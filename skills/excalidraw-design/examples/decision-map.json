@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "type": "decision-map",
+  "claim": "The operations lead adds a reviewer when more than 20 open cases are overdue.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "decision-heading",
+      "type": "text",
+      "x": 10,
+      "y": 0,
+      "width": 155,
+      "height": 21,
+      "text": "Decision",
+      "role": "muted",
+      "fontSize": 15
+    },
+    {
+      "id": "decision",
+      "type": "roundRect",
+      "x": 0,
+      "y": 32,
+      "width": 174,
+      "height": 65,
+      "label": "Add a reviewer",
+      "role": "accent"
+    },
+    {
+      "id": "metric-heading",
+      "type": "text",
+      "x": 233,
+      "y": 0,
+      "width": 155,
+      "height": 21,
+      "text": "Metric",
+      "role": "muted",
+      "fontSize": 15
+    },
+    {
+      "id": "metric",
+      "type": "roundRect",
+      "x": 223,
+      "y": 32,
+      "width": 174,
+      "height": 65,
+      "label": "Cases open >24h",
+      "role": "ink"
+    },
+    {
+      "id": "link-1",
+      "type": "arrow",
+      "points": [
+        [
+          179,
+          64
+        ],
+        [
+          218,
+          64
+        ]
+      ],
+      "from": "decision",
+      "to": "metric"
+    },
+    {
+      "id": "data-source-heading",
+      "type": "text",
+      "x": 456,
+      "y": 0,
+      "width": 155,
+      "height": 21,
+      "text": "Data source",
+      "role": "muted",
+      "fontSize": 15
+    },
+    {
+      "id": "data-source",
+      "type": "roundRect",
+      "x": 446,
+      "y": 32,
+      "width": 174,
+      "height": 65,
+      "label": "Case event log",
+      "role": "ink"
+    },
+    {
+      "id": "link-2",
+      "type": "arrow",
+      "points": [
+        [
+          402,
+          64
+        ],
+        [
+          441,
+          64
+        ]
+      ],
+      "from": "metric",
+      "to": "data-source"
+    },
+    {
+      "id": "owner-heading",
+      "type": "text",
+      "x": 679,
+      "y": 0,
+      "width": 155,
+      "height": 21,
+      "text": "Owner",
+      "role": "muted",
+      "fontSize": 15
+    },
+    {
+      "id": "owner",
+      "type": "roundRect",
+      "x": 669,
+      "y": 32,
+      "width": 174,
+      "height": 65,
+      "label": "Operations lead",
+      "role": "ink"
+    },
+    {
+      "id": "link-3",
+      "type": "arrow",
+      "points": [
+        [
+          625,
+          64
+        ],
+        [
+          664,
+          64
+        ]
+      ],
+      "from": "data-source",
+      "to": "owner"
+    }
+  ],
+  "source": {
+    "url": "https://www.omg.org/spec/DMN/1.5/PDF#page=20",
+    "title": "OMG DMN 1.5, Figure 5-4, as a structural reference"
+  }
+}

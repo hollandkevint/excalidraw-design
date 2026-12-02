@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "type": "tree",
+  "claim": "The product goal has an initiative branch and an outcome branch.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "root",
+      "type": "roundRect",
+      "x": 340,
+      "y": 90,
+      "width": 200,
+      "height": 60,
+      "label": "Product goal",
+      "role": "accent"
+    },
+    {
+      "id": "left",
+      "type": "roundRect",
+      "x": 120,
+      "y": 250,
+      "width": 180,
+      "height": 60,
+      "label": "Initiatives",
+      "role": "surface"
+    },
+    {
+      "id": "right",
+      "type": "roundRect",
+      "x": 580,
+      "y": 250,
+      "width": 180,
+      "height": 60,
+      "label": "Outcomes",
+      "role": "surface"
+    },
+    {
+      "id": "leaf1",
+      "type": "roundRect",
+      "x": 70,
+      "y": 390,
+      "width": 160,
+      "height": 56,
+      "label": "Pilot shipped",
+      "role": "surface"
+    },
+    {
+      "id": "leaf2",
+      "type": "roundRect",
+      "x": 590.0,
+      "y": 390,
+      "width": 160,
+      "height": 56,
+      "label": "Adoption",
+      "role": "surface"
+    },
+    {
+      "id": "a1",
+      "type": "arrow",
+      "points": [
+        [
+          440,
+          150
+        ],
+        [
+          210,
+          250
+        ]
+      ],
+      "from": "root",
+      "to": "left",
+      "role": "muted"
+    },
+    {
+      "id": "a2",
+      "type": "arrow",
+      "points": [
+        [
+          440,
+          150
+        ],
+        [
+          670,
+          250
+        ]
+      ],
+      "from": "root",
+      "to": "right",
+      "role": "muted"
+    },
+    {
+      "id": "a3",
+      "type": "arrow",
+      "points": [
+        [
+          210,
+          310
+        ],
+        [
+          150,
+          390
+        ]
+      ],
+      "from": "left",
+      "to": "leaf1",
+      "role": "muted"
+    },
+    {
+      "id": "a4",
+      "type": "arrow",
+      "points": [
+        [
+          670.0,
+          310
+        ],
+        [
+          670.0,
+          390
+        ]
+      ],
+      "from": "right",
+      "to": "leaf2",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-tree.html",
+    "title": "Diagram Design — tree example"
+  }
+}

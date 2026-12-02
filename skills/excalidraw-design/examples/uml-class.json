@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "type": "uml-class",
+  "claim": "A member account inherits from Account, which owns its settings.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "account",
+      "type": "rect",
+      "x": 36,
+      "y": 27,
+      "width": 226,
+      "height": 105,
+      "role": "muted",
+      "fill": "surface"
+    },
+    {
+      "id": "account-name",
+      "type": "text",
+      "x": 48,
+      "y": 40,
+      "width": 203,
+      "height": 29,
+      "text": "Account",
+      "align": "left",
+      "fontSize": 20,
+      "role": "ink"
+    },
+    {
+      "id": "account-divider",
+      "type": "line",
+      "points": [
+        [
+          36,
+          73
+        ],
+        [
+          262,
+          73
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "account-body",
+      "type": "text",
+      "x": 48,
+      "y": 87,
+      "width": 203,
+      "height": 22,
+      "text": "+id: Identifier",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "member",
+      "type": "rect",
+      "x": 36,
+      "y": 255,
+      "width": 226,
+      "height": 105,
+      "role": "accent",
+      "fill": "surface"
+    },
+    {
+      "id": "member-name",
+      "type": "text",
+      "x": 48,
+      "y": 268,
+      "width": 203,
+      "height": 29,
+      "text": "MemberAccount",
+      "align": "left",
+      "fontSize": 20,
+      "role": "ink"
+    },
+    {
+      "id": "member-divider",
+      "type": "line",
+      "points": [
+        [
+          36,
+          301
+        ],
+        [
+          262,
+          301
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "member-body",
+      "type": "text",
+      "x": 48,
+      "y": 315,
+      "width": 203,
+      "height": 22,
+      "text": "+role: Role",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "settings",
+      "type": "rect",
+      "x": 422,
+      "y": 27,
+      "width": 226,
+      "height": 105,
+      "role": "muted",
+      "fill": "surface"
+    },
+    {
+      "id": "settings-name",
+      "type": "text",
+      "x": 434,
+      "y": 40,
+      "width": 203,
+      "height": 29,
+      "text": "Settings",
+      "align": "left",
+      "fontSize": 20,
+      "role": "ink"
+    },
+    {
+      "id": "settings-divider",
+      "type": "line",
+      "points": [
+        [
+          422,
+          73
+        ],
+        [
+          648,
+          73
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "settings-body",
+      "type": "text",
+      "x": 434,
+      "y": 87,
+      "width": 203,
+      "height": 22,
+      "text": "+emailEnabled: Boolean",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "generalization",
+      "type": "line",
+      "points": [
+        [
+          149,
+          255
+        ],
+        [
+          149,
+          152
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "generalization-head",
+      "type": "line",
+      "points": [
+        [
+          149,
+          132
+        ],
+        [
+          138,
+          152
+        ],
+        [
+          160,
+          152
+        ]
+      ],
+      "role": "muted",
+      "closed": true,
+      "fill": "paper"
+    },
+    {
+      "id": "composition",
+      "type": "line",
+      "points": [
+        [
+          284,
+          77
+        ],
+        [
+          422,
+          77
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "composition-head",
+      "type": "line",
+      "points": [
+        [
+          262,
+          77
+        ],
+        [
+          273,
+          70
+        ],
+        [
+          284,
+          77
+        ],
+        [
+          273,
+          84
+        ]
+      ],
+      "role": "muted",
+      "closed": true,
+      "fill": "muted",
+      "strokeWidth": 1
+    },
+    {
+      "id": "owns",
+      "type": "text",
+      "x": 291,
+      "y": 49,
+      "width": 115,
+      "height": 22,
+      "text": "1 settings",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-uml-class.html",
+    "title": "Diagram Design — uml-class example"
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1076" height="484" viewBox="0 0 1076 484">
+<title id="claim">The release plan sequences discovery, build, validation, and launch with overlap.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The release plan sequences discovery, build, validation, and launch with overlap.</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" xml:space="preserve"><tspan x="132" y="180">Discovery</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" xml:space="preserve"><tspan x="132" y="260">Build</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" xml:space="preserve"><tspan x="132" y="340">Validate</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" xml:space="preserve"><tspan x="132" y="420">Launch</tspan></text>
+<polyline points="162,132 162,452" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="732,132 732,452" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="182" y="152" width="170" height="42" rx="8.4" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="267" y="179.375">Discovery</tspan></text>
+<rect x="312" y="232" width="280" height="42" rx="8.4" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="452" y="259.375">Build</tspan></text>
+<rect x="552" y="312" width="120" height="42" rx="8.4" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="612" y="339.375">Validate</tspan></text>
+<rect x="652" y="392" width="80" height="42" rx="8.4" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="692" y="419.375">Launch</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" xml:space="preserve"><tspan x="172" y="124">Jan</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" xml:space="preserve"><tspan x="452" y="124">Feb</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" xml:space="preserve"><tspan x="652" y="124">Mar</tspan></text>
+</svg>

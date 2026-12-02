@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "type": "org-chart",
+  "claim": "Ownership routes from the product lead through domain leads to delivery teams.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "lead",
+      "type": "roundRect",
+      "x": 350,
+      "y": 80,
+      "width": 200,
+      "height": 60,
+      "label": "Product lead",
+      "role": "accent"
+    },
+    {
+      "id": "domain1",
+      "type": "roundRect",
+      "x": 120,
+      "y": 220,
+      "width": 180,
+      "height": 60,
+      "label": "Data lead",
+      "role": "surface"
+    },
+    {
+      "id": "domain2",
+      "type": "roundRect",
+      "x": 580,
+      "y": 220,
+      "width": 180,
+      "height": 60,
+      "label": "Platform lead",
+      "role": "surface"
+    },
+    {
+      "id": "team1",
+      "type": "roundRect",
+      "x": 70,
+      "y": 360,
+      "width": 160,
+      "height": 56,
+      "label": "Analytics",
+      "role": "surface"
+    },
+    {
+      "id": "team2",
+      "type": "roundRect",
+      "x": 250,
+      "y": 360,
+      "width": 160,
+      "height": 56,
+      "label": "Delivery",
+      "role": "surface"
+    },
+    {
+      "id": "team3",
+      "type": "roundRect",
+      "x": 570,
+      "y": 360,
+      "width": 160,
+      "height": 56,
+      "label": "Reliability",
+      "role": "surface"
+    },
+    {
+      "id": "o1",
+      "type": "arrow",
+      "points": [
+        [
+          400,
+          140
+        ],
+        [
+          210,
+          220
+        ]
+      ],
+      "from": "lead",
+      "to": "domain1",
+      "role": "muted"
+    },
+    {
+      "id": "o2",
+      "type": "arrow",
+      "points": [
+        [
+          500,
+          140
+        ],
+        [
+          670,
+          220
+        ]
+      ],
+      "from": "lead",
+      "to": "domain2",
+      "role": "muted"
+    },
+    {
+      "id": "o3",
+      "type": "arrow",
+      "points": [
+        [
+          210,
+          280
+        ],
+        [
+          150,
+          360
+        ]
+      ],
+      "from": "domain1",
+      "to": "team1",
+      "role": "muted"
+    },
+    {
+      "id": "o4",
+      "type": "arrow",
+      "points": [
+        [
+          210,
+          280
+        ],
+        [
+          330,
+          360
+        ]
+      ],
+      "from": "domain1",
+      "to": "team2",
+      "role": "muted"
+    },
+    {
+      "id": "o5",
+      "type": "arrow",
+      "points": [
+        [
+          670,
+          280
+        ],
+        [
+          650,
+          360
+        ]
+      ],
+      "from": "domain2",
+      "to": "team3",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-org-chart.html",
+    "title": "Diagram Design — org-chart example"
+  }
+}

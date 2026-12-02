@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "type": "procedure-chart",
+  "claim": "A requester submits a form for inspection and a separate approval.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "person",
+      "type": "rect",
+      "x": 70,
+      "y": 100,
+      "width": 220,
+      "height": 300,
+      "role": "transparent",
+      "stroke": "rule",
+      "fill": "transparent"
+    },
+    {
+      "id": "person-label",
+      "type": "text",
+      "x": 90,
+      "y": 115,
+      "width": 160,
+      "height": 24,
+      "text": "Requester",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "office",
+      "type": "rect",
+      "x": 340,
+      "y": 100,
+      "width": 220,
+      "height": 300,
+      "role": "transparent",
+      "stroke": "rule",
+      "fill": "transparent"
+    },
+    {
+      "id": "office-label",
+      "type": "text",
+      "x": 360,
+      "y": 115,
+      "width": 160,
+      "height": 24,
+      "text": "Office",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "approver",
+      "type": "rect",
+      "x": 610,
+      "y": 100,
+      "width": 220,
+      "height": 300,
+      "role": "transparent",
+      "stroke": "rule",
+      "fill": "transparent"
+    },
+    {
+      "id": "approver-label",
+      "type": "text",
+      "x": 630,
+      "y": 115,
+      "width": 160,
+      "height": 24,
+      "text": "Approver",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "p1",
+      "type": "roundRect",
+      "x": 100,
+      "y": 170,
+      "width": 160,
+      "height": 52,
+      "label": "Submit",
+      "role": "surface"
+    },
+    {
+      "id": "p2",
+      "type": "roundRect",
+      "x": 370,
+      "y": 230,
+      "width": 160,
+      "height": 52,
+      "label": "Inspect",
+      "role": "accent"
+    },
+    {
+      "id": "p3",
+      "type": "roundRect",
+      "x": 640,
+      "y": 290,
+      "width": 160,
+      "height": 52,
+      "label": "Approve",
+      "role": "success"
+    },
+    {
+      "id": "pa",
+      "type": "arrow",
+      "points": [
+        [
+          260,
+          196
+        ],
+        [
+          370,
+          256
+        ]
+      ],
+      "from": "p1",
+      "to": "p2",
+      "role": "muted"
+    },
+    {
+      "id": "pb",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          256
+        ],
+        [
+          640,
+          316
+        ]
+      ],
+      "from": "p2",
+      "to": "p3",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-procedure-chart.html",
+    "title": "Diagram Design — Procedure chart example"
+  },
+  "groups": [
+    {
+      "id": "procedure-lanes",
+      "members": [
+        "person",
+        "office",
+        "approver"
+      ]
+    }
+  ]
+}

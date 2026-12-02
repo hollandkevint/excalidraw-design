@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "type": "high-level",
+  "claim": "Raw events move through storage and transformation before reaching reports.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "ingest-zone",
+      "type": "rect",
+      "x": 0,
+      "y": 35,
+      "width": 163,
+      "height": 150,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "platform-zone",
+      "type": "rect",
+      "x": 204,
+      "y": 35,
+      "width": 337,
+      "height": 150,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "consumer-zone",
+      "type": "rect",
+      "x": 583,
+      "y": 35,
+      "width": 180,
+      "height": 150,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "source-heading",
+      "type": "text",
+      "x": 15,
+      "y": 49,
+      "width": 135,
+      "height": 22,
+      "text": "Ingestion",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "platform-heading",
+      "type": "text",
+      "x": 229,
+      "y": 49,
+      "width": 270,
+      "height": 22,
+      "text": "Data platform",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "consumer-heading",
+      "type": "text",
+      "x": 598,
+      "y": 49,
+      "width": 144,
+      "height": 22,
+      "text": "Consumption",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "intake",
+      "type": "rect",
+      "x": 15,
+      "y": 103,
+      "width": 131,
+      "height": 51,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Event intake"
+    },
+    {
+      "id": "storage",
+      "type": "rect",
+      "x": 221,
+      "y": 103,
+      "width": 137,
+      "height": 51,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Store"
+    },
+    {
+      "id": "transform",
+      "type": "rect",
+      "x": 382,
+      "y": 103,
+      "width": 137,
+      "height": 51,
+      "role": "accent",
+      "fill": "accent-tint",
+      "fontSize": 15,
+      "label": "Transform"
+    },
+    {
+      "id": "analysis",
+      "type": "rect",
+      "x": 597,
+      "y": 103,
+      "width": 149,
+      "height": 51,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Reporting"
+    },
+    {
+      "id": "flow-1",
+      "type": "arrow",
+      "points": [
+        [
+          146,
+          128
+        ],
+        [
+          221,
+          128
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "flow-2",
+      "type": "arrow",
+      "points": [
+        [
+          358,
+          128
+        ],
+        [
+          382,
+          128
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "flow-3",
+      "type": "arrow",
+      "points": [
+        [
+          519,
+          128
+        ],
+        [
+          597,
+          128
+        ]
+      ],
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-high-level.html",
+    "title": "Diagram Design — High-level example"
+  }
+}

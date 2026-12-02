@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1085" height="480" viewBox="0 0 1085 480">
+<title id="claim">Ownership routes from the product lead through domain leads to delivery teams.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Ownership routes from the product lead through domain leads to delivery teams.</tspan></text>
+<rect x="312" y="112" width="200" height="60" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="412" y="148.375">Product lead</tspan></text>
+<rect x="82" y="252" width="180" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="172" y="288.375">Data lead</tspan></text>
+<rect x="542" y="252" width="180" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="632" y="288.375">Platform lead</tspan></text>
+<rect x="32" y="392" width="160" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="112" y="426.375">Analytics</tspan></text>
+<rect x="212" y="392" width="160" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="292" y="426.375">Delivery</tspan></text>
+<rect x="532" y="392" width="160" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="612" y="426.375">Reliability</tspan></text>
+<polyline points="362,172 172,252" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="184.059,252.293 172,252 180.217,243.169" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="462,172 632,252" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="624.155,242.837 632,252 619.939,251.795" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172,312 112,392" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="122.56,386.17 112,392 114.64,380.23" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172,312 292,392" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="285.593,381.78 292,392 280.102,390.017" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="632,312 612,392" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="619.47,382.529 612,392 609.866,380.128" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "type": "venn",
+  "claim": "The strongest opportunity sits where customer need, business value, and feasibility overlap.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "need",
+      "type": "ellipse",
+      "x": 94,
+      "y": 36,
+      "width": 300,
+      "height": 190,
+      "fill": "transparent",
+      "role": "muted"
+    },
+    {
+      "id": "value",
+      "type": "ellipse",
+      "x": 279,
+      "y": 36,
+      "width": 300,
+      "height": 190,
+      "fill": "transparent",
+      "role": "muted"
+    },
+    {
+      "id": "feasibility",
+      "type": "ellipse",
+      "x": 187,
+      "y": 143,
+      "width": 300,
+      "height": 190,
+      "fill": "transparent",
+      "role": "accent"
+    },
+    {
+      "id": "need-label",
+      "type": "text",
+      "x": 111,
+      "y": 89,
+      "width": 215,
+      "height": 22,
+      "text": "Customer need",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "value-label",
+      "type": "text",
+      "x": 351,
+      "y": 89,
+      "width": 215,
+      "height": 22,
+      "text": "Business value",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "feasible-label",
+      "type": "text",
+      "x": 247,
+      "y": 273,
+      "width": 183,
+      "height": 22,
+      "text": "Feasibility",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "intersection-label",
+      "type": "text",
+      "x": 280,
+      "y": 174,
+      "width": 111,
+      "height": 22,
+      "text": "Opportunity",
+      "align": "center",
+      "fontSize": 15,
+      "role": "accent"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-venn.html",
+    "title": "Diagram Design — venn example"
+  }
+}

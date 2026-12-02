@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "type": "scatter",
+  "claim": "More enablement effort is associated with shorter time to value in this sample.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "axis-y",
+      "type": "line",
+      "points": [
+        [
+          132,
+          30
+        ],
+        [
+          132,
+          309
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "axis-x",
+      "type": "line",
+      "points": [
+        [
+          132,
+          309
+        ],
+        [
+          649,
+          309
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "axis-y-label",
+      "type": "text",
+      "x": 0,
+      "y": 29,
+      "width": 123,
+      "height": 22,
+      "text": "Time to value",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "axis-x-label",
+      "type": "text",
+      "x": 494,
+      "y": 322,
+      "width": 182,
+      "height": 22,
+      "text": "Enablement effort",
+      "align": "left",
+      "fontSize": 15,
+      "role": "ink"
+    },
+    {
+      "id": "sample-0",
+      "type": "ellipse",
+      "x": 177,
+      "y": 64,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-1",
+      "type": "ellipse",
+      "x": 238,
+      "y": 117,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-2",
+      "type": "ellipse",
+      "x": 274,
+      "y": 100,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-3",
+      "type": "ellipse",
+      "x": 330,
+      "y": 182,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-4",
+      "type": "ellipse",
+      "x": 387,
+      "y": 152,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-5",
+      "type": "ellipse",
+      "x": 428,
+      "y": 216,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-6",
+      "type": "ellipse",
+      "x": 489,
+      "y": 204,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "sample-7",
+      "type": "ellipse",
+      "x": 570,
+      "y": 256,
+      "width": 14,
+      "height": 14,
+      "role": "accent",
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-scatter.html",
+    "title": "Diagram Design — scatter example"
+  }
+}

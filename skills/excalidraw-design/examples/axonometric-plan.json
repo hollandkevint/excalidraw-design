@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "type": "axonometric-plan",
+  "claim": "Intake, focus work, and collaboration occupy separate zones on the floor.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "platform",
+      "type": "line",
+      "points": [
+        [
+          38,
+          140
+        ],
+        [
+          300,
+          30
+        ],
+        [
+          686,
+          170
+        ],
+        [
+          422,
+          282
+        ]
+      ],
+      "role": "rule-solid",
+      "closed": true,
+      "fill": "rule-solid",
+      "strokeWidth": 1
+    },
+    {
+      "id": "intake",
+      "type": "line",
+      "points": [
+        [
+          60,
+          140
+        ],
+        [
+          150,
+          102
+        ],
+        [
+          270,
+          148
+        ],
+        [
+          182,
+          185
+        ]
+      ],
+      "role": "surface",
+      "closed": true,
+      "fill": "surface",
+      "strokeWidth": 1
+    },
+    {
+      "id": "focus",
+      "type": "line",
+      "points": [
+        [
+          171,
+          94
+        ],
+        [
+          299,
+          42
+        ],
+        [
+          485,
+          111
+        ],
+        [
+          364,
+          164
+        ]
+      ],
+      "role": "accent-tint",
+      "closed": true,
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "collab",
+      "type": "line",
+      "points": [
+        [
+          218,
+          194
+        ],
+        [
+          492,
+          119
+        ],
+        [
+          666,
+          171
+        ],
+        [
+          423,
+          265
+        ]
+      ],
+      "role": "surface",
+      "closed": true,
+      "fill": "surface",
+      "strokeWidth": 1
+    },
+    {
+      "id": "focus-wall-a",
+      "type": "line",
+      "points": [
+        [
+          171,
+          94
+        ],
+        [
+          171,
+          62
+        ],
+        [
+          299,
+          11
+        ],
+        [
+          299,
+          42
+        ]
+      ],
+      "role": "accent"
+    },
+    {
+      "id": "focus-wall-b",
+      "type": "line",
+      "points": [
+        [
+          299,
+          11
+        ],
+        [
+          485,
+          80
+        ],
+        [
+          485,
+          111
+        ]
+      ],
+      "role": "accent"
+    },
+    {
+      "id": "intake-name",
+      "type": "text",
+      "x": 98,
+      "y": 133,
+      "width": 135,
+      "height": 22,
+      "text": "Intake",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "focus-name",
+      "type": "text",
+      "x": 242,
+      "y": 104,
+      "width": 158,
+      "height": 22,
+      "text": "Focus work",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "collab-name",
+      "type": "text",
+      "x": 408,
+      "y": 184,
+      "width": 171,
+      "height": 22,
+      "text": "Collaboration",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-axonometric-plan.html",
+    "title": "Diagram Design — Axonometric plan example"
+  }
+}

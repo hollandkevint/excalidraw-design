@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "type": "sbgn",
+  "claim": "A substrate is consumed by a process and produces a product inside one compartment.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "comp",
+      "type": "rect",
+      "x": 70,
+      "y": 100,
+      "width": 750,
+      "height": 300,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "sub",
+      "type": "ellipse",
+      "x": 130,
+      "y": 220,
+      "width": 150,
+      "height": 70,
+      "label": "Substrate",
+      "role": "surface"
+    },
+    {
+      "id": "proc",
+      "type": "rect",
+      "x": 370,
+      "y": 220,
+      "width": 150,
+      "height": 70,
+      "label": "Process",
+      "role": "accent"
+    },
+    {
+      "id": "prod",
+      "type": "ellipse",
+      "x": 610,
+      "y": 220,
+      "width": 150,
+      "height": 70,
+      "label": "Product",
+      "role": "success"
+    },
+    {
+      "id": "consume",
+      "type": "arrow",
+      "points": [
+        [
+          280,
+          255
+        ],
+        [
+          370,
+          255
+        ]
+      ],
+      "from": "sub",
+      "to": "proc",
+      "role": "muted"
+    },
+    {
+      "id": "produce",
+      "type": "arrow",
+      "points": [
+        [
+          520,
+          255
+        ],
+        [
+          610,
+          255
+        ]
+      ],
+      "from": "proc",
+      "to": "prod",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-sbgn.html",
+    "title": "Diagram Design — SBGN example"
+  }
+}

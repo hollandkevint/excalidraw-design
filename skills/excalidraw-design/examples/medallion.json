@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "type": "medallion",
+  "claim": "Raw inputs are refined through bronze, silver, and gold quality stages.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "bronze",
+      "type": "roundRect",
+      "x": 100,
+      "y": 200,
+      "width": 180,
+      "height": 72,
+      "label": "Bronze · raw",
+      "role": "surface"
+    },
+    {
+      "id": "silver",
+      "type": "roundRect",
+      "x": 360,
+      "y": 200,
+      "width": 180,
+      "height": 72,
+      "label": "Silver · clean",
+      "role": "accent"
+    },
+    {
+      "id": "gold",
+      "type": "roundRect",
+      "x": 620,
+      "y": 200,
+      "width": 180,
+      "height": 72,
+      "label": "Gold · trusted",
+      "role": "success"
+    },
+    {
+      "id": "m1",
+      "type": "arrow",
+      "points": [
+        [
+          280,
+          236
+        ],
+        [
+          360,
+          236
+        ]
+      ],
+      "from": "bronze",
+      "to": "silver",
+      "role": "muted"
+    },
+    {
+      "id": "m2",
+      "type": "arrow",
+      "points": [
+        [
+          540,
+          236
+        ],
+        [
+          620,
+          236
+        ]
+      ],
+      "from": "silver",
+      "to": "gold",
+      "role": "link"
+    },
+    {
+      "id": "mnote",
+      "type": "text",
+      "x": 110,
+      "y": 320,
+      "width": 680,
+      "height": 24,
+      "text": "source fidelity → quality → decision value",
+      "role": "muted",
+      "fontSize": 14,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion",
+    "title": "Medallion architecture — Azure Databricks"
+  }
+}

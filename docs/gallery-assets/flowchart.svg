@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="863" height="370" viewBox="0 0 863 370">
+<title id="claim">The policy check sends each request to approval or rejection.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The policy check sends each request to approval or rejection.</tspan></text>
+<rect x="32" y="195" width="150" height="61" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="107" y="231.875">Request</tspan></text>
+<polygon points="331,176 431,225 331,274 231,225" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="331" y="231.375">Policy check</tspan></text>
+<rect x="554" y="112" width="153" height="61" rx="0" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="630.5" y="148.875">Approve</tspan></text>
+<rect x="554" y="277" width="153" height="61" rx="0" fill="#edf2f6" stroke="#9e3126" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="630.5" y="313.875">Reject</tspan></text>
+<polyline points="182,225 231,225" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="220,220.05 231,225 220,229.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="431,225 488,225 488,142 554,142" fill="transparent" stroke="#226754" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="543,137.05 554,142 543,146.95" fill="none" stroke="#226754" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="431,225 488,225 488,307 554,307" fill="transparent" stroke="#9e3126" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="543,302.05 554,307 543,311.95" fill="none" stroke="#9e3126" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" xml:space="preserve"><tspan x="504" y="131">Pass</tspan></text>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" xml:space="preserve"><tspan x="504" y="296">Fail</tspan></text>
+</svg>

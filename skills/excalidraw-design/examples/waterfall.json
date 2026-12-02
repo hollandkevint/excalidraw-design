@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "type": "waterfall",
+  "claim": "Additions and deductions move capacity from 100 to 130.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "baseline",
+      "type": "line",
+      "points": [
+        [
+          17,
+          295
+        ],
+        [
+          658,
+          295
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "bar-0",
+      "type": "rect",
+      "x": 32,
+      "y": 125.0,
+      "width": 78,
+      "height": 170.0,
+      "role": "muted",
+      "fill": "surface"
+    },
+    {
+      "id": "value-0",
+      "type": "text",
+      "x": 27,
+      "y": 100.0,
+      "width": 88,
+      "height": 22,
+      "text": "100",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "stage-0",
+      "type": "text",
+      "x": 13,
+      "y": 308,
+      "width": 116,
+      "height": 22,
+      "text": "Start",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "level-0",
+      "type": "line",
+      "points": [
+        [
+          110,
+          125.0
+        ],
+        [
+          164,
+          125.0
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "bar-1",
+      "type": "rect",
+      "x": 164,
+      "y": 65.5,
+      "width": 78,
+      "height": 59.5,
+      "role": "accent",
+      "fill": "accent-tint"
+    },
+    {
+      "id": "value-1",
+      "type": "text",
+      "x": 159,
+      "y": 40.5,
+      "width": 88,
+      "height": 22,
+      "text": "+35",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "stage-1",
+      "type": "text",
+      "x": 145,
+      "y": 308,
+      "width": 116,
+      "height": 22,
+      "text": "Added",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "level-1",
+      "type": "line",
+      "points": [
+        [
+          242,
+          65.5
+        ],
+        [
+          296,
+          65.5
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "bar-2",
+      "type": "rect",
+      "x": 296,
+      "y": 65.5,
+      "width": 78,
+      "height": 34.0,
+      "role": "danger",
+      "fill": "surface"
+    },
+    {
+      "id": "value-2",
+      "type": "text",
+      "x": 291,
+      "y": 40.5,
+      "width": 88,
+      "height": 22,
+      "text": "−20",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "stage-2",
+      "type": "text",
+      "x": 277,
+      "y": 308,
+      "width": 116,
+      "height": 22,
+      "text": "Removed",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "level-2",
+      "type": "line",
+      "points": [
+        [
+          374,
+          99.5
+        ],
+        [
+          428,
+          99.5
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "bar-3",
+      "type": "rect",
+      "x": 428,
+      "y": 74.0,
+      "width": 78,
+      "height": 25.5,
+      "role": "accent",
+      "fill": "accent-tint"
+    },
+    {
+      "id": "value-3",
+      "type": "text",
+      "x": 423,
+      "y": 49.0,
+      "width": 88,
+      "height": 22,
+      "text": "+15",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "stage-3",
+      "type": "text",
+      "x": 409,
+      "y": 308,
+      "width": 116,
+      "height": 22,
+      "text": "Recovered",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "level-3",
+      "type": "line",
+      "points": [
+        [
+          506,
+          74.0
+        ],
+        [
+          560,
+          74.0
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "bar-4",
+      "type": "rect",
+      "x": 560,
+      "y": 74.0,
+      "width": 78,
+      "height": 221.0,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "value-4",
+      "type": "text",
+      "x": 555,
+      "y": 49.0,
+      "width": 88,
+      "height": 22,
+      "text": "130",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "stage-4",
+      "type": "text",
+      "x": 541,
+      "y": 308,
+      "width": 116,
+      "height": 22,
+      "text": "End",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-waterfall.html",
+    "title": "Diagram Design — waterfall example"
+  }
+}

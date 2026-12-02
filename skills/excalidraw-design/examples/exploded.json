@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "type": "exploded",
+  "claim": "The interface, service, and data layers align when the stack comes together.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "interface",
+      "type": "line",
+      "points": [
+        [
+          70,
+          60
+        ],
+        [
+          240,
+          27
+        ],
+        [
+          425,
+          60
+        ],
+        [
+          255,
+          92
+        ]
+      ],
+      "role": "accent-tint",
+      "closed": true,
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "interface-side",
+      "type": "line",
+      "points": [
+        [
+          70,
+          60
+        ],
+        [
+          70,
+          73
+        ],
+        [
+          255,
+          106
+        ],
+        [
+          425,
+          73
+        ],
+        [
+          425,
+          60
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "interface-label",
+      "type": "text",
+      "x": 169,
+      "y": 47,
+      "width": 163,
+      "height": 22,
+      "text": "Interface",
+      "align": "center",
+      "fontSize": 17,
+      "role": "ink"
+    },
+    {
+      "id": "interface-guides",
+      "type": "line",
+      "points": [
+        [
+          255,
+          106
+        ],
+        [
+          255,
+          131
+        ]
+      ],
+      "role": "soft",
+      "dash": true
+    },
+    {
+      "id": "service",
+      "type": "line",
+      "points": [
+        [
+          70,
+          150
+        ],
+        [
+          240,
+          117
+        ],
+        [
+          425,
+          150
+        ],
+        [
+          255,
+          182
+        ]
+      ],
+      "role": "surface",
+      "closed": true,
+      "fill": "surface",
+      "strokeWidth": 1
+    },
+    {
+      "id": "service-side",
+      "type": "line",
+      "points": [
+        [
+          70,
+          150
+        ],
+        [
+          70,
+          163
+        ],
+        [
+          255,
+          196
+        ],
+        [
+          425,
+          163
+        ],
+        [
+          425,
+          150
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "service-label",
+      "type": "text",
+      "x": 169,
+      "y": 137,
+      "width": 163,
+      "height": 22,
+      "text": "Service",
+      "align": "center",
+      "fontSize": 17,
+      "role": "ink"
+    },
+    {
+      "id": "service-guides",
+      "type": "line",
+      "points": [
+        [
+          255,
+          196
+        ],
+        [
+          255,
+          221
+        ]
+      ],
+      "role": "soft",
+      "dash": true
+    },
+    {
+      "id": "data",
+      "type": "line",
+      "points": [
+        [
+          70,
+          240
+        ],
+        [
+          240,
+          207
+        ],
+        [
+          425,
+          240
+        ],
+        [
+          255,
+          272
+        ]
+      ],
+      "role": "rule-solid",
+      "closed": true,
+      "fill": "rule-solid",
+      "strokeWidth": 1
+    },
+    {
+      "id": "data-side",
+      "type": "line",
+      "points": [
+        [
+          70,
+          240
+        ],
+        [
+          70,
+          253
+        ],
+        [
+          255,
+          286
+        ],
+        [
+          425,
+          253
+        ],
+        [
+          425,
+          240
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "data-label",
+      "type": "text",
+      "x": 169,
+      "y": 227,
+      "width": 163,
+      "height": 22,
+      "text": "Data",
+      "align": "center",
+      "fontSize": 17,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-exploded.html",
+    "title": "Diagram Design — exploded example"
+  }
+}

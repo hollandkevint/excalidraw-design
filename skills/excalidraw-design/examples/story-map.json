@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "type": "story-map",
+  "claim": "The first release lets a user find, evaluate, and sample a dataset.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "activity-0",
+      "type": "rect",
+      "x": 110,
+      "y": 23,
+      "width": 204,
+      "height": 56,
+      "role": "muted",
+      "fill": "surface",
+      "label": "Discover"
+    },
+    {
+      "id": "first-0",
+      "type": "rect",
+      "x": 110,
+      "y": 114,
+      "width": 204,
+      "height": 52,
+      "role": "rule-solid",
+      "fill": "paper",
+      "fontSize": 15,
+      "label": "Find a dataset"
+    },
+    {
+      "id": "later-0",
+      "type": "rect",
+      "x": 110,
+      "y": 205,
+      "width": 204,
+      "height": 52,
+      "role": "rule-solid",
+      "fill": "paper",
+      "fontSize": 15,
+      "label": "Save a search"
+    },
+    {
+      "id": "activity-1",
+      "type": "rect",
+      "x": 335,
+      "y": 23,
+      "width": 204,
+      "height": 56,
+      "role": "muted",
+      "fill": "surface",
+      "label": "Evaluate"
+    },
+    {
+      "id": "first-1",
+      "type": "rect",
+      "x": 335,
+      "y": 114,
+      "width": 204,
+      "height": 52,
+      "role": "rule-solid",
+      "fill": "paper",
+      "fontSize": 15,
+      "label": "Read definitions"
+    },
+    {
+      "id": "later-1",
+      "type": "rect",
+      "x": 335,
+      "y": 205,
+      "width": 204,
+      "height": 52,
+      "role": "rule-solid",
+      "fill": "paper",
+      "fontSize": 15,
+      "label": "Compare versions"
+    },
+    {
+      "id": "activity-2",
+      "type": "rect",
+      "x": 560,
+      "y": 23,
+      "width": 204,
+      "height": 56,
+      "role": "muted",
+      "fill": "surface",
+      "label": "Use"
+    },
+    {
+      "id": "first-2",
+      "type": "rect",
+      "x": 560,
+      "y": 114,
+      "width": 204,
+      "height": 52,
+      "role": "rule-solid",
+      "fill": "paper",
+      "fontSize": 15,
+      "label": "Export a sample"
+    },
+    {
+      "id": "later-2",
+      "type": "rect",
+      "x": 560,
+      "y": 205,
+      "width": 204,
+      "height": 52,
+      "role": "rule-solid",
+      "fill": "paper",
+      "fontSize": 15,
+      "label": "Schedule an export"
+    },
+    {
+      "id": "first-label",
+      "type": "text",
+      "x": 9,
+      "y": 130,
+      "width": 92,
+      "height": 22,
+      "text": "First release",
+      "align": "left",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "later-label",
+      "type": "text",
+      "x": 9,
+      "y": 221,
+      "width": 92,
+      "height": 22,
+      "text": "Later",
+      "align": "left",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "release-cut",
+      "type": "line",
+      "points": [
+        [
+          7,
+          185
+        ],
+        [
+          767,
+          185
+        ]
+      ],
+      "role": "accent"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-story-map.html",
+    "title": "Diagram Design — story-map example"
+  }
+}

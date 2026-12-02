@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "type": "process",
+  "claim": "A cross-functional process turns an intake into a shaped, reviewed, and published data product.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "intake",
+      "type": "roundRect",
+      "x": 80,
+      "y": 180,
+      "width": 180,
+      "height": 64,
+      "label": "Intake",
+      "role": "surface"
+    },
+    {
+      "id": "shape",
+      "type": "roundRect",
+      "x": 350,
+      "y": 180,
+      "width": 180,
+      "height": 64,
+      "label": "Shape / review",
+      "role": "accent"
+    },
+    {
+      "id": "publish",
+      "type": "roundRect",
+      "x": 620,
+      "y": 180,
+      "width": 180,
+      "height": 64,
+      "label": "Publish",
+      "role": "success"
+    },
+    {
+      "id": "i1",
+      "type": "text",
+      "x": 90,
+      "y": 280,
+      "width": 160,
+      "height": 24,
+      "text": "requester",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "i2",
+      "type": "text",
+      "x": 360,
+      "y": 280,
+      "width": 160,
+      "height": 24,
+      "text": "data team",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "i3",
+      "type": "text",
+      "x": 630,
+      "y": 280,
+      "width": 160,
+      "height": 24,
+      "text": "consumer",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "p1",
+      "type": "arrow",
+      "points": [
+        [
+          260,
+          212
+        ],
+        [
+          350,
+          212
+        ]
+      ],
+      "from": "intake",
+      "to": "shape",
+      "role": "muted"
+    },
+    {
+      "id": "p2",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          212
+        ],
+        [
+          620,
+          212
+        ]
+      ],
+      "from": "shape",
+      "to": "publish",
+      "role": "link"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-process.html",
+    "title": "Diagram Design — Process example"
+  }
+}

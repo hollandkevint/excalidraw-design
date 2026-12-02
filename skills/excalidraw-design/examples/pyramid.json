@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "type": "pyramid",
+  "claim": "Evidence supports progressively narrower choices until one decision remains.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "tier-0",
+      "type": "line",
+      "points": [
+        [
+          302.5,
+          25
+        ],
+        [
+          417.5,
+          25
+        ],
+        [
+          477.5,
+          81
+        ],
+        [
+          242.5,
+          81
+        ]
+      ],
+      "role": "accent-tint",
+      "closed": true,
+      "fill": "accent-tint",
+      "strokeWidth": 1
+    },
+    {
+      "id": "tier-0-label",
+      "type": "text",
+      "x": 268,
+      "y": 42,
+      "width": 184,
+      "height": 22,
+      "text": "Decision",
+      "align": "center",
+      "fontSize": 16,
+      "role": "accent"
+    },
+    {
+      "id": "tier-1",
+      "type": "line",
+      "points": [
+        [
+          242.5,
+          87
+        ],
+        [
+          477.5,
+          87
+        ],
+        [
+          537.5,
+          143
+        ],
+        [
+          182.5,
+          143
+        ]
+      ],
+      "role": "surface",
+      "closed": true,
+      "fill": "surface",
+      "strokeWidth": 1
+    },
+    {
+      "id": "tier-1-label",
+      "type": "text",
+      "x": 268,
+      "y": 104,
+      "width": 184,
+      "height": 22,
+      "text": "Options",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "tier-2",
+      "type": "line",
+      "points": [
+        [
+          182.5,
+          149
+        ],
+        [
+          537.5,
+          149
+        ],
+        [
+          597.5,
+          205
+        ],
+        [
+          122.5,
+          205
+        ]
+      ],
+      "role": "surface",
+      "closed": true,
+      "fill": "surface",
+      "strokeWidth": 1
+    },
+    {
+      "id": "tier-2-label",
+      "type": "text",
+      "x": 268,
+      "y": 166,
+      "width": 184,
+      "height": 22,
+      "text": "Priorities",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "tier-3",
+      "type": "line",
+      "points": [
+        [
+          122.5,
+          211
+        ],
+        [
+          597.5,
+          211
+        ],
+        [
+          657.5,
+          267
+        ],
+        [
+          62.5,
+          267
+        ]
+      ],
+      "role": "surface",
+      "closed": true,
+      "fill": "surface",
+      "strokeWidth": 1
+    },
+    {
+      "id": "tier-3-label",
+      "type": "text",
+      "x": 268,
+      "y": 228,
+      "width": 184,
+      "height": 22,
+      "text": "Evidence",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-pyramid.html",
+    "title": "Diagram Design — pyramid example"
+  }
+}

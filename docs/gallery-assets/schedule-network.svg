@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1113" height="446" viewBox="0 0 1113 446">
+<title id="claim">The critical path runs through discovery, build, and release while review has float.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The critical path runs through discovery, build, and release while review has float.</tspan></text>
+<rect x="32" y="252" width="140" height="62" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="102" y="289.375">Discover</tspan></text>
+<rect x="252" y="152" width="140" height="62" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="322" y="189.375">Build</tspan></text>
+<rect x="252" y="352" width="140" height="62" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="322" y="389.375">Review</tspan></text>
+<rect x="512" y="252" width="140" height="62" rx="12" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="582" y="289.375">Release</tspan></text>
+<polyline points="172,272 252,182" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="240.992,186.933 252,182 248.392,193.51" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172,292 252,382" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="248.392,370.49 252,382 240.992,377.067" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392,182 512,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="506.17,261.44 512,272 500.23,269.36" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392,382 512,292" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="500.23,294.64 512,292 506.17,302.56" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#9e3126" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="422" y="125">critical path</tspan></text>
+</svg>

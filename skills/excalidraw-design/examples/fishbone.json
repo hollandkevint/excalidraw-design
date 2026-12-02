@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "type": "fishbone",
+  "claim": "Four categories of hypotheses help investigate late reports.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "spine",
+      "type": "arrow",
+      "points": [
+        [
+          10,
+          177
+        ],
+        [
+          599,
+          177
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "effect",
+      "type": "rect",
+      "x": 601,
+      "y": 148,
+      "width": 144,
+      "height": 58,
+      "role": "accent",
+      "fill": "accent-tint",
+      "label": "Late reports"
+    },
+    {
+      "id": "branch-0",
+      "type": "text",
+      "x": 115,
+      "y": 50,
+      "width": 160,
+      "height": 29,
+      "text": "People",
+      "align": "left",
+      "fontSize": 18,
+      "role": "ink"
+    },
+    {
+      "id": "bone-0",
+      "type": "line",
+      "points": [
+        [
+          135,
+          80
+        ],
+        [
+          229,
+          177
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "hypothesis-0",
+      "type": "line",
+      "points": [
+        [
+          33,
+          109.0
+        ],
+        [
+          183,
+          109.0
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "detail-0",
+      "type": "text",
+      "x": 33,
+      "y": 87.0,
+      "width": 150,
+      "height": 22,
+      "text": "No on-call owner",
+      "align": "left",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "branch-1",
+      "type": "text",
+      "x": 340,
+      "y": 50,
+      "width": 160,
+      "height": 29,
+      "text": "Process",
+      "align": "left",
+      "fontSize": 18,
+      "role": "ink"
+    },
+    {
+      "id": "bone-1",
+      "type": "line",
+      "points": [
+        [
+          360,
+          80
+        ],
+        [
+          454,
+          177
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "hypothesis-1",
+      "type": "line",
+      "points": [
+        [
+          258,
+          109.0
+        ],
+        [
+          408,
+          109.0
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "detail-1",
+      "type": "text",
+      "x": 258,
+      "y": 87.0,
+      "width": 150,
+      "height": 22,
+      "text": "Manual sign-off",
+      "align": "left",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "branch-2",
+      "type": "text",
+      "x": 216,
+      "y": 301,
+      "width": 160,
+      "height": 29,
+      "text": "Platform",
+      "align": "left",
+      "fontSize": 18,
+      "role": "ink"
+    },
+    {
+      "id": "bone-2",
+      "type": "line",
+      "points": [
+        [
+          236,
+          296
+        ],
+        [
+          330,
+          177
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "hypothesis-2",
+      "type": "line",
+      "points": [
+        [
+          134,
+          270
+        ],
+        [
+          284,
+          270
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "detail-2",
+      "type": "text",
+      "x": 134,
+      "y": 248,
+      "width": 150,
+      "height": 22,
+      "text": "Late source load",
+      "align": "left",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "branch-3",
+      "type": "text",
+      "x": 457,
+      "y": 301,
+      "width": 160,
+      "height": 29,
+      "text": "Policy",
+      "align": "left",
+      "fontSize": 18,
+      "role": "ink"
+    },
+    {
+      "id": "bone-3",
+      "type": "line",
+      "points": [
+        [
+          477,
+          296
+        ],
+        [
+          571,
+          177
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "hypothesis-3",
+      "type": "line",
+      "points": [
+        [
+          375,
+          270
+        ],
+        [
+          525,
+          270
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "detail-3",
+      "type": "text",
+      "x": 375,
+      "y": 248,
+      "width": 150,
+      "height": 22,
+      "text": "End-of-day cutoff",
+      "align": "left",
+      "fontSize": 14,
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-fishbone.html",
+    "title": "Diagram Design — fishbone example"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "type": "nested",
+  "claim": "A product contains a platform boundary, which contains a service and its datastore.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "outer",
+      "type": "rect",
+      "x": 70,
+      "y": 90,
+      "width": 760,
+      "height": 330,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "product-label",
+      "type": "text",
+      "x": 90,
+      "y": 115,
+      "width": 160,
+      "height": 24,
+      "text": "Product",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "platform",
+      "type": "rect",
+      "x": 150,
+      "y": 150,
+      "width": 600,
+      "height": 220,
+      "role": "transparent",
+      "stroke": "rule",
+      "fill": "transparent"
+    },
+    {
+      "id": "platform-label",
+      "type": "text",
+      "x": 170,
+      "y": 175,
+      "width": 160,
+      "height": 24,
+      "text": "Platform",
+      "role": "muted",
+      "fontSize": 14
+    },
+    {
+      "id": "service",
+      "type": "roundRect",
+      "x": 230,
+      "y": 220,
+      "width": 180,
+      "height": 64,
+      "label": "Service",
+      "role": "accent"
+    },
+    {
+      "id": "store",
+      "type": "roundRect",
+      "x": 510,
+      "y": 220,
+      "width": 160,
+      "height": 64,
+      "label": "Datastore",
+      "role": "surface"
+    },
+    {
+      "id": "ns",
+      "type": "arrow",
+      "points": [
+        [
+          410,
+          252
+        ],
+        [
+          510,
+          252
+        ]
+      ],
+      "from": "service",
+      "to": "store",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-nested.html",
+    "title": "Diagram Design — Nested example"
+  },
+  "groups": [
+    {
+      "id": "product-group",
+      "members": [
+        "outer",
+        "platform",
+        "service",
+        "store"
+      ]
+    }
+  ]
+}

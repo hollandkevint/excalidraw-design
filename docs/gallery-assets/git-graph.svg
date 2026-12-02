@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1018" height="324" viewBox="0 0 1018 324">
+<title id="claim">A feature branch merges into the release line while a hotfix is backported.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">A feature branch merges into the release line while a hotfix is backported.</tspan></text>
+<polyline points="32,202 732,202" fill="transparent" stroke="#bfcbd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="142,202 262,142 402,142 522,202" fill="transparent" stroke="#155d8c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="402,202 522,262 652,262 732,202" fill="transparent" stroke="#8b500a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="122" cy="202" rx="30" ry="30" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="122" y="208.375">main</tspan></text>
+<ellipse cx="262" cy="142" rx="30" ry="30" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="262" y="148.375">feat</tspan></text>
+<ellipse cx="402" cy="142" rx="30" ry="30" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="402" y="148.375">feat</tspan></text>
+<ellipse cx="522" cy="262" rx="30" ry="30" fill="#edf2f6" stroke="#8b500a" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="522" y="268.375">fix</tspan></text>
+<ellipse cx="717" cy="202" rx="45" ry="30" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="717" y="208.375">release</tspan></text>
+</svg>

@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "type": "journey",
+  "claim": "Confidence dips when the customer needs access during adoption.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "confidence",
+      "type": "line",
+      "points": [
+        [
+          90,
+          191
+        ],
+        [
+          280,
+          130
+        ],
+        [
+          470,
+          163
+        ],
+        [
+          660,
+          69
+        ]
+      ],
+      "role": "accent",
+      "strokeWidth": 3
+    },
+    {
+      "id": "feeling-axis",
+      "type": "text",
+      "x": 0,
+      "y": 42,
+      "width": 115,
+      "height": 22,
+      "text": "Confidence",
+      "align": "left",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "moment-0",
+      "type": "ellipse",
+      "x": 82,
+      "y": 183,
+      "width": 16,
+      "height": 16,
+      "role": "accent",
+      "fill": "paper",
+      "strokeWidth": 2
+    },
+    {
+      "id": "stage-0",
+      "type": "text",
+      "x": 5,
+      "y": 225,
+      "width": 170,
+      "height": 22,
+      "text": "Discover",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "note-0",
+      "type": "text",
+      "x": 5,
+      "y": 252,
+      "width": 170,
+      "height": 22,
+      "text": "Unsure where to start",
+      "align": "center",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "guide-0",
+      "type": "line",
+      "points": [
+        [
+          90,
+          201
+        ],
+        [
+          90,
+          215
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "moment-1",
+      "type": "ellipse",
+      "x": 272,
+      "y": 122,
+      "width": 16,
+      "height": 16,
+      "role": "accent",
+      "fill": "paper",
+      "strokeWidth": 2
+    },
+    {
+      "id": "stage-1",
+      "type": "text",
+      "x": 195,
+      "y": 225,
+      "width": 170,
+      "height": 22,
+      "text": "Try",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "note-1",
+      "type": "text",
+      "x": 195,
+      "y": 252,
+      "width": 170,
+      "height": 22,
+      "text": "Finds a sample",
+      "align": "center",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "guide-1",
+      "type": "line",
+      "points": [
+        [
+          280,
+          140
+        ],
+        [
+          280,
+          215
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "moment-2",
+      "type": "ellipse",
+      "x": 462,
+      "y": 155,
+      "width": 16,
+      "height": 16,
+      "role": "accent",
+      "fill": "paper",
+      "strokeWidth": 2
+    },
+    {
+      "id": "stage-2",
+      "type": "text",
+      "x": 385,
+      "y": 225,
+      "width": 170,
+      "height": 22,
+      "text": "Adopt",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "note-2",
+      "type": "text",
+      "x": 385,
+      "y": 252,
+      "width": 170,
+      "height": 22,
+      "text": "Needs access",
+      "align": "center",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "guide-2",
+      "type": "line",
+      "points": [
+        [
+          470,
+          173
+        ],
+        [
+          470,
+          215
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "moment-3",
+      "type": "ellipse",
+      "x": 652,
+      "y": 61,
+      "width": 16,
+      "height": 16,
+      "role": "accent",
+      "fill": "paper",
+      "strokeWidth": 2
+    },
+    {
+      "id": "stage-3",
+      "type": "text",
+      "x": 575,
+      "y": 225,
+      "width": 170,
+      "height": 22,
+      "text": "Advocate",
+      "align": "center",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "note-3",
+      "type": "text",
+      "x": 575,
+      "y": 252,
+      "width": 170,
+      "height": 22,
+      "text": "Shares a result",
+      "align": "center",
+      "fontSize": 14,
+      "role": "muted"
+    },
+    {
+      "id": "guide-3",
+      "type": "line",
+      "points": [
+        [
+          660,
+          79
+        ],
+        [
+          660,
+          215
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-journey.html",
+    "title": "Diagram Design — journey example"
+  }
+}

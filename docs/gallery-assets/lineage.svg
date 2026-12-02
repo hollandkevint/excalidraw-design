@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="944" height="312" viewBox="0 0 944 312">
+<title id="claim">Two source tables feed the daily model behind the order rate report.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Two source tables feed the daily model behind the order rate report.</tspan></text>
+<rect x="32" y="112" width="170" height="58" rx="11.6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="117" y="147.375">Orders table</tspan></text>
+<rect x="32" y="222" width="170" height="58" rx="11.6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="117" y="257.375">Events table</tspan></text>
+<rect x="312" y="162" width="190" height="64" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="407" y="200.375">Daily model</tspan></text>
+<rect x="582" y="162" width="220" height="64" rx="12" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="692" y="200.375">Order rate report</tspan></text>
+<polyline points="202,141 312,187" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="303.761,178.189 312,187 299.942,187.323" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="202,251 312,201" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="299.938,201.046 312,201 304.034,210.058" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="502,194 577,194" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="566,189.05 577,194 566,198.95" fill="none" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

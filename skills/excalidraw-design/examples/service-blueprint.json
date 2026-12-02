@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "type": "service-blueprint",
+  "claim": "The dataset page depends on a backstage access check.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "layer-0",
+      "type": "text",
+      "x": 0,
+      "y": 55,
+      "width": 100,
+      "height": 22,
+      "text": "Customer",
+      "align": "left",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "cell-0-0",
+      "type": "rect",
+      "x": 122,
+      "y": 34,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Search catalog"
+    },
+    {
+      "id": "cell-0-1",
+      "type": "rect",
+      "x": 345,
+      "y": 34,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Open dataset"
+    },
+    {
+      "id": "cell-0-2",
+      "type": "rect",
+      "x": 568,
+      "y": 34,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Submit feedback"
+    },
+    {
+      "id": "layer-1",
+      "type": "text",
+      "x": 0,
+      "y": 149,
+      "width": 100,
+      "height": 22,
+      "text": "Frontstage",
+      "align": "left",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "cell-1-0",
+      "type": "rect",
+      "x": 122,
+      "y": 128,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Results list"
+    },
+    {
+      "id": "touchpoint-1-0",
+      "type": "arrow",
+      "points": [
+        [
+          222,
+          100
+        ],
+        [
+          222,
+          128
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "cell-1-1",
+      "type": "rect",
+      "x": 345,
+      "y": 128,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Dataset page"
+    },
+    {
+      "id": "touchpoint-1-1",
+      "type": "arrow",
+      "points": [
+        [
+          445,
+          100
+        ],
+        [
+          445,
+          128
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "cell-1-2",
+      "type": "rect",
+      "x": 568,
+      "y": 128,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Feedback form"
+    },
+    {
+      "id": "touchpoint-1-2",
+      "type": "arrow",
+      "points": [
+        [
+          668,
+          100
+        ],
+        [
+          668,
+          128
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "layer-2",
+      "type": "text",
+      "x": 0,
+      "y": 243,
+      "width": 100,
+      "height": 22,
+      "text": "Backstage",
+      "align": "left",
+      "fontSize": 16,
+      "role": "muted"
+    },
+    {
+      "id": "cell-2-0",
+      "type": "rect",
+      "x": 122,
+      "y": 222,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Index refresh"
+    },
+    {
+      "id": "touchpoint-2-0",
+      "type": "arrow",
+      "points": [
+        [
+          222,
+          194
+        ],
+        [
+          222,
+          222
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "cell-2-1",
+      "type": "rect",
+      "x": 345,
+      "y": 222,
+      "width": 200,
+      "height": 66,
+      "role": "accent",
+      "fill": "accent-tint",
+      "fontSize": 16,
+      "label": "Policy check"
+    },
+    {
+      "id": "touchpoint-2-1",
+      "type": "arrow",
+      "points": [
+        [
+          445,
+          194
+        ],
+        [
+          445,
+          222
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "cell-2-2",
+      "type": "rect",
+      "x": 568,
+      "y": 222,
+      "width": 200,
+      "height": 66,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 16,
+      "label": "Notify data owner"
+    },
+    {
+      "id": "touchpoint-2-2",
+      "type": "arrow",
+      "points": [
+        [
+          668,
+          194
+        ],
+        [
+          668,
+          222
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "visibility",
+      "type": "line",
+      "points": [
+        [
+          0,
+          209
+        ],
+        [
+          770,
+          209
+        ]
+      ],
+      "role": "accent",
+      "dash": true
+    },
+    {
+      "id": "visibility-label",
+      "type": "text",
+      "x": 0,
+      "y": 185,
+      "width": 108,
+      "height": 22,
+      "text": "Visibility line",
+      "align": "left",
+      "fontSize": 13,
+      "role": "accent"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-service-blueprint.html",
+    "title": "Diagram Design — service-blueprint example"
+  }
+}

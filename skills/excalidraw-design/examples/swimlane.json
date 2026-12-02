@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "type": "swimlane",
+  "claim": "Operations hands a customer report to engineering after triage.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "lane-0",
+      "type": "rect",
+      "x": 0,
+      "y": 18,
+      "width": 718,
+      "height": 112,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "owner-0",
+      "type": "text",
+      "x": 15,
+      "y": 62,
+      "width": 111,
+      "height": 22,
+      "text": "Customer",
+      "align": "left",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "task-0",
+      "type": "rect",
+      "x": 133,
+      "y": 43,
+      "width": 158,
+      "height": 60,
+      "role": "muted",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Submit problem"
+    },
+    {
+      "id": "lane-1",
+      "type": "rect",
+      "x": 0,
+      "y": 130,
+      "width": 718,
+      "height": 112,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "owner-1",
+      "type": "text",
+      "x": 15,
+      "y": 174,
+      "width": 111,
+      "height": 22,
+      "text": "Operations",
+      "align": "left",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "task-1",
+      "type": "rect",
+      "x": 334,
+      "y": 155,
+      "width": 158,
+      "height": 60,
+      "role": "accent",
+      "fill": "accent-tint",
+      "fontSize": 15,
+      "label": "Triage issue"
+    },
+    {
+      "id": "lane-2",
+      "type": "rect",
+      "x": 0,
+      "y": 242,
+      "width": 718,
+      "height": 112,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "owner-2",
+      "type": "text",
+      "x": 15,
+      "y": 286,
+      "width": 111,
+      "height": 22,
+      "text": "Engineering",
+      "align": "left",
+      "fontSize": 16,
+      "role": "ink"
+    },
+    {
+      "id": "task-2",
+      "type": "rect",
+      "x": 535,
+      "y": 267,
+      "width": 158,
+      "height": 60,
+      "role": "muted",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Resolve bug"
+    },
+    {
+      "id": "owner-1-handoff",
+      "type": "arrow",
+      "points": [
+        [
+          291,
+          73
+        ],
+        [
+          310,
+          73
+        ],
+        [
+          310,
+          185
+        ],
+        [
+          334,
+          185
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "owner-2-handoff",
+      "type": "arrow",
+      "points": [
+        [
+          492,
+          185
+        ],
+        [
+          515,
+          185
+        ],
+        [
+          515,
+          297
+        ],
+        [
+          535,
+          297
+        ]
+      ],
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-swimlane.html",
+    "title": "Diagram Design — Swimlane example"
+  }
+}

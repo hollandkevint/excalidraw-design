@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "type": "packet-structure",
+  "claim": "The 64-bit frame reserves half its width for the payload.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "bits-0",
+      "type": "rect",
+      "x": 30,
+      "y": 72,
+      "width": 80,
+      "height": 76,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Version"
+    },
+    {
+      "id": "bits-1",
+      "type": "rect",
+      "x": 110,
+      "y": 72,
+      "width": 80,
+      "height": 76,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Flags"
+    },
+    {
+      "id": "bits-2",
+      "type": "rect",
+      "x": 190,
+      "y": 72,
+      "width": 320,
+      "height": 76,
+      "role": "accent",
+      "fill": "accent-tint",
+      "fontSize": 15,
+      "label": "Payload"
+    },
+    {
+      "id": "bits-3",
+      "type": "rect",
+      "x": 510,
+      "y": 72,
+      "width": 160,
+      "height": 76,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Checksum"
+    },
+    {
+      "id": "tick-0",
+      "type": "line",
+      "points": [
+        [
+          30,
+          57
+        ],
+        [
+          30,
+          68
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "offset-0",
+      "type": "text",
+      "x": 10,
+      "y": 32,
+      "width": 40,
+      "height": 22,
+      "text": "0",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "tick-1",
+      "type": "line",
+      "points": [
+        [
+          110,
+          57
+        ],
+        [
+          110,
+          68
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "offset-1",
+      "type": "text",
+      "x": 90,
+      "y": 32,
+      "width": 40,
+      "height": 22,
+      "text": "8",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "tick-2",
+      "type": "line",
+      "points": [
+        [
+          190,
+          57
+        ],
+        [
+          190,
+          68
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "offset-2",
+      "type": "text",
+      "x": 170,
+      "y": 32,
+      "width": 40,
+      "height": 22,
+      "text": "16",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "tick-3",
+      "type": "line",
+      "points": [
+        [
+          510,
+          57
+        ],
+        [
+          510,
+          68
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "offset-3",
+      "type": "text",
+      "x": 490,
+      "y": 32,
+      "width": 40,
+      "height": 22,
+      "text": "48",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "tick-4",
+      "type": "line",
+      "points": [
+        [
+          670,
+          57
+        ],
+        [
+          670,
+          68
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "offset-4",
+      "type": "text",
+      "x": 650,
+      "y": 32,
+      "width": 40,
+      "height": 22,
+      "text": "64",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-packet-structure.html",
+    "title": "Diagram Design — packet-structure example"
+  }
+}

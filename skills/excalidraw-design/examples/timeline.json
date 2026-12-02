@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "type": "timeline",
+  "claim": "The program moves through discovery, pilot, rollout, and measurement over time.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "axis",
+      "type": "line",
+      "points": [
+        [
+          90,
+          250
+        ],
+        [
+          810,
+          250
+        ]
+      ],
+      "role": "rule-solid",
+      "strokeWidth": 3
+    },
+    {
+      "id": "t1",
+      "type": "ellipse",
+      "x": 110,
+      "y": 214,
+      "width": 140,
+      "height": 72,
+      "label": "Discovery",
+      "role": "surface"
+    },
+    {
+      "id": "t2",
+      "type": "ellipse",
+      "x": 310,
+      "y": 214,
+      "width": 110,
+      "height": 72,
+      "label": "Pilot",
+      "role": "accent"
+    },
+    {
+      "id": "t3",
+      "type": "ellipse",
+      "x": 510,
+      "y": 214,
+      "width": 110,
+      "height": 72,
+      "label": "Rollout",
+      "role": "surface"
+    },
+    {
+      "id": "t4",
+      "type": "ellipse",
+      "x": 710,
+      "y": 214,
+      "width": 110,
+      "height": 72,
+      "label": "Measure",
+      "role": "success"
+    },
+    {
+      "id": "d1",
+      "type": "text",
+      "x": 115,
+      "y": 305,
+      "width": 100,
+      "height": 24,
+      "text": "Q1",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "d2",
+      "type": "text",
+      "x": 315,
+      "y": 305,
+      "width": 100,
+      "height": 24,
+      "text": "Q2",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "d3",
+      "type": "text",
+      "x": 515,
+      "y": 305,
+      "width": 100,
+      "height": 24,
+      "text": "Q3",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "d4",
+      "type": "text",
+      "x": 715,
+      "y": 305,
+      "width": 100,
+      "height": 24,
+      "text": "Q4",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-timeline.html",
+    "title": "Diagram Design — timeline example"
+  }
+}

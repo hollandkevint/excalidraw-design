@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "type": "steps",
+  "claim": "A reliable delivery method moves from framing through build, check, and release.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "s1",
+      "type": "roundRect",
+      "x": 70,
+      "y": 200,
+      "width": 160,
+      "height": 72,
+      "label": "1 · Frame",
+      "role": "surface"
+    },
+    {
+      "id": "s2",
+      "type": "roundRect",
+      "x": 290,
+      "y": 200,
+      "width": 160,
+      "height": 72,
+      "label": "2 · Build",
+      "role": "accent"
+    },
+    {
+      "id": "s3",
+      "type": "roundRect",
+      "x": 510,
+      "y": 200,
+      "width": 160,
+      "height": 72,
+      "label": "3 · Check",
+      "role": "surface"
+    },
+    {
+      "id": "s4",
+      "type": "roundRect",
+      "x": 730,
+      "y": 200,
+      "width": 120,
+      "height": 72,
+      "label": "4 · Ship",
+      "role": "success"
+    },
+    {
+      "id": "s12",
+      "type": "arrow",
+      "points": [
+        [
+          230,
+          236
+        ],
+        [
+          290,
+          236
+        ]
+      ],
+      "from": "s1",
+      "to": "s2",
+      "role": "muted"
+    },
+    {
+      "id": "s23",
+      "type": "arrow",
+      "points": [
+        [
+          450,
+          236
+        ],
+        [
+          510,
+          236
+        ]
+      ],
+      "from": "s2",
+      "to": "s3",
+      "role": "muted"
+    },
+    {
+      "id": "s34",
+      "type": "arrow",
+      "points": [
+        [
+          670,
+          236
+        ],
+        [
+          730,
+          236
+        ]
+      ],
+      "from": "s3",
+      "to": "s4",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-steps.html",
+    "title": "Diagram Design — steps example"
+  }
+}

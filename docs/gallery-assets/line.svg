@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="784" height="423" viewBox="0 0 784 423">
+<title id="claim">After a brief dip, activation rises through week six.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">After a brief dip, activation rises through week six.</tspan></text>
+<polyline points="32,352 722,352" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="52,302 182,272 312,282 442,212 572,177 702,122" fill="transparent" stroke="#155d8c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="52" cy="302" rx="10" ry="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<ellipse cx="182" cy="272" rx="10" ry="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<ellipse cx="312" cy="282" rx="10" ry="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<ellipse cx="442" cy="212" rx="10" ry="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<ellipse cx="572" cy="177" rx="10" ry="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<ellipse cx="702" cy="122" rx="10" ry="10" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="82" y="380">W1</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="712" y="380">W6</tspan></text>
+</svg>

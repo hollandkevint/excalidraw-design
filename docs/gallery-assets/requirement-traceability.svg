@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="899" height="394" viewBox="0 0 899 394">
+<title id="claim">Each requirement links to a design element and its verifying test.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Each requirement links to a design element and its verifying test.</tspan></text>
+<rect x="32" y="112" width="210" height="250" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<rect x="312" y="112" width="210" height="250" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<rect x="592" y="112" width="210" height="250" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<rect x="62" y="172" width="150" height="50" rx="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="137" y="203.375">REQ-01</tspan></text>
+<rect x="342" y="172" width="150" height="50" rx="10" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="417" y="203.375">DES-01</tspan></text>
+<rect x="622" y="172" width="150" height="50" rx="10" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="697" y="203.375">TST-01</tspan></text>
+<rect x="62" y="272" width="150" height="50" rx="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="137" y="303.375">REQ-02</tspan></text>
+<rect x="342" y="272" width="150" height="50" rx="10" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="417" y="303.375">DES-02</tspan></text>
+<rect x="622" y="272" width="150" height="50" rx="10" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="697" y="303.375">TST-02</tspan></text>
+<polyline points="212,197 342,197" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="331,192.05 342,197 331,201.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="492,197 622,197" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="611,192.05 622,197 611,201.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="212,297 342,297" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="331,292.05 342,297 331,301.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="492,297 622,297" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="611,292.05 622,297 611,301.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

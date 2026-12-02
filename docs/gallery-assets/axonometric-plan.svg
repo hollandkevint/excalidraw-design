@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1018" height="415" viewBox="0 0 1018 415">
+<title id="claim">Intake, focus work, and collaboration occupy separate zones on the floor.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Intake, focus work, and collaboration occupy separate zones on the floor.</tspan></text>
+<polyline points="32,241 294,131 680,271 416,383 32,241" fill="#bfcbd6" stroke="#bfcbd6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="54,241 144,203 264,249 176,286 54,241" fill="#edf2f6" stroke="#edf2f6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="165,195 293,143 479,212 358,265 165,195" fill="#e3f1fa" stroke="#e3f1fa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="212,295 486,220 660,272 417,366 212,295" fill="#edf2f6" stroke="#edf2f6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="165,195 165,163 293,112 293,143" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="293,112 479,181 479,212" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="159.5" y="250">Intake</tspan></text>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="315" y="221">Focus work</tspan></text>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="487.5" y="301">Collaboration</tspan></text>
+</svg>

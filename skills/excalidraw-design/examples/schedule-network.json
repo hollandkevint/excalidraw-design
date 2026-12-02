@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "type": "schedule-network",
+  "claim": "The critical path runs through discovery, build, and release while review has float.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "n1",
+      "type": "roundRect",
+      "x": 80,
+      "y": 220,
+      "width": 140,
+      "height": 62,
+      "label": "Discover",
+      "role": "surface"
+    },
+    {
+      "id": "n2",
+      "type": "roundRect",
+      "x": 300,
+      "y": 120,
+      "width": 140,
+      "height": 62,
+      "label": "Build",
+      "role": "accent"
+    },
+    {
+      "id": "n3",
+      "type": "roundRect",
+      "x": 300,
+      "y": 320,
+      "width": 140,
+      "height": 62,
+      "label": "Review",
+      "role": "surface"
+    },
+    {
+      "id": "n4",
+      "type": "roundRect",
+      "x": 560,
+      "y": 220,
+      "width": 140,
+      "height": 62,
+      "label": "Release",
+      "role": "success"
+    },
+    {
+      "id": "n12",
+      "type": "arrow",
+      "points": [
+        [
+          220,
+          240
+        ],
+        [
+          300,
+          150
+        ]
+      ],
+      "from": "n1",
+      "to": "n2",
+      "role": "muted"
+    },
+    {
+      "id": "n13",
+      "type": "arrow",
+      "points": [
+        [
+          220,
+          260
+        ],
+        [
+          300,
+          350
+        ]
+      ],
+      "from": "n1",
+      "to": "n3",
+      "role": "muted"
+    },
+    {
+      "id": "n24",
+      "type": "arrow",
+      "points": [
+        [
+          440,
+          150
+        ],
+        [
+          560,
+          240
+        ]
+      ],
+      "from": "n2",
+      "to": "n4",
+      "role": "muted"
+    },
+    {
+      "id": "n34",
+      "type": "arrow",
+      "points": [
+        [
+          440,
+          350
+        ],
+        [
+          560,
+          260
+        ]
+      ],
+      "from": "n3",
+      "to": "n4",
+      "role": "muted"
+    },
+    {
+      "id": "crit",
+      "type": "text",
+      "x": 390,
+      "y": 80,
+      "width": 160,
+      "height": 24,
+      "text": "critical path",
+      "role": "danger",
+      "fontSize": 13,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-schedule-network.html",
+    "title": "Diagram Design — schedule-network example"
+  }
+}

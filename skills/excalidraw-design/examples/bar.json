@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "type": "bar",
+  "claim": "The comparison shows adoption is highest for the guided workflow.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "bar-axis",
+      "type": "line",
+      "points": [
+        [
+          120,
+          390
+        ],
+        [
+          780,
+          390
+        ]
+      ],
+      "role": "rule-solid",
+      "strokeWidth": 2
+    },
+    {
+      "id": "guided",
+      "type": "rect",
+      "x": 170,
+      "y": 220,
+      "width": 90,
+      "height": 170,
+      "label": "Guided",
+      "role": "accent"
+    },
+    {
+      "id": "self",
+      "type": "rect",
+      "x": 325,
+      "y": 270,
+      "width": 120,
+      "height": 120,
+      "label": "Self-serve",
+      "role": "surface"
+    },
+    {
+      "id": "docs",
+      "type": "rect",
+      "x": 510,
+      "y": 310,
+      "width": 90,
+      "height": 80,
+      "label": "Docs",
+      "role": "surface"
+    },
+    {
+      "id": "other",
+      "type": "rect",
+      "x": 680,
+      "y": 345,
+      "width": 90,
+      "height": 45,
+      "label": "Other",
+      "role": "surface"
+    },
+    {
+      "id": "v1",
+      "type": "text",
+      "x": 170,
+      "y": 190,
+      "width": 90,
+      "height": 24,
+      "text": "82%",
+      "role": "ink",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "v2",
+      "type": "text",
+      "x": 340,
+      "y": 240,
+      "width": 90,
+      "height": 24,
+      "text": "58%",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "v3",
+      "type": "text",
+      "x": 510,
+      "y": 280,
+      "width": 90,
+      "height": 24,
+      "text": "38%",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "v4",
+      "type": "text",
+      "x": 680,
+      "y": 315,
+      "width": 90,
+      "height": 24,
+      "text": "21%",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-bar.html",
+    "title": "Diagram Design — bar example"
+  }
+}

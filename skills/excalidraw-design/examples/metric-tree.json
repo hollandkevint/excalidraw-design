@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "type": "metric-tree",
+  "claim": "Weekly active teams combine new and returning teams.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "root",
+      "type": "roundRect",
+      "x": 320,
+      "y": 90,
+      "width": 240,
+      "height": 60,
+      "label": "Weekly active teams",
+      "role": "accent"
+    },
+    {
+      "id": "left",
+      "type": "roundRect",
+      "x": 80,
+      "y": 250,
+      "width": 220,
+      "height": 60,
+      "label": "New active teams",
+      "role": "surface"
+    },
+    {
+      "id": "right",
+      "type": "roundRect",
+      "x": 580,
+      "y": 250,
+      "width": 220,
+      "height": 60,
+      "label": "Retained active teams",
+      "role": "surface"
+    },
+    {
+      "id": "leaf1",
+      "type": "roundRect",
+      "x": 100,
+      "y": 390,
+      "width": 180,
+      "height": 56,
+      "label": "First workflows",
+      "role": "surface"
+    },
+    {
+      "id": "leaf2",
+      "type": "roundRect",
+      "x": 600,
+      "y": 390,
+      "width": 180,
+      "height": 56,
+      "label": "Repeat workflows",
+      "role": "surface"
+    },
+    {
+      "id": "a1",
+      "type": "arrow",
+      "points": [
+        [
+          440,
+          150
+        ],
+        [
+          210,
+          250
+        ]
+      ],
+      "from": "root",
+      "to": "left",
+      "role": "muted"
+    },
+    {
+      "id": "a2",
+      "type": "arrow",
+      "points": [
+        [
+          440,
+          150
+        ],
+        [
+          670,
+          250
+        ]
+      ],
+      "from": "root",
+      "to": "right",
+      "role": "muted"
+    },
+    {
+      "id": "a3",
+      "type": "arrow",
+      "points": [
+        [
+          190,
+          310
+        ],
+        [
+          190,
+          390
+        ]
+      ],
+      "from": "left",
+      "to": "leaf1",
+      "role": "muted"
+    },
+    {
+      "id": "a4",
+      "type": "arrow",
+      "points": [
+        [
+          690,
+          310
+        ],
+        [
+          690,
+          390
+        ]
+      ],
+      "from": "right",
+      "to": "leaf2",
+      "role": "muted"
+    },
+    {
+      "id": "sum",
+      "type": "text",
+      "x": 400.0,
+      "y": 221,
+      "width": 38,
+      "height": 29,
+      "text": "+",
+      "align": "center",
+      "fontSize": 21,
+      "role": "accent"
+    }
+  ],
+  "source": {
+    "url": "https://amplitude.com/blog/product-north-star-metric",
+    "title": "Product North Star Metric — Amplitude"
+  }
+}

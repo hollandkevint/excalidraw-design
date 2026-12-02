@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "type": "quadrant",
+  "claim": "Option B combines higher impact with lower effort.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "impact-axis",
+      "type": "line",
+      "points": [
+        [
+          110,
+          183
+        ],
+        [
+          596,
+          183
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "effort-axis",
+      "type": "line",
+      "points": [
+        [
+          350,
+          30
+        ],
+        [
+          350,
+          327
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "impact-low",
+      "type": "text",
+      "x": 105,
+      "y": 329,
+      "width": 125,
+      "height": 22,
+      "text": "Lower impact",
+      "align": "left",
+      "fontSize": 13,
+      "role": "muted"
+    },
+    {
+      "id": "impact-high",
+      "type": "text",
+      "x": 484,
+      "y": 329,
+      "width": 110,
+      "height": 22,
+      "text": "Higher impact",
+      "align": "right",
+      "fontSize": 13,
+      "role": "muted"
+    },
+    {
+      "id": "effort-low",
+      "type": "text",
+      "x": 0,
+      "y": 34,
+      "width": 96,
+      "height": 22,
+      "text": "Lower effort",
+      "align": "left",
+      "fontSize": 13,
+      "role": "muted"
+    },
+    {
+      "id": "effort-high",
+      "type": "text",
+      "x": 0,
+      "y": 302,
+      "width": 96,
+      "height": 22,
+      "text": "Higher effort",
+      "align": "left",
+      "fontSize": 13,
+      "role": "muted"
+    },
+    {
+      "id": "option-A",
+      "type": "ellipse",
+      "x": 180,
+      "y": 100,
+      "width": 60,
+      "height": 40,
+      "label": "A",
+      "role": "muted",
+      "fill": "surface"
+    },
+    {
+      "id": "option-B",
+      "type": "ellipse",
+      "x": 469,
+      "y": 100,
+      "width": 60,
+      "height": 40,
+      "label": "B",
+      "role": "accent",
+      "fill": "accent-tint"
+    },
+    {
+      "id": "option-C",
+      "type": "ellipse",
+      "x": 180,
+      "y": 250,
+      "width": 60,
+      "height": 40,
+      "label": "C",
+      "role": "muted",
+      "fill": "surface"
+    },
+    {
+      "id": "option-D",
+      "type": "ellipse",
+      "x": 469,
+      "y": 250,
+      "width": 60,
+      "height": 40,
+      "label": "D",
+      "role": "muted",
+      "fill": "surface"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-quadrant.html",
+    "title": "Diagram Design — quadrant example"
+  }
+}

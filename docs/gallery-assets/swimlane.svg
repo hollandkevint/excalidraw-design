@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="900" height="480" viewBox="0 0 900 480">
+<title id="claim">Operations hands a customer report to engineering after triage.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Operations hands a customer report to engineering after triage.</tspan></text>
+<rect x="32" y="112" width="718" height="112" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" xml:space="preserve"><tspan x="47" y="172">Customer</tspan></text>
+<rect x="165" y="137" width="158" height="60" rx="0" fill="#edf2f6" stroke="#4f5d70" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" xml:space="preserve"><tspan x="244" y="172.625">Submit problem</tspan></text>
+<rect x="32" y="224" width="718" height="112" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" xml:space="preserve"><tspan x="47" y="284">Operations</tspan></text>
+<rect x="366" y="249" width="158" height="60" rx="0" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" xml:space="preserve"><tspan x="445" y="284.625">Triage issue</tspan></text>
+<rect x="32" y="336" width="718" height="112" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" xml:space="preserve"><tspan x="47" y="396">Engineering</tspan></text>
+<rect x="567" y="361" width="158" height="60" rx="0" fill="#edf2f6" stroke="#4f5d70" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" xml:space="preserve"><tspan x="646" y="396.625">Resolve bug</tspan></text>
+<polyline points="323,167 342,167 342,279 366,279" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="355,274.05 366,279 355,283.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="524,279 547,279 547,391 567,391" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="556,386.05 567,391 556,395.95" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

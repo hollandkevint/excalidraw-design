@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "type": "architecture-delta",
+  "claim": "A governed gateway and lakehouse replace the legacy reporting route.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "frame-0",
+      "type": "rect",
+      "x": 0,
+      "y": 30,
+      "width": 409,
+      "height": 173,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "heading-0",
+      "type": "text",
+      "x": 18,
+      "y": 42,
+      "width": 180,
+      "height": 29,
+      "text": "Before",
+      "align": "left",
+      "fontSize": 18,
+      "role": "ink"
+    },
+    {
+      "id": "source-0",
+      "type": "rect",
+      "x": 21,
+      "y": 100,
+      "width": 155,
+      "height": 60,
+      "role": "muted",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Legacy API"
+    },
+    {
+      "id": "target-0",
+      "type": "rect",
+      "x": 232,
+      "y": 100,
+      "width": 155,
+      "height": 60,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Warehouse"
+    },
+    {
+      "id": "route-0",
+      "type": "arrow",
+      "points": [
+        [
+          176,
+          129
+        ],
+        [
+          232,
+          129
+        ]
+      ],
+      "role": "muted"
+    },
+    {
+      "id": "frame-1",
+      "type": "rect",
+      "x": 442,
+      "y": 30,
+      "width": 409,
+      "height": 173,
+      "role": "rule-solid",
+      "fill": "transparent"
+    },
+    {
+      "id": "heading-1",
+      "type": "text",
+      "x": 460,
+      "y": 42,
+      "width": 180,
+      "height": 29,
+      "text": "After",
+      "align": "left",
+      "fontSize": 18,
+      "role": "ink"
+    },
+    {
+      "id": "source-1",
+      "type": "rect",
+      "x": 463,
+      "y": 100,
+      "width": 155,
+      "height": 60,
+      "role": "accent",
+      "fill": "accent-tint",
+      "fontSize": 15,
+      "label": "Governed gateway"
+    },
+    {
+      "id": "target-1",
+      "type": "rect",
+      "x": 674,
+      "y": 100,
+      "width": 155,
+      "height": 60,
+      "role": "rule-solid",
+      "fill": "surface",
+      "fontSize": 15,
+      "label": "Lakehouse"
+    },
+    {
+      "id": "route-1",
+      "type": "arrow",
+      "points": [
+        [
+          618,
+          129
+        ],
+        [
+          674,
+          129
+        ]
+      ],
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-architecture-delta.html",
+    "title": "Diagram Design — Architecture delta example"
+  }
+}

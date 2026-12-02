@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="928" height="478" viewBox="0 0 928 478">
+<title id="claim">A visible user need depends on less visible, more mature capabilities.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">A visible user need depends on less visible, more mature capabilities.</tspan></text>
+<polyline points="92,412 772,412" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="92,412 92,112" fill="transparent" stroke="#bfcbd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="102" y="125">visible</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="82" y="400">invisible</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="192" y="435">genesis</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="402" y="435">custom</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="612" y="435">product</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" xml:space="preserve"><tspan x="742" y="435">commodity</tspan></text>
+<ellipse cx="252" cy="190" rx="50" ry="28" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="252" y="196.375">Need</tspan></text>
+<ellipse cx="452" cy="280" rx="60" ry="28" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="452" y="286.375">Capability</tspan></text>
+<ellipse cx="652" cy="340" rx="60" ry="28" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="652" y="346.375">Platform</tspan></text>
+<ellipse cx="752" cy="390" rx="50" ry="28" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="752" y="396.375">Cloud</tspan></text>
+<polyline points="302,190 392,280" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="387.722,268.722 392,280 380.722,275.722" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="512,280 592,340" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="586.17,329.44 592,340 580.23,337.36" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="712,340 702,362" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="711.058,354.034 702,362 702.046,349.938" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

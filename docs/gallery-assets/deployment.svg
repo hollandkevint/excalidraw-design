@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1039" height="424" viewBox="0 0 1039 424">
+<title id="claim">The web service runs in a public edge zone while data stays in a private zone.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The web service runs in a public edge zone while data stays in a private zone.</tspan></text>
+<rect x="32" y="112" width="300" height="280" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" xml:space="preserve"><tspan x="52" y="141">Public edge</tspan></text>
+<rect x="82" y="202" width="200" height="64" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="182" y="240.375">Web service</tspan></text>
+<rect x="432" y="112" width="350" height="280" rx="0" fill="transparent" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" xml:space="preserve"><tspan x="462" y="141">Private zone</tspan></text>
+<rect x="482" y="172" width="200" height="64" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="582" y="210.375">API</tspan></text>
+<rect x="482" y="292" width="200" height="64" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="582" y="330.375">Database</tspan></text>
+<polyline points="282,234 482,204" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="470.387,200.737 482,204 471.856,210.527" fill="none" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="582,236 582,292" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="586.95,281 582,292 577.05,281" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "type": "radar",
+  "claim": "The platform has a stronger reliability score than cost score.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "ring1",
+      "type": "line",
+      "points": [
+        [
+          450,
+          125
+        ],
+        [
+          585,
+          205
+        ],
+        [
+          535,
+          360
+        ],
+        [
+          365,
+          360
+        ],
+        [
+          315,
+          205
+        ],
+        [
+          450,
+          125
+        ]
+      ],
+      "role": "rule",
+      "closed": true
+    },
+    {
+      "id": "ring2",
+      "type": "line",
+      "points": [
+        [
+          450,
+          175
+        ],
+        [
+          535,
+          225
+        ],
+        [
+          505,
+          315
+        ],
+        [
+          395,
+          315
+        ],
+        [
+          365,
+          225
+        ],
+        [
+          450,
+          175
+        ]
+      ],
+      "role": "rule",
+      "closed": true
+    },
+    {
+      "id": "axes",
+      "type": "line",
+      "points": [
+        [
+          450,
+          120
+        ],
+        [
+          450,
+          385
+        ]
+      ],
+      "role": "rule"
+    },
+    {
+      "id": "axes2",
+      "type": "line",
+      "points": [
+        [
+          300,
+          205
+        ],
+        [
+          600,
+          205
+        ]
+      ],
+      "role": "rule"
+    },
+    {
+      "id": "score",
+      "type": "line",
+      "points": [
+        [
+          450,
+          145
+        ],
+        [
+          560,
+          220
+        ],
+        [
+          500,
+          330
+        ],
+        [
+          390,
+          300
+        ],
+        [
+          360,
+          220
+        ],
+        [
+          450,
+          145
+        ]
+      ],
+      "role": "accent",
+      "closed": true,
+      "strokeWidth": 3
+    },
+    {
+      "id": "r1",
+      "type": "text",
+      "x": 420,
+      "y": 90,
+      "width": 60,
+      "height": 24,
+      "text": "speed",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "r2",
+      "type": "text",
+      "x": 600,
+      "y": 195,
+      "width": 80,
+      "height": 24,
+      "text": "reliability",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "r3",
+      "type": "text",
+      "x": 500,
+      "y": 370,
+      "width": 80,
+      "height": 24,
+      "text": "governance",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "r4",
+      "type": "text",
+      "x": 300,
+      "y": 370,
+      "width": 80,
+      "height": 24,
+      "text": "cost",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "r5",
+      "type": "text",
+      "x": 220,
+      "y": 195,
+      "width": 80,
+      "height": 24,
+      "text": "reach",
+      "role": "muted",
+      "fontSize": 12,
+      "align": "right"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-radar.html",
+    "title": "Diagram Design — radar example"
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="834" height="398" viewBox="0 0 834 398">
+<title id="claim">The dataset page depends on a backstage access check.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The dataset page depends on a backstage access check.</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" xml:space="preserve"><tspan x="32" y="149">Customer</tspan></text>
+<rect x="154" y="112" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="254" y="151">Search catalog</tspan></text>
+<rect x="377" y="112" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="477" y="151">Open dataset</tspan></text>
+<rect x="600" y="112" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="700" y="151">Submit feedback</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" xml:space="preserve"><tspan x="32" y="243">Frontstage</tspan></text>
+<rect x="154" y="206" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="254" y="245">Results list</tspan></text>
+<polyline points="254,178 254,206" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="258.95,195 254,206 249.05,195" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="377" y="206" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="477" y="245">Dataset page</tspan></text>
+<polyline points="477,178 477,206" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="481.95,195 477,206 472.05,195" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="600" y="206" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="700" y="245">Feedback form</tspan></text>
+<polyline points="700,178 700,206" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="704.95,195 700,206 695.05,195" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" xml:space="preserve"><tspan x="32" y="337">Backstage</tspan></text>
+<rect x="154" y="300" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="254" y="339">Index refresh</tspan></text>
+<polyline points="254,272 254,300" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="258.95,289 254,300 249.05,289" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="377" y="300" width="200" height="66" rx="0" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="477" y="339">Policy check</tspan></text>
+<polyline points="477,272 477,300" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="481.95,289 477,300 472.05,289" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="600" y="300" width="200" height="66" rx="0" fill="#edf2f6" stroke="#bfcbd6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="700" y="339">Notify data owner</tspan></text>
+<polyline points="700,272 700,300" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="704.95,289 700,300 695.05,289" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="32,287 802,287" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#155d8c" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" xml:space="preserve"><tspan x="32" y="276">Visibility line</tspan></text>
+</svg>

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "type": "requirement-traceability",
+  "claim": "Each requirement links to a design element and its verifying test.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "req",
+      "type": "rect",
+      "x": 70,
+      "y": 120,
+      "width": 210,
+      "height": 250,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "design",
+      "type": "rect",
+      "x": 350,
+      "y": 120,
+      "width": 210,
+      "height": 250,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "test",
+      "type": "rect",
+      "x": 630,
+      "y": 120,
+      "width": 210,
+      "height": 250,
+      "role": "transparent",
+      "stroke": "rule-solid",
+      "strokeWidth": 2,
+      "fill": "transparent"
+    },
+    {
+      "id": "r1",
+      "type": "roundRect",
+      "x": 100,
+      "y": 180,
+      "width": 150,
+      "height": 50,
+      "label": "REQ-01",
+      "role": "surface"
+    },
+    {
+      "id": "d1",
+      "type": "roundRect",
+      "x": 380,
+      "y": 180,
+      "width": 150,
+      "height": 50,
+      "label": "DES-01",
+      "role": "accent"
+    },
+    {
+      "id": "t1",
+      "type": "roundRect",
+      "x": 660,
+      "y": 180,
+      "width": 150,
+      "height": 50,
+      "label": "TST-01",
+      "role": "success"
+    },
+    {
+      "id": "r2",
+      "type": "roundRect",
+      "x": 100,
+      "y": 280,
+      "width": 150,
+      "height": 50,
+      "label": "REQ-02",
+      "role": "surface"
+    },
+    {
+      "id": "d2",
+      "type": "roundRect",
+      "x": 380,
+      "y": 280,
+      "width": 150,
+      "height": 50,
+      "label": "DES-02",
+      "role": "surface"
+    },
+    {
+      "id": "t2",
+      "type": "roundRect",
+      "x": 660,
+      "y": 280,
+      "width": 150,
+      "height": 50,
+      "label": "TST-02",
+      "role": "success"
+    },
+    {
+      "id": "rd1",
+      "type": "arrow",
+      "points": [
+        [
+          250,
+          205
+        ],
+        [
+          380,
+          205
+        ]
+      ],
+      "from": "r1",
+      "to": "d1",
+      "role": "muted"
+    },
+    {
+      "id": "dt1",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          205
+        ],
+        [
+          660,
+          205
+        ]
+      ],
+      "from": "d1",
+      "to": "t1",
+      "role": "muted"
+    },
+    {
+      "id": "rd2",
+      "type": "arrow",
+      "points": [
+        [
+          250,
+          305
+        ],
+        [
+          380,
+          305
+        ]
+      ],
+      "from": "r2",
+      "to": "d2",
+      "role": "muted"
+    },
+    {
+      "id": "dt2",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          305
+        ],
+        [
+          660,
+          305
+        ]
+      ],
+      "from": "d2",
+      "to": "t2",
+      "role": "muted"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-requirement-traceability.html",
+    "title": "Diagram Design — Requirement traceability example"
+  },
+  "groups": [
+    {
+      "id": "trace-columns",
+      "members": [
+        "req",
+        "design",
+        "test"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "type": "git-graph",
+  "claim": "A feature branch merges into the release line while a hotfix is backported.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "main",
+      "type": "line",
+      "points": [
+        [
+          100,
+          180
+        ],
+        [
+          800,
+          180
+        ]
+      ],
+      "role": "rule-solid",
+      "strokeWidth": 3
+    },
+    {
+      "id": "feature",
+      "type": "line",
+      "points": [
+        [
+          210,
+          180
+        ],
+        [
+          330,
+          120
+        ],
+        [
+          470,
+          120
+        ],
+        [
+          590,
+          180
+        ]
+      ],
+      "role": "accent",
+      "strokeWidth": 3
+    },
+    {
+      "id": "hotfix",
+      "type": "line",
+      "points": [
+        [
+          470,
+          180
+        ],
+        [
+          590,
+          240
+        ],
+        [
+          720,
+          240
+        ],
+        [
+          800,
+          180
+        ]
+      ],
+      "role": "warning",
+      "strokeWidth": 3
+    },
+    {
+      "id": "m1",
+      "type": "ellipse",
+      "x": 160,
+      "y": 150,
+      "width": 60,
+      "height": 60,
+      "label": "main",
+      "role": "surface"
+    },
+    {
+      "id": "f1",
+      "type": "ellipse",
+      "x": 300,
+      "y": 90,
+      "width": 60,
+      "height": 60,
+      "label": "feat",
+      "role": "accent"
+    },
+    {
+      "id": "f2",
+      "type": "ellipse",
+      "x": 440,
+      "y": 90,
+      "width": 60,
+      "height": 60,
+      "label": "feat",
+      "role": "accent"
+    },
+    {
+      "id": "h1",
+      "type": "ellipse",
+      "x": 560,
+      "y": 210,
+      "width": 60,
+      "height": 60,
+      "label": "fix",
+      "role": "warning"
+    },
+    {
+      "id": "m2",
+      "type": "ellipse",
+      "x": 740,
+      "y": 150,
+      "width": 90,
+      "height": 60,
+      "label": "release",
+      "role": "success"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-git-graph.html",
+    "title": "Diagram Design — git-graph example"
+  }
+}

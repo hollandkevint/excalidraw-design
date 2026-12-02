@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "type": "gantt",
+  "claim": "The release plan sequences discovery, build, validation, and launch with overlap.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "g1",
+      "type": "text",
+      "x": 80,
+      "y": 145,
+      "width": 100,
+      "height": 24,
+      "text": "Discovery",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "right"
+    },
+    {
+      "id": "g2",
+      "type": "text",
+      "x": 80,
+      "y": 225,
+      "width": 100,
+      "height": 24,
+      "text": "Build",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "right"
+    },
+    {
+      "id": "g3",
+      "type": "text",
+      "x": 80,
+      "y": 305,
+      "width": 100,
+      "height": 24,
+      "text": "Validate",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "right"
+    },
+    {
+      "id": "g4",
+      "type": "text",
+      "x": 80,
+      "y": 385,
+      "width": 100,
+      "height": 24,
+      "text": "Launch",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "right"
+    },
+    {
+      "id": "gaxis",
+      "type": "line",
+      "points": [
+        [
+          210,
+          110
+        ],
+        [
+          210,
+          430
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "gaxis2",
+      "type": "line",
+      "points": [
+        [
+          780,
+          110
+        ],
+        [
+          780,
+          430
+        ]
+      ],
+      "role": "rule-solid"
+    },
+    {
+      "id": "gb1",
+      "type": "roundRect",
+      "x": 230,
+      "y": 130,
+      "width": 170,
+      "height": 42,
+      "label": "Discovery",
+      "role": "surface"
+    },
+    {
+      "id": "gb2",
+      "type": "roundRect",
+      "x": 360,
+      "y": 210,
+      "width": 280,
+      "height": 42,
+      "label": "Build",
+      "role": "accent"
+    },
+    {
+      "id": "gb3",
+      "type": "roundRect",
+      "x": 600,
+      "y": 290,
+      "width": 120,
+      "height": 42,
+      "label": "Validate",
+      "role": "surface"
+    },
+    {
+      "id": "gb4",
+      "type": "roundRect",
+      "x": 700,
+      "y": 370,
+      "width": 80,
+      "height": 42,
+      "label": "Launch",
+      "role": "success"
+    },
+    {
+      "id": "m1",
+      "type": "text",
+      "x": 220,
+      "y": 90,
+      "width": 100,
+      "height": 24,
+      "text": "Jan",
+      "role": "muted",
+      "fontSize": 12,
+      "align": "left"
+    },
+    {
+      "id": "m2",
+      "type": "text",
+      "x": 500,
+      "y": 90,
+      "width": 100,
+      "height": 24,
+      "text": "Feb",
+      "role": "muted",
+      "fontSize": 12,
+      "align": "left"
+    },
+    {
+      "id": "m3",
+      "type": "text",
+      "x": 700,
+      "y": 90,
+      "width": 100,
+      "height": 24,
+      "text": "Mar",
+      "role": "muted",
+      "fontSize": 12,
+      "align": "left"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-gantt.html",
+    "title": "Diagram Design — gantt example"
+  }
+}

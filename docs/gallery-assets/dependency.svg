@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1121" height="404" viewBox="0 0 1121 404">
+<title id="claim">The release depends on the API and schema packages, while observability is shared.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">The release depends on the API and schema packages, while observability is shared.</tspan></text>
+<rect x="32" y="212" width="150" height="60" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="107" y="248.375">Release</tspan></text>
+<rect x="302" y="112" width="170" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="387" y="148.375">API package</tspan></text>
+<rect x="302" y="312" width="170" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="387" y="348.375">Schema package</tspan></text>
+<rect x="592" y="212" width="170" height="60" rx="12" fill="#edf2f6" stroke="#226754" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="677" y="248.375">Observability</tspan></text>
+<polyline points="182,232 302,142" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="290.23,144.64 302,142 296.17,152.56" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182,252 302,342" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="296.17,331.44 302,342 290.23,339.36" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="472,142 592,232" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="586.17,221.44 592,232 580.23,229.36" fill="none" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="472,342 592,252" fill="transparent" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="580.23,254.64 592,252 586.17,262.56" fill="none" stroke="#155d8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

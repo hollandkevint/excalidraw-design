@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "type": "event-modeling",
+  "claim": "A command creates an event that updates a read model for the next user action.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "cmd",
+      "type": "roundRect",
+      "x": 80,
+      "y": 200,
+      "width": 180,
+      "height": 62,
+      "label": "Command",
+      "role": "surface"
+    },
+    {
+      "id": "event",
+      "type": "roundRect",
+      "x": 350,
+      "y": 200,
+      "width": 180,
+      "height": 62,
+      "label": "Event",
+      "role": "accent"
+    },
+    {
+      "id": "read",
+      "type": "roundRect",
+      "x": 620,
+      "y": 200,
+      "width": 180,
+      "height": 62,
+      "label": "Read model",
+      "role": "success"
+    },
+    {
+      "id": "ce",
+      "type": "arrow",
+      "points": [
+        [
+          260,
+          231
+        ],
+        [
+          350,
+          231
+        ]
+      ],
+      "from": "cmd",
+      "to": "event",
+      "role": "muted"
+    },
+    {
+      "id": "er",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          231
+        ],
+        [
+          620,
+          231
+        ]
+      ],
+      "from": "event",
+      "to": "read",
+      "role": "muted"
+    },
+    {
+      "id": "cmd-note",
+      "type": "text",
+      "x": 100,
+      "y": 300,
+      "width": 140,
+      "height": 24,
+      "text": "intent",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "event-note",
+      "type": "text",
+      "x": 370,
+      "y": 300,
+      "width": 140,
+      "height": 24,
+      "text": "fact",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    },
+    {
+      "id": "read-note",
+      "type": "text",
+      "x": 640,
+      "y": 300,
+      "width": 140,
+      "height": 24,
+      "text": "view",
+      "role": "muted",
+      "fontSize": 13,
+      "align": "center"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-event-modeling.html",
+    "title": "Diagram Design — event-modeling example"
+  }
+}

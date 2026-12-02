@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "type": "dependency",
+  "claim": "The release depends on the API and schema packages, while observability is shared.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "app",
+      "type": "roundRect",
+      "x": 90,
+      "y": 220,
+      "width": 150,
+      "height": 60,
+      "label": "Release",
+      "role": "accent"
+    },
+    {
+      "id": "api",
+      "type": "roundRect",
+      "x": 360,
+      "y": 120,
+      "width": 170,
+      "height": 60,
+      "label": "API package",
+      "role": "surface"
+    },
+    {
+      "id": "schema",
+      "type": "roundRect",
+      "x": 360,
+      "y": 320,
+      "width": 170,
+      "height": 60,
+      "label": "Schema package",
+      "role": "surface"
+    },
+    {
+      "id": "obs",
+      "type": "roundRect",
+      "x": 650,
+      "y": 220,
+      "width": 170,
+      "height": 60,
+      "label": "Observability",
+      "role": "success"
+    },
+    {
+      "id": "da",
+      "type": "arrow",
+      "points": [
+        [
+          240,
+          240
+        ],
+        [
+          360,
+          150
+        ]
+      ],
+      "from": "app",
+      "to": "api",
+      "role": "muted"
+    },
+    {
+      "id": "ds",
+      "type": "arrow",
+      "points": [
+        [
+          240,
+          260
+        ],
+        [
+          360,
+          350
+        ]
+      ],
+      "from": "app",
+      "to": "schema",
+      "role": "muted"
+    },
+    {
+      "id": "do",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          150
+        ],
+        [
+          650,
+          240
+        ]
+      ],
+      "from": "api",
+      "to": "obs",
+      "role": "link"
+    },
+    {
+      "id": "so",
+      "type": "arrow",
+      "points": [
+        [
+          530,
+          350
+        ],
+        [
+          650,
+          260
+        ]
+      ],
+      "from": "schema",
+      "to": "obs",
+      "role": "link"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-dependency.html",
+    "title": "Diagram Design — Dependency graph example"
+  }
+}

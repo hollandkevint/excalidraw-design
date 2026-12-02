@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "type": "sequence",
+  "claim": "A report request reaches the database before the response returns to the client.",
+  "profile": "neutral",
+  "elements": [
+    {
+      "id": "client-lifeline",
+      "type": "line",
+      "points": [
+        [
+          85,
+          57
+        ],
+        [
+          85,
+          361
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "client",
+      "type": "rect",
+      "x": 16,
+      "y": 12,
+      "width": 138,
+      "height": 43,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "Client"
+    },
+    {
+      "id": "gateway-lifeline",
+      "type": "line",
+      "points": [
+        [
+          295,
+          57
+        ],
+        [
+          295,
+          361
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "gateway",
+      "type": "rect",
+      "x": 226,
+      "y": 12,
+      "width": 138,
+      "height": 43,
+      "role": "accent",
+      "fill": "surface",
+      "label": "Gateway"
+    },
+    {
+      "id": "service-lifeline",
+      "type": "line",
+      "points": [
+        [
+          505,
+          57
+        ],
+        [
+          505,
+          361
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "service",
+      "type": "rect",
+      "x": 436,
+      "y": 12,
+      "width": 138,
+      "height": 43,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "Service"
+    },
+    {
+      "id": "database-lifeline",
+      "type": "line",
+      "points": [
+        [
+          715,
+          57
+        ],
+        [
+          715,
+          361
+        ]
+      ],
+      "role": "rule-solid",
+      "dash": true
+    },
+    {
+      "id": "database",
+      "type": "rect",
+      "x": 646,
+      "y": 12,
+      "width": 138,
+      "height": 43,
+      "role": "rule-solid",
+      "fill": "surface",
+      "label": "Database"
+    },
+    {
+      "id": "message-0",
+      "type": "arrow",
+      "points": [
+        [
+          85,
+          91
+        ],
+        [
+          295,
+          91
+        ]
+      ],
+      "role": "muted",
+      "dash": false
+    },
+    {
+      "id": "message-0-label",
+      "type": "text",
+      "x": 88,
+      "y": 69,
+      "width": 204,
+      "height": 22,
+      "text": "GET /report",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "message-1",
+      "type": "arrow",
+      "points": [
+        [
+          295,
+          140
+        ],
+        [
+          505,
+          140
+        ]
+      ],
+      "role": "muted",
+      "dash": false
+    },
+    {
+      "id": "message-1-label",
+      "type": "text",
+      "x": 298,
+      "y": 118,
+      "width": 204,
+      "height": 22,
+      "text": "Fetch data",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "message-2",
+      "type": "arrow",
+      "points": [
+        [
+          505,
+          189
+        ],
+        [
+          715,
+          189
+        ]
+      ],
+      "role": "muted",
+      "dash": false
+    },
+    {
+      "id": "message-2-label",
+      "type": "text",
+      "x": 508,
+      "y": 167,
+      "width": 204,
+      "height": 22,
+      "text": "Run query",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "message-3",
+      "type": "arrow",
+      "points": [
+        [
+          715,
+          238
+        ],
+        [
+          505,
+          238
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "message-3-label",
+      "type": "text",
+      "x": 508,
+      "y": 216,
+      "width": 204,
+      "height": 22,
+      "text": "Rows",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "message-4",
+      "type": "arrow",
+      "points": [
+        [
+          505,
+          287
+        ],
+        [
+          295,
+          287
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "message-4-label",
+      "type": "text",
+      "x": 298,
+      "y": 265,
+      "width": 204,
+      "height": 22,
+      "text": "Report",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    },
+    {
+      "id": "message-5",
+      "type": "arrow",
+      "points": [
+        [
+          295,
+          336
+        ],
+        [
+          85,
+          336
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "message-5-label",
+      "type": "text",
+      "x": 88,
+      "y": 314,
+      "width": 204,
+      "height": 22,
+      "text": "200 OK",
+      "align": "center",
+      "fontSize": 14,
+      "role": "ink"
+    }
+  ],
+  "source": {
+    "url": "https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/assets/example-sequence.html",
+    "title": "Diagram Design — sequence example"
+  }
+}

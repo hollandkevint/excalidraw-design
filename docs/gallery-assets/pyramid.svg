@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1055" height="386" viewBox="0 0 1055 386">
+<title id="claim">Evidence supports progressively narrower choices until one decision remains.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Evidence supports progressively narrower choices until one decision remains.</tspan></text>
+<polyline points="272,112 387,112 447,168 212,168 272,112" fill="#e3f1fa" stroke="#e3f1fa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#155d8c" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="329.5" y="145">Decision</tspan></text>
+<polyline points="212,174 447,174 507,230 152,230 212,174" fill="#edf2f6" stroke="#edf2f6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="329.5" y="207">Options</tspan></text>
+<polyline points="152,236 507,236 567,292 92,292 152,236" fill="#edf2f6" stroke="#edf2f6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="329.5" y="269">Priorities</tspan></text>
+<polyline points="92,298 567,298 627,354 32,354 92,298" fill="#edf2f6" stroke="#edf2f6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" xml:space="preserve"><tspan x="329.5" y="331">Evidence</tspan></text>
+</svg>
