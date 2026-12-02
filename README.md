@@ -1,14 +1,17 @@
 # Excalidraw Design
 
-Editorial Excalidraw diagrams, with opinions for data product work.
+Editable diagrams for data product teams.
 
-Use one Diagram Spec to create an editable Excalidraw scene, a PNG or SVG for a document or deck, and layered HTML for Paper. The [type catalog](skills/excalidraw-design/references/catalog.json) covers 57 types, including 17 DPM Core guides for decisions, metric drivers, lineage and other data product work.
+Use a decision map to show who acts when a metric crosses a threshold. Use a lineage diagram to trace a figure back to its source, or a metric tree to show which inputs can move an outcome. Each guide explains when to choose that diagram and what to leave out. The catalog includes 57 types and 17 guides for data product work. [Browse the gallery](docs/gallery.md).
+
+Write one Diagram Spec and render it to an editable Excalidraw scene. Export PNG and SVG for a deck or document, or layered HTML for a Paper handoff.
 
 ![A decision map linking a staffing rule to its metric, data source and owner](docs/gallery-assets/decision-map.png)
 
+The example maps a staffing decision from the trigger to the data source and the person who acts. [Decision map guide](skills/excalidraw-design/references/type-decision-map.md) · [Editable example](docs/gallery-assets/decision-map.excalidraw).
+
 ## Use it
 
-- [Browse the verified examples](docs/gallery.md)
 - [Install on your agent](docs/install.md)
 - [Write a Diagram Spec](skills/excalidraw-design/spec.md)
 - [Use a shared brand profile](docs/profiles.md)
@@ -24,7 +27,7 @@ python3 skills/excalidraw-design/scripts/diagram.py check skills/excalidraw-desi
 python3 skills/excalidraw-design/scripts/diagram.py render skills/excalidraw-design/examples/medallion.json --out-dir build
 ```
 
-Open `build/medallion.excalidraw` in Excalidraw or an editor with native scene support. Keep the spec if you need to regenerate exports. Use the `consulting-slides` exhibit selector upstream when the diagram supports a slide title. For exact-scale charts, use `dataviz` or a plotting tool.
+Open `build/medallion.excalidraw` in Excalidraw or an editor with native scene support. Keep the spec if you need to regenerate exports. Data Product Operator routes requests for editorial diagrams here from its `data-storytelling` skill. For exact-scale charts, use `dataviz` or a plotting tool.
 
 ## Credits
 
