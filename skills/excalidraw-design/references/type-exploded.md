@@ -1,6 +1,8 @@
 # Exploded axonometric
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/exploded.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** one object or system drawn in parallel projection with its parts pulled apart along one axis and labelled. A device teardown (what is inside a phone), an unboxing (lid, product, insert, box), assembly order, or the layers of a stack when the reader should see them as physical parts of one thing.
 
@@ -115,7 +117,3 @@ The silhouette verifier accepts signed decimal and scientific-notation coordinat
 - `assets/example-exploded-phone-animated.html`: the phone assembled, then exploded once
 - `assets/example-exploded-unboxing-animated.html`: the box closed, then unpacked once
 - `assets/example-exploded-ai-stack-animated.html`, `assets/example-exploded-keyboard-animated.html`: the stack and the keyboard assembled, then exploded once
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/exploded.json).

@@ -1,6 +1,8 @@
 # Data Flow
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/data-flow.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 ## DPM lens
 
@@ -12,11 +14,11 @@
 
 Prefer standard **Swimlane** for cross-functional business processes (HR approvals, support tickets). Use **Data flow** when the subject is a data pipeline with typed payloads (raw files, tables, reports) and role-scoped access boundaries.
 
-This type is **parametric** — the inputs schema in §1 drives every coordinate via the formulas in §2. Two generations from the same inputs must produce visually identical SVG.
+The upstream layout is **parametric** — the inputs schema in §1 drives every coordinate via the formulas in §2. Two generations from the same inputs must produce visually identical SVG.
 
 ---
 
-## 1. Inputs — the parameter contract
+## 1. Upstream inputs — the parameter contract
 
 ```yaml
 lanes:                              # 1..4 horizontal swimlanes (top to bottom)
@@ -377,7 +379,3 @@ Above 4 lanes or 6 steps: split into two diagrams (e.g., ingestion pipeline / an
 - `assets/example-data-flow.html` — minimal light (the platform, 4-role × 5-step: Admin, Engineers, Scientists, Consumers). Gallery default.
 - `assets/example-data-flow-dark.html` — same, dark skin.
 - `assets/example-data-flow-full.html` — same, editorial-card frame.
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/data-flow.json).

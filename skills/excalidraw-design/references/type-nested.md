@@ -1,6 +1,8 @@
 # Nested Containment
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/nested.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** hierarchy through containment — scope boundaries, trust zones, folder nesting, blast radius. Outer = broader, inner = more specific.
 
@@ -22,7 +24,3 @@
 - `assets/example-nested.html` — minimal light
 - `assets/example-nested-dark.html` — minimal dark
 - `assets/example-nested-full.html` — full editorial
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/nested.json).

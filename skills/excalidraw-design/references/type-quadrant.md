@@ -1,6 +1,8 @@
 # Quadrant
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/quadrant.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** prioritization (Impact × Effort), positioning (Reach × Frequency), portfolio maps, 2×2 decision frames.
 
@@ -81,7 +83,3 @@ Everything else — paper, dot pattern, typography, legend strip, 4px grid, comp
 - Positioning dots *inside* the cells — if position matters, use the standard quadrant.
 - Bolded axis labels, arrow glyphs in the text (`↑ DRIVER`), or "HIGH / LOW" parentheticals — all forbidden. Jobs-minimal is non-negotiable on this variant.
 - Corner tags that disagree with the axis labels (e.g. axis says `REMOTE / IN-PERSON` but the tag reads `HIGH REMOTE / LOW AI`). Reader parses this as a bug in three seconds.
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/quadrant.json).

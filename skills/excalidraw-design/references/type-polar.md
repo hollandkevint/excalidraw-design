@@ -1,6 +1,8 @@
 # Polar Chart
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/polar.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** one quantitative series across 4–8 categories whose clockwise order is meaningful.
 
@@ -136,7 +138,3 @@ The minimal examples use the full 1000×520 canvas. The full-editorial example p
 - `assets/example-polar.html` — minimal light.
 - `assets/example-polar-dark.html` — minimal dark with the same dataset and geometry.
 - `assets/example-polar-full.html` — full editorial with three unequal summary cards and unchanged chart geometry.
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/polar.json).

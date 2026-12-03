@@ -1,16 +1,18 @@
 # Loop
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/loop.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** reinforcing cycles, flywheels, feedback loops, and operating loops — anything where the last step feeds the first and a shared hub accumulates state. Use Loop when the reader must see both motions at once: work advances clockwise around the ring, while each pass writes durable state back to one common center.
 
 Prefer **Flowchart** when the path ends, branches toward an outcome, or never truly returns to its first step. Prefer **Cycle** when the center does not accumulate shared state. The dashed write-back spokes are the defining signal here: remove them and the figure is only a circular process.
 
-This type is **parametric**. The inputs in §1 determine station count, angles, edge intersections, connector paths, and viewBox bounds. Identical inputs should produce identical geometry.
+The upstream layout is **parametric**. The inputs in §1 determine station count, angles, edge intersections, connector paths, and viewBox bounds. Identical inputs should produce identical geometry.
 
 ---
 
-## 1. Inputs — the parameter contract
+## 1. Upstream inputs — the parameter contract
 
 ```yaml
 title: "The self-improving loop"
@@ -223,7 +225,3 @@ The semantic relationship stays unchanged in dark mode: one `ink`-filled hub, on
 - `assets/example-loop.html` — minimal light: six-station self-improving operating loop.
 - `assets/example-loop-dark.html` — the same geometry under the dark token inversion.
 - `assets/example-loop-full.html` — editorial page with the flagship loop, three summary cards, and colophon.
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/loop.json).

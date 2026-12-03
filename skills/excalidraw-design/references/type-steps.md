@@ -1,6 +1,8 @@
 # Steps
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/steps.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** a short, ordered sequence of stages where the order is the claim and each stage needs a number, a compact visual cue, a title, and one brief explanation. Use it for methods, playbooks, onboarding paths, launch checklists, and “how it works” explainers.
 
@@ -8,7 +10,7 @@ Prefer **Timeline** when spacing encodes real elapsed time, **Flowchart** when t
 
 ---
 
-## 1. Inputs
+## 1. Upstream inputs
 
 ```yaml
 steps:                         # 3..7, left to right
@@ -180,7 +182,3 @@ A minimal three-stage figure that passes, with the second stage focal:
 - Paragraphs under each stage; two short lines is the ceiling.
 - A different icon style per stage, emoji mixed with line icons, or icons that repeat the title without adding recognition.
 - Arrowheads between every adjacent segment. The left-to-right rail already says “next.”
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/steps.json).

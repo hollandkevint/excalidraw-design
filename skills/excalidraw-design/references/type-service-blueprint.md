@@ -1,6 +1,8 @@
 # Service Blueprint
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/service-blueprint.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 ## DPM lens
 
@@ -109,7 +111,3 @@ These rules are executable: `scripts/verify-service-blueprint.py` reads the decl
 - `assets/example-service-blueprint.html` — minimal light. *Trial to paid — what the customer never sees*, 5 stages, focal backstage `dunning-job timeout` under "Hit the limit".
 - `assets/example-service-blueprint-dark.html` — minimal dark, same data.
 - `assets/example-service-blueprint-full.html` — full editorial: container framing + 3 varied-width summary cards + footer.
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/service-blueprint.json).

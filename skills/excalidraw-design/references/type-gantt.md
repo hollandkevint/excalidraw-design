@@ -1,6 +1,8 @@
 # Gantt Chart
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/gantt.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** project plans and roadmaps — tasks with explicit start and end dates, grouped into phases. Use when the reader needs to see temporal overlap, parallel tracks, and milestone sequencing at a glance.
 
@@ -47,7 +49,3 @@ Duration in pixels: `(end_week - start_week) × pitch`. Pitch = timeline_width /
 - `assets/example-gantt.html` — minimal light
 - `assets/example-gantt-dark.html` — minimal dark
 - `assets/example-gantt-full.html` — full editorial
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/gantt.json).

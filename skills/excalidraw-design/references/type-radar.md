@@ -1,6 +1,8 @@
 # Radar / Spider
 
-> **Excalidraw-design authoring note.** This reference supplies semantic and editorial guidance ported from the MIT-licensed upstream. Author a JSON scene per [`spec.md`](../spec.md), then render generic positioned primitives to Excalidraw, SVG, and structured HTML. Do not copy an upstream HTML snippet as a layout template. Preserve pinned formulas only as upstream design references; the renderer does not read their `data-*` attributes or verifier scripts. Keep exact values visible in supported labels or source notes, route exact chart values through `dataviz`, and do not add fields that `spec.md` does not define.
+[Open the runnable example spec](../examples/radar.json).
+
+The layout guidance below comes from Diagram Design. Use any YAML, HTML, or formulas shown here as design references. The renderer takes [Diagram Spec](../spec.md) JSON with positioned elements. Keep exact values visible in labels or source notes and use an exact-scale plotting tool for measured comparisons.
 
 **Best for:** comparing 3–5 entities across 3–5 quantitative criteria on a single normalized 0–N scale. Capability matrices, product or backend evaluations, framework/team scorecards. Where a comparison table starts running out of horizontal room, radar makes the shape of each option legible at a glance.
 
@@ -82,7 +84,3 @@ Light and dark values for every slot live in [`style-guide.md` § Series palette
 - `assets/example-radar.html` — minimal light. 4 storage backends × 5 workload dimensions, MinIO focal.
 - `assets/example-radar-dark.html` — minimal dark, same data.
 - `assets/example-radar-full.html` — full editorial: container framing + 4 cards (one per backend) with varied widths + footer.
-
-## Runnable example
-
-[Open the example Diagram Spec](../examples/radar.json).
