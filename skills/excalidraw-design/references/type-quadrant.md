@@ -81,3 +81,7 @@ Everything else — paper, dot pattern, typography, legend strip, 4px grid, comp
 - Positioning dots *inside* the cells — if position matters, use the standard quadrant.
 - Bolded axis labels, arrow glyphs in the text (`↑ DRIVER`), or "HIGH / LOW" parentheticals — all forbidden. Jobs-minimal is non-negotiable on this variant.
 - Corner tags that disagree with the axis labels (e.g. axis says `REMOTE / IN-PERSON` but the tag reads `HIGH REMOTE / LOW AI`). Reader parses this as a bug in three seconds.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/quadrant.json).

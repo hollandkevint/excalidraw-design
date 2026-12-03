@@ -180,3 +180,7 @@ A minimal three-stage figure that passes, with the second stage focal:
 - Paragraphs under each stage; two short lines is the ceiling.
 - A different icon style per stage, emoji mixed with line icons, or icons that repeat the title without adding recognition.
 - Arrowheads between every adjacent segment. The left-to-right rail already says “next.”
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/steps.json).

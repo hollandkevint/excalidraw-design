@@ -2,7 +2,7 @@
 
 Each example illustrates a published visual form with a separate, illustrative scenario. Each source link points to the published diagram or its reference page. The decision map adapts the decision, evidence and authority relationship from the OMG figure. Charts illustrate layout and reading order. Use `dataviz` or an exact-scale plotting tool for measured values.
 
-Every example has a passing Diagram Spec, a native Excalidraw import check, and an inspected PNG. Use the PNG for a preview, the native scene for editing, and the HTML for a Paper handoff.
+Every example has a passing Diagram Spec, a native Excalidraw import check, and an inspected PNG. Open **PNG** to preview a diagram. Download **Excalidraw** to edit it in [Excalidraw](https://excalidraw.com/), or take **Spec** to the [renderer](../README.md#render-a-spec-locally) to regenerate the outputs. Use **HTML** for the [Paper handoff](paper.md).
 
 ## DPM Core
 

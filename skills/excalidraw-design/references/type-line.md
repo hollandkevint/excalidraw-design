@@ -337,3 +337,7 @@ The binding contract is the slopegraph's, one level up: the path declares its ra
 - `assets/example-bump.html` — bump chart, minimal light
 - `assets/example-bump-dark.html` — bump chart, minimal dark
 - `assets/example-bump-full.html` — bump chart, full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/line.json).

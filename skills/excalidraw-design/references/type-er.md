@@ -33,3 +33,7 @@
 - `assets/example-er.html` — minimal light
 - `assets/example-er-dark.html` — minimal dark
 - `assets/example-er-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/er.json).

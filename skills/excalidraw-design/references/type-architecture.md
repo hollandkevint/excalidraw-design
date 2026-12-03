@@ -123,3 +123,7 @@ Provider-neutral metadata (no vendor prefix):
 - `assets/example-architecture-containment.html` — nested admin/traffic scopes, light
 - `assets/example-architecture-containment-dark.html` — nested admin/traffic scopes, dark
 - `assets/example-architecture-containment-full.html` — nested admin/traffic scopes, full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/architecture.json).

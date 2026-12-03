@@ -47,3 +47,7 @@ Duration in pixels: `(end_week - start_week) × pitch`. Pitch = timeline_width /
 - `assets/example-gantt.html` — minimal light
 - `assets/example-gantt-dark.html` — minimal dark
 - `assets/example-gantt-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/gantt.json).

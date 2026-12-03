@@ -63,3 +63,7 @@ A unit grid claims that one mark equals one unit. Never round a 63.4% result to 
 - `assets/example-unit-grid.html` - minimal light.
 - `assets/example-unit-grid-dark.html` - minimal dark with the same dataset and geometry.
 - `assets/example-unit-grid-full.html` - full editorial with unchanged grid geometry.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/unit-grid.json).

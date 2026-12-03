@@ -93,6 +93,25 @@ editorial primitives such as `rect`, `roundRect`, `label`, `from`, and `to`;
 render it first so the handoff contains native `rectangle`, `text`, and
 `arrow` elements.
 
+### Try the decision map
+
+Generate the `create_view` argument from the [published decision map
+scene](gallery-assets/decision-map.excalidraw). Run this from the repository root.
+
+```bash
+python3 - <<'PYTHON'
+import json
+from pathlib import Path
+
+scene = json.loads(Path("docs/gallery-assets/decision-map.excalidraw").read_text())
+print(json.dumps({"elements": json.dumps(scene["elements"])}))
+PYTHON
+```
+
+Call `read_me` in your MCP client, then use the printed object as the
+arguments to `create_view`. Verify that the widget shows the staffing rule and
+its owner. Keep the original scene for local editing.
+
 ### App-only tools
 
 The server also registers tools that the embedded widget calls; they are not

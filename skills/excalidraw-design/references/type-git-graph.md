@@ -196,3 +196,7 @@ A minimal four-commit figure that passes:
 - `assets/example-git-graph.html` — minimal light.
 - `assets/example-git-graph-dark.html` — minimal dark with the same topology.
 - `assets/example-git-graph-full.html` — full editorial with unchanged geometry.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/git-graph.json).

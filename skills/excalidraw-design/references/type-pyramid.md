@@ -33,3 +33,7 @@ Don't mix orientations on one diagram.
 - `assets/example-pyramid.html` — minimal light
 - `assets/example-pyramid-dark.html` — minimal dark
 - `assets/example-pyramid-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/pyramid.json).

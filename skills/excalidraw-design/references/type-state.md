@@ -30,3 +30,7 @@
 - `assets/example-state-lifecycle.html` — lifecycle phase map, minimal light
 - `assets/example-state-lifecycle-dark.html` — lifecycle phase map, minimal dark
 - `assets/example-state-lifecycle-full.html` — lifecycle phase map, full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/state.json).

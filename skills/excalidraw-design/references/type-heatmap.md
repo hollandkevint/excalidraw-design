@@ -80,3 +80,7 @@ Focal-text contrast measurement accepts finite unitless and explicit `px` coordi
 Focal-text contrast composites translucent foreground text against the resolved focal-cell fill before measuring WCAG AA. The 4.5:1 minimum applies to that foreground/background pair in both themes.
 
 **No `transform` on any verified element.** Bake any coordinate offsets directly into `x`/`y` attributes.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/heatmap.json).

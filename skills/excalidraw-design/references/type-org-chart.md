@@ -44,3 +44,7 @@ Use **Org Chart** instead of **Tree** when the nodes are people, agents, teams, 
 - `assets/example-org-chart.html` — minimal light
 - `assets/example-org-chart-dark.html` — minimal dark
 - `assets/example-org-chart-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/org-chart.json).

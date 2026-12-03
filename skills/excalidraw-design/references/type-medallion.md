@@ -362,3 +362,7 @@ Before emitting SVG, verify **every** item:
 ## 10. Worked YAML
 
 The YAML in §1 is the **complete** inputs definition for the shipped `example-medallion.html`. Every coordinate in that file's SVG is derivable from §2 applied to those inputs. The same YAML is embedded as a top-of-file HTML comment inside `example-medallion.html` so source view shows the parametric inputs immediately above the SVG.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/medallion.json).

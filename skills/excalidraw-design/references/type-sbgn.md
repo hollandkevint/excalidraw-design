@@ -80,3 +80,7 @@ The file has exactly one `<svg data-diagram="sbgn">`. Process squares are 32×32
 - `assets/example-sbgn.html` — Bruno carotenoid cleavage, minimal light
 - `assets/example-sbgn-dark.html` — identical IDs, topology, and coordinates, dark
 - `assets/example-sbgn-full.html` — full editorial treatment of the same map
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/sbgn.json).

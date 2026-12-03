@@ -276,3 +276,7 @@ What each binding buys, and what it costs to omit:
 - `assets/example-box-plot.html` — box plot, minimal light
 - `assets/example-box-plot-dark.html` — box plot, minimal dark
 - `assets/example-box-plot-full.html` — box plot, full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/scatter.json).

@@ -33,3 +33,7 @@ The shared JSON spec has generic elements rather than a decision-map schema. Put
 ## Reference
 
 This type is an excalidraw-design addition; the generic JSON contract is in [`spec.md`](../spec.md).
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/decision-map.json).

@@ -75,3 +75,7 @@ These rules are executable: `scripts/verify-waterfall.py` reads each bar's decla
 - `assets/example-waterfall.html` — minimal light
 - `assets/example-waterfall-dark.html` — minimal dark
 - `assets/example-waterfall-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/waterfall.json).

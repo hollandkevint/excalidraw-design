@@ -115,3 +115,7 @@ The silhouette verifier accepts signed decimal and scientific-notation coordinat
 - `assets/example-exploded-phone-animated.html`: the phone assembled, then exploded once
 - `assets/example-exploded-unboxing-animated.html`: the box closed, then unpacked once
 - `assets/example-exploded-ai-stack-animated.html`, `assets/example-exploded-keyboard-animated.html`: the stack and the keyboard assembled, then exploded once
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/exploded.json).

@@ -30,3 +30,7 @@ The shared JSON spec has generic elements rather than a lineage schema. Put asse
 ## Reference
 
 This type is an excalidraw-design addition; the generic JSON contract is in [`spec.md`](../spec.md).
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/lineage.json).

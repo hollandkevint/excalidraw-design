@@ -25,3 +25,7 @@
 - `assets/example-flowchart.html` — minimal light
 - `assets/example-flowchart-dark.html` — minimal dark
 - `assets/example-flowchart-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/flowchart.json).

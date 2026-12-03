@@ -130,3 +130,7 @@ If you exceed, split: overview (happy path) + detail (failure / refresh path).
 - `assets/example-sequence-oauth.html` — special: bearer call + `alt` refresh (light)
 - `assets/example-sequence-oauth-dark.html` — same special, dark
 - `assets/example-sequence-oauth-full.html` — same special, full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/sequence.json).

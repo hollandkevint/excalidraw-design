@@ -20,3 +20,7 @@
 - `assets/example-timeline.html` — minimal light
 - `assets/example-timeline-dark.html` — minimal dark
 - `assets/example-timeline-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/timeline.json).

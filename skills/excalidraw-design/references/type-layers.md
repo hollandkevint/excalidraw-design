@@ -26,3 +26,7 @@
 - `assets/example-layers.html` — minimal light
 - `assets/example-layers-dark.html` — minimal dark
 - `assets/example-layers-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/layers.json).

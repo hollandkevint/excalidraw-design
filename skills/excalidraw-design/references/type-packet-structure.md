@@ -66,3 +66,7 @@ The first four fields fill the first 32-bit row. Sequence fills the second. The 
 - `assets/example-packet-structure.html` — minimal light, illustrative 64-bit frame.
 - `assets/example-packet-structure-dark.html` — identical bit geometry and field data on dark paper.
 - `assets/example-packet-structure-full.html` — full editorial page with interpretation and scope notes.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/packet-structure.json).

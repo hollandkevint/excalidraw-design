@@ -24,3 +24,7 @@
 - `assets/example-tree.html` — minimal light
 - `assets/example-tree-dark.html` — minimal dark
 - `assets/example-tree-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/tree.json).

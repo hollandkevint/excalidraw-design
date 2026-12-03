@@ -42,3 +42,7 @@ Put `data-diagram-type="event-modeling"` on the accessible SVG. Each stage is a 
 - `assets/example-event-modeling.html` — minimal light, illustrative three-stage scenario.
 - `assets/example-event-modeling-dark.html` — the same scenario on the dark skin.
 - `assets/example-event-modeling-full.html` — full editorial page with reading notes.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/event-modeling.json).

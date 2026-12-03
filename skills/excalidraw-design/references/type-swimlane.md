@@ -30,3 +30,7 @@
 - `assets/example-swimlane.html` — minimal light
 - `assets/example-swimlane-dark.html` — minimal dark
 - `assets/example-swimlane-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/swimlane.json).

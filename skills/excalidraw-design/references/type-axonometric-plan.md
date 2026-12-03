@@ -83,3 +83,7 @@ The silhouette verifier accepts signed decimal and scientific-notation coordinat
 - `assets/example-axonometric-plan-warehouse.html`, `-dark`, `-full`: a fulfillment floor with dock doors, tall storage racks, a pick zone, packing stations, and shipping docks
 - `assets/example-axonometric-plan-campus-animated.html`: the campus built phase by phase
 - `assets/example-axonometric-plan-coffee-shop-animated.html`, `assets/example-axonometric-plan-warehouse-animated.html`: each floor revealed zone by zone in three phases
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/axonometric-plan.json).

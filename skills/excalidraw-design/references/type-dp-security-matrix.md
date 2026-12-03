@@ -385,3 +385,7 @@ Run §2 with these inputs:
 - Focal cell at `(row=5, col=3)` → rect `(724, 340, 148, 36)` with accent stroke 1.4 ✓
 
 A fresh generation from this YAML produces a diagram visually indistinguishable from the shipped `example-dp-security-matrix.html`.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/dp-security-matrix.json).

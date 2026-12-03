@@ -81,3 +81,7 @@ Over budget → split into two linked Sankeys (e.g. an overview stage-1→stage-
 - `assets/example-sankey.html` — minimal light. A month of CI compute (12,000 minutes) splitting into test/build/lint stages, merging into passed/failed/flaked outcomes; the flaky-rerun path is the one accent flow.
 - `assets/example-sankey-dark.html` — minimal dark, same data.
 - `assets/example-sankey-full.html` — full editorial: container framing + 3 summary cards of varied widths + footer.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/sankey.json).

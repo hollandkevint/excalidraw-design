@@ -136,3 +136,7 @@ The minimal examples use the full 1000×520 canvas. The full-editorial example p
 - `assets/example-polar.html` — minimal light.
 - `assets/example-polar-dark.html` — minimal dark with the same dataset and geometry.
 - `assets/example-polar-full.html` — full editorial with three unequal summary cards and unchanged chart geometry.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/polar.json).

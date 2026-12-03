@@ -45,3 +45,7 @@ Over budget → split into one deployment diagram per environment.
 - `assets/example-deployment.html` — minimal light
 - `assets/example-deployment-dark.html` — minimal dark
 - `assets/example-deployment-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/deployment.json).

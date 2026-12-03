@@ -51,3 +51,7 @@ Relationships use `data-trace-rel`, `data-trace-from`, and `data-trace-to`. A mi
 - `assets/example-requirement-traceability.html` — minimal light, illustrative account-access requirements.
 - `assets/example-requirement-traceability-dark.html` — the same illustrative trace on the dark skin.
 - `assets/example-requirement-traceability-full.html` — full editorial page with reading notes.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/requirement-traceability.json).

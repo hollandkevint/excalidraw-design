@@ -137,3 +137,7 @@ Every segment is one `<rect>` (over its paper mask, as in the parent) carrying t
 - `assets/example-marimekko.html` — marimekko, minimal light
 - `assets/example-marimekko-dark.html` — marimekko, minimal dark
 - `assets/example-marimekko-full.html` — marimekko, full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/treemap.json).

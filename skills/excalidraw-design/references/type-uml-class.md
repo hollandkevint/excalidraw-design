@@ -65,3 +65,7 @@ Seven is the ceiling rather than the target. Three compartments per box makes a 
 - `assets/example-uml-class.html` — minimal light
 - `assets/example-uml-class-dark.html` — minimal dark
 - `assets/example-uml-class-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/uml-class.json).

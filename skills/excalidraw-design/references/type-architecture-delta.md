@@ -143,3 +143,7 @@ It is **not** a browser renderer or a proof of the source system. Authors remain
 - `assets/example-architecture-delta-full.html` — full editorial treatment of the same migration.
 
 The example retains the storefront and order store, changes the order API to enqueue work, removes the legacy dispatcher, adds a durable order queue, moves the fulfilment worker, and rewires order submission. Stable relationships follow the worker's new location while preserving their IDs and endpoint semantics.
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/architecture-delta.json).

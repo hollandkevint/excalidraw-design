@@ -22,3 +22,7 @@
 - `assets/example-nested.html` — minimal light
 - `assets/example-nested-dark.html` — minimal dark
 - `assets/example-nested-full.html` — full editorial
+
+## Runnable example
+
+[Open the example Diagram Spec](../examples/nested.json).
