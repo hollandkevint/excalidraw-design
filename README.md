@@ -10,7 +10,7 @@ I like thinking in diagrams. Four boxes are still enough for me to get the arrow
 |---|---|---|
 | Who adds a reviewer when cases are overdue | [Decision map](skills/excalidraw-design/references/type-decision-map.md) | [Preview](docs/gallery-assets/decision-map.png) · [Editable file](docs/gallery-assets/decision-map.excalidraw) |
 | Which source tables feed the order-rate report | [Data lineage](skills/excalidraw-design/references/type-lineage.md) | [Preview](docs/gallery-assets/lineage.png) · [Editable file](docs/gallery-assets/lineage.excalidraw) |
-| How new and returning teams add up to weekly active teams | [Metric tree](skills/excalidraw-design/references/type-metric-tree.md) | [Preview](docs/gallery-assets/metric-tree.png) · [Editable file](docs/gallery-assets/metric-tree.excalidraw) |
+| Which lever moves weekly self-serve answers, and who owns each driver | [Metric tree](skills/excalidraw-design/references/type-metric-tree.md) | [Preview](docs/gallery-assets/metric-tree.png) · [Editable file](docs/gallery-assets/metric-tree.excalidraw) |
 | Where operations hands a triaged report to engineering | [Swimlane](skills/excalidraw-design/references/type-swimlane.md) | [Preview](docs/gallery-assets/swimlane.png) · [Editable file](docs/gallery-assets/swimlane.excalidraw) |
 
 The [gallery](docs/gallery.md) covers 57 diagram types, including 17 core guides for data product work. Each entry links the guide, a worked example in four formats, the source JSON, and a published reference for the diagram form. Use a plotting tool when readers need to compare exact values.
