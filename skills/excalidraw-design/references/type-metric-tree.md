@@ -1,5 +1,7 @@
 # Metric tree
 
+[Open the runnable example spec](../examples/metric-tree.json).
+
 **Best for:** decomposing one product or business outcome into the measurable drivers and levers that explain it. A metric tree is a model of the measurement logic, not a decorative hierarchy: every child should contribute to its parent through a stated formula or relationship.
 
 ## Layout conventions

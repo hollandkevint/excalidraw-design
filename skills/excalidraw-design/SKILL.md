@@ -6,7 +6,7 @@ description: Create editorial diagrams, infographics and whiteboard sketches as 
 # Excalidraw Design
 
 1. Identify the audience, the decision or question they bring, and the one sentence the visual should support. For a deck, use the action title from the `consulting-slides` skill and start with its exhibit selector.
-2. Choose a visual form from [the type catalog](references/catalog.json). Start with DPM Core for data product work. Read the selected reference before placing elements. Use `dataviz` or an exact-scale plotting tool when the audience must read or compare measured values.
+2. Choose a visual form from [the type catalog](references/catalog.json). Start with DPM Core for data product work. Open the runnable JSON example linked at the top of the selected guide. Use the rest of the guide for layout decisions. Use `dataviz` or an exact-scale plotting tool when the audience must read or compare measured values.
 3. Block the focal object, reading path, boundaries and supporting evidence. Use arrows for relationships with a clear direction. Keep labels short and give them enough space. Use the accent for the part that carries the claim.
 4. Author a [Diagram Spec](spec.md). Keep the source beside its derivatives so both editable surfaces can be rebuilt.
 5. Run `python3 scripts/diagram.py check <spec.json>`, then `python3 scripts/diagram.py render <spec.json> --out-dir <output-directory>` using the script path relative to this skill. Chromium or Chrome supplies PNG. Pass `--no-png` on a host without a browser.

@@ -1,6 +1,6 @@
 # Diagram Spec v1
 
-A UTF-8 JSON object. See the example specs for complete diagrams.
+A UTF-8 JSON object. Start with the [decision map](examples/decision-map.json) or choose a complete spec from the [examples directory](examples/).
 
 | Field | Format |
 |---|---|

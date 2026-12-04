@@ -1,138 +1,673 @@
 {
   "version": 1,
   "type": "metric-tree",
-  "claim": "Weekly active teams combine new and returning teams.",
+  "claim": "Certified metric coverage is the lever for weekly self-serve answers.",
   "profile": "neutral",
   "elements": [
     {
-      "id": "root",
+      "id": "outcome",
       "type": "roundRect",
-      "x": 320,
-      "y": 90,
-      "width": 240,
-      "height": 60,
-      "label": "Weekly active teams",
-      "role": "accent"
+      "x": 394.0,
+      "y": 0,
+      "width": 340,
+      "height": 143,
+      "role": "ink",
+      "fill": "paper",
+      "strokeWidth": 3
     },
     {
-      "id": "left",
-      "type": "roundRect",
-      "x": 80,
-      "y": 250,
-      "width": 220,
-      "height": 60,
-      "label": "New active teams",
-      "role": "surface"
-    },
-    {
-      "id": "right",
-      "type": "roundRect",
-      "x": 580,
-      "y": 250,
-      "width": 220,
-      "height": 60,
-      "label": "Retained active teams",
-      "role": "surface"
-    },
-    {
-      "id": "leaf1",
-      "type": "roundRect",
-      "x": 100,
-      "y": 390,
-      "width": 180,
-      "height": 56,
-      "label": "First workflows",
-      "role": "surface"
-    },
-    {
-      "id": "leaf2",
-      "type": "roundRect",
-      "x": 600,
-      "y": 390,
-      "width": 180,
-      "height": 56,
-      "label": "Repeat workflows",
-      "role": "surface"
-    },
-    {
-      "id": "a1",
-      "type": "arrow",
-      "points": [
-        [
-          440,
-          150
-        ],
-        [
-          210,
-          250
-        ]
-      ],
-      "from": "root",
-      "to": "left",
-      "role": "muted"
-    },
-    {
-      "id": "a2",
-      "type": "arrow",
-      "points": [
-        [
-          440,
-          150
-        ],
-        [
-          670,
-          250
-        ]
-      ],
-      "from": "root",
-      "to": "right",
-      "role": "muted"
-    },
-    {
-      "id": "a3",
-      "type": "arrow",
-      "points": [
-        [
-          190,
-          310
-        ],
-        [
-          190,
-          390
-        ]
-      ],
-      "from": "left",
-      "to": "leaf1",
-      "role": "muted"
-    },
-    {
-      "id": "a4",
-      "type": "arrow",
-      "points": [
-        [
-          690,
-          310
-        ],
-        [
-          690,
-          390
-        ]
-      ],
-      "from": "right",
-      "to": "leaf2",
-      "role": "muted"
-    },
-    {
-      "id": "sum",
+      "id": "outcome-tag",
       "type": "text",
-      "x": 400.0,
-      "y": 221,
-      "width": 38,
-      "height": 29,
-      "text": "+",
+      "x": 404.0,
+      "y": 12,
+      "width": 320,
+      "height": 25,
+      "text": "Outcome",
+      "fontSize": 20,
       "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "outcome-name",
+      "type": "text",
+      "x": 404.0,
+      "y": 41,
+      "width": 320,
+      "height": 34,
+      "text": "Self-serve answers",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "outcome-meta",
+      "type": "text",
+      "x": 404.0,
+      "y": 79,
+      "width": 320,
+      "height": 52,
+      "text": "answers per week · ↑\nOwner: DPM",
       "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "guardrail",
+      "type": "roundRect",
+      "x": 798,
+      "y": 0,
+      "width": 330,
+      "height": 143,
+      "role": "ink",
+      "fill": "paper",
+      "dash": true
+    },
+    {
+      "id": "guardrail-tag",
+      "type": "text",
+      "x": 808,
+      "y": 12,
+      "width": 310,
+      "height": 25,
+      "text": "Guardrail",
+      "fontSize": 20,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "guardrail-name",
+      "type": "text",
+      "x": 808,
+      "y": 41,
+      "width": 310,
+      "height": 34,
+      "text": "Wrong-number reports",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "guardrail-meta",
+      "type": "text",
+      "x": 808,
+      "y": 79,
+      "width": 310,
+      "height": 52,
+      "text": "reports per week · ↓\nOwner: Governance",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "active-users",
+      "type": "roundRect",
+      "x": 113.0,
+      "y": 215,
+      "width": 320,
+      "height": 114,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "active-users-name",
+      "type": "text",
+      "x": 123.0,
+      "y": 227,
+      "width": 300,
+      "height": 34,
+      "text": "Active users",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "active-users-meta",
+      "type": "text",
+      "x": 123.0,
+      "y": 265,
+      "width": 300,
+      "height": 52,
+      "text": "users per week · ↑\nOwner: Enablement",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "answers-per-user",
+      "type": "roundRect",
+      "x": 695.0,
+      "y": 215,
+      "width": 320,
+      "height": 114,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "answers-per-user-name",
+      "type": "text",
+      "x": 705.0,
+      "y": 227,
+      "width": 300,
+      "height": 34,
+      "text": "Answers per user",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "answers-per-user-meta",
+      "type": "text",
+      "x": 705.0,
+      "y": 265,
+      "width": 300,
+      "height": 52,
+      "text": "per active user · ↑\nOwner: DPM",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "new-users",
+      "type": "roundRect",
+      "x": 0,
+      "y": 401,
+      "width": 255,
+      "height": 114,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "new-users-name",
+      "type": "text",
+      "x": 10,
+      "y": 413,
+      "width": 235,
+      "height": 34,
+      "text": "New users",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "new-users-meta",
+      "type": "text",
+      "x": 10,
+      "y": 451,
+      "width": 235,
+      "height": 52,
+      "text": "users per week · ↑\nOwner: Enablement",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "returning-users",
+      "type": "roundRect",
+      "x": 291,
+      "y": 401,
+      "width": 255,
+      "height": 114,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "returning-users-name",
+      "type": "text",
+      "x": 301,
+      "y": 413,
+      "width": 235,
+      "height": 34,
+      "text": "Returning users",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "returning-users-meta",
+      "type": "text",
+      "x": 301,
+      "y": 451,
+      "width": 235,
+      "height": 52,
+      "text": "users per week · ↑\nOwner: DPM",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "questions-per-user",
+      "type": "roundRect",
+      "x": 582,
+      "y": 401,
+      "width": 255,
+      "height": 114,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "questions-per-user-name",
+      "type": "text",
+      "x": 592,
+      "y": 413,
+      "width": 235,
+      "height": 34,
+      "text": "Questions asked",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "questions-per-user-meta",
+      "type": "text",
+      "x": 592,
+      "y": 451,
+      "width": 235,
+      "height": 52,
+      "text": "per active user · ↑\nOwner: Analytics",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "answer-success",
+      "type": "roundRect",
+      "x": 873,
+      "y": 401,
+      "width": 255,
+      "height": 114,
+      "role": "ink",
+      "fill": "surface"
+    },
+    {
+      "id": "answer-success-name",
+      "type": "text",
+      "x": 883,
+      "y": 413,
+      "width": 235,
+      "height": 34,
+      "text": "Answer success",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "answer-success-meta",
+      "type": "text",
+      "x": 883,
+      "y": 451,
+      "width": 235,
+      "height": 52,
+      "text": "% of questions · ↑\nOwner: Data eng",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "lever",
+      "type": "roundRect",
+      "x": 873,
+      "y": 587,
+      "width": 255,
+      "height": 177,
+      "role": "accent",
+      "strokeWidth": 3
+    },
+    {
+      "id": "lever-tag",
+      "type": "text",
+      "x": 883,
+      "y": 599,
+      "width": 235,
+      "height": 25,
+      "text": "Lever we pull",
+      "fontSize": 20,
+      "align": "center",
       "role": "accent"
+    },
+    {
+      "id": "lever-name",
+      "type": "text",
+      "x": 883,
+      "y": 628,
+      "width": 235,
+      "height": 68,
+      "text": "Certified metric\ncoverage",
+      "fontSize": 27,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "lever-meta",
+      "type": "text",
+      "x": 883,
+      "y": 700,
+      "width": 235,
+      "height": 52,
+      "text": "% top questions · ↑\nOwner: Analytics eng",
+      "fontSize": 21,
+      "align": "center",
+      "role": "muted"
+    },
+    {
+      "id": "e-outcome-users",
+      "type": "arrow",
+      "points": [
+        [
+          564.0,
+          143
+        ],
+        [
+          564.0,
+          179
+        ],
+        [
+          273.0,
+          179
+        ],
+        [
+          273.0,
+          215
+        ]
+      ],
+      "from": "outcome",
+      "to": "active-users",
+      "role": "muted"
+    },
+    {
+      "id": "e-outcome-apu",
+      "type": "arrow",
+      "points": [
+        [
+          564.0,
+          143
+        ],
+        [
+          564.0,
+          179
+        ],
+        [
+          855.0,
+          179
+        ],
+        [
+          855.0,
+          215
+        ]
+      ],
+      "from": "outcome",
+      "to": "answers-per-user",
+      "role": "muted"
+    },
+    {
+      "id": "op-outcome",
+      "type": "text",
+      "x": 544.0,
+      "y": 251.0,
+      "width": 40,
+      "height": 42,
+      "text": "×",
+      "fontSize": 32,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "e-users-new",
+      "type": "arrow",
+      "points": [
+        [
+          273.0,
+          329
+        ],
+        [
+          273.0,
+          365
+        ],
+        [
+          127.5,
+          365
+        ],
+        [
+          127.5,
+          401
+        ]
+      ],
+      "from": "active-users",
+      "to": "new-users",
+      "role": "muted"
+    },
+    {
+      "id": "e-users-ret",
+      "type": "arrow",
+      "points": [
+        [
+          273.0,
+          329
+        ],
+        [
+          273.0,
+          365
+        ],
+        [
+          418.5,
+          365
+        ],
+        [
+          418.5,
+          401
+        ]
+      ],
+      "from": "active-users",
+      "to": "returning-users",
+      "role": "muted"
+    },
+    {
+      "id": "op-users",
+      "type": "text",
+      "x": 253.0,
+      "y": 437.0,
+      "width": 40,
+      "height": 42,
+      "text": "+",
+      "fontSize": 32,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "e-apu-qpu",
+      "type": "arrow",
+      "points": [
+        [
+          855.0,
+          329
+        ],
+        [
+          855.0,
+          365
+        ],
+        [
+          709.5,
+          365
+        ],
+        [
+          709.5,
+          401
+        ]
+      ],
+      "from": "answers-per-user",
+      "to": "questions-per-user",
+      "role": "muted"
+    },
+    {
+      "id": "e-apu-succ",
+      "type": "arrow",
+      "points": [
+        [
+          855.0,
+          329
+        ],
+        [
+          855.0,
+          365
+        ],
+        [
+          1000.5,
+          365
+        ],
+        [
+          1000.5,
+          401
+        ]
+      ],
+      "from": "answers-per-user",
+      "to": "answer-success",
+      "role": "muted"
+    },
+    {
+      "id": "op-apu",
+      "type": "text",
+      "x": 835.0,
+      "y": 437.0,
+      "width": 40,
+      "height": 42,
+      "text": "×",
+      "fontSize": 32,
+      "align": "center",
+      "role": "ink"
+    },
+    {
+      "id": "e-succ-lever",
+      "type": "arrow",
+      "points": [
+        [
+          1000.5,
+          515
+        ],
+        [
+          1000.5,
+          587
+        ]
+      ],
+      "from": "answer-success",
+      "to": "lever",
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "assumption-note",
+      "type": "text",
+      "x": 816.5,
+      "y": 539,
+      "width": 170,
+      "height": 25,
+      "text": "assumed driver",
+      "fontSize": 20,
+      "align": "right",
+      "role": "muted"
+    },
+    {
+      "id": "e-guardrail",
+      "type": "line",
+      "points": [
+        [
+          734.0,
+          71.5
+        ],
+        [
+          798,
+          71.5
+        ]
+      ],
+      "role": "muted",
+      "dash": true
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "x": 0,
+      "y": 617,
+      "width": 640,
+      "height": 81,
+      "text": "Solid arrow: formula. Dashed arrow: assumed driver.\n↑ higher is better. ↓ lower is better.\nSample model. No real data.",
+      "fontSize": 21,
+      "align": "left",
+      "role": "muted"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g-outcome",
+      "members": [
+        "outcome",
+        "outcome-tag",
+        "outcome-name",
+        "outcome-meta"
+      ]
+    },
+    {
+      "id": "g-guardrail",
+      "members": [
+        "guardrail",
+        "guardrail-tag",
+        "guardrail-name",
+        "guardrail-meta"
+      ]
+    },
+    {
+      "id": "g-active-users",
+      "members": [
+        "active-users",
+        "active-users-name",
+        "active-users-meta"
+      ]
+    },
+    {
+      "id": "g-answers-per-user",
+      "members": [
+        "answers-per-user",
+        "answers-per-user-name",
+        "answers-per-user-meta"
+      ]
+    },
+    {
+      "id": "g-new-users",
+      "members": [
+        "new-users",
+        "new-users-name",
+        "new-users-meta"
+      ]
+    },
+    {
+      "id": "g-returning-users",
+      "members": [
+        "returning-users",
+        "returning-users-name",
+        "returning-users-meta"
+      ]
+    },
+    {
+      "id": "g-questions-per-user",
+      "members": [
+        "questions-per-user",
+        "questions-per-user-name",
+        "questions-per-user-meta"
+      ]
+    },
+    {
+      "id": "g-answer-success",
+      "members": [
+        "answer-success",
+        "answer-success-name",
+        "answer-success-meta"
+      ]
+    },
+    {
+      "id": "g-lever",
+      "members": [
+        "lever",
+        "lever-tag",
+        "lever-name",
+        "lever-meta"
+      ]
     }
   ],
   "source": {

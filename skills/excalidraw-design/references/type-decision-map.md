@@ -1,5 +1,7 @@
 # Decision map
 
+[Open the runnable example spec](../examples/decision-map.json).
+
 **Best for:** making a consequential product or data decision explicit through a
 decision → metric → data source → owner chain. The decision map shows why the
 metric matters, which source supports it, and who is accountable for the next

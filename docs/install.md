@@ -98,8 +98,7 @@ codex plugin marketplace list
 codex plugin list
 ```
 
-The same marketplace can be added from GitHub after this repository is
-available there:
+You can also add the marketplace from GitHub.
 
 ```bash
 codex plugin marketplace add hollandkevint/excalidraw-design
@@ -170,9 +169,11 @@ The output is `dist/excalidraw-design-claude-skill.zip` with this shape:
 excalidraw-design/
   SKILL.md
   LICENSE
+  examples/
+  profiles/
   references/
   scripts/
-  profiles/
+  spec.md
 ```
 
 Open Claude → **Customize → Skills** → **+** → **Create skill** → **Upload a
