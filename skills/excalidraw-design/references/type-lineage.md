@@ -1,5 +1,7 @@
 # Data lineage
 
+[Open the runnable example spec](../examples/lineage.json).
+
 **Best for:** showing where a data asset, metric, feature, or decision input came from, how it was transformed, and which products or consumers depend on it. Lineage is about provenance and impact, not a generic architecture overview.
 
 ## Layout conventions

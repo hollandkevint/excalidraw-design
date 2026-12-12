@@ -1,19 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="784" height="500" viewBox="0 0 784 500">
-<title id="claim">Weekly active teams combine new and returning teams.</title><rect width="100%" height="100%" fill="#ffffff"/>
-<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Weekly active teams combine new and returning teams.</tspan></text>
-<rect x="272" y="112" width="240" height="60" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="2"/>
-<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="392" y="148.375">Weekly active teams</tspan></text>
-<rect x="32" y="272" width="220" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
-<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="142" y="308.375">New active teams</tspan></text>
-<rect x="532" y="272" width="220" height="60" rx="12" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
-<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="642" y="308.375">Retained active teams</tspan></text>
-<rect x="52" y="412" width="180" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
-<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="142" y="446.375">First workflows</tspan></text>
-<rect x="552" y="412" width="180" height="56" rx="11.2" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
-<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" xml:space="preserve"><tspan x="642" y="446.375">Repeat workflows</tspan></text>
-<polyline points="392,172 162,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="174.061,272.154 162,272 170.114,263.075" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="392,172 622,272" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="613.886,263.075 622,272 609.939,272.154" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="142,332 142,412" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="146.95,401 142,412 137.05,401" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="642,332 642,412" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="646.95,401 642,412 637.05,401" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text fill="#155d8c" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="371" y="264">+</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="claim" width="1192" height="908" viewBox="0 0 1192 908">
+<title id="claim">Certified metric coverage is the lever for weekly self-serve answers.</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" xml:space="preserve"><tspan x="32" y="58">Certified metric coverage is the lever for weekly self-serve answers.</tspan></text>
+<rect x="426" y="112" width="340" height="143" rx="12" fill="#ffffff" stroke="#202a36" stroke-width="3"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" xml:space="preserve"><tspan x="596" y="144">Outcome</tspan></text>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="596" y="180">Self-serve answers</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="596" y="212">answers per week · ↑</tspan><tspan x="596" y="238.25">Owner: DPM</tspan></text>
+<rect x="830" y="112" width="330" height="143" rx="12" fill="#ffffff" stroke="#202a36" stroke-width="2" stroke-dasharray="6 5"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" xml:space="preserve"><tspan x="995" y="144">Guardrail</tspan></text>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="995" y="180">Wrong-number reports</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="995" y="212">reports per week · ↓</tspan><tspan x="995" y="238.25">Owner: Governance</tspan></text>
+<rect x="145" y="327" width="320" height="114" rx="12" fill="#edf2f6" stroke="#202a36" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="305" y="366">Active users</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="305" y="398">users per week · ↑</tspan><tspan x="305" y="424.25">Owner: Enablement</tspan></text>
+<rect x="727" y="327" width="320" height="114" rx="12" fill="#edf2f6" stroke="#202a36" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="887" y="366">Answers per user</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="887" y="398">per active user · ↑</tspan><tspan x="887" y="424.25">Owner: DPM</tspan></text>
+<rect x="32" y="513" width="255" height="114" rx="12" fill="#edf2f6" stroke="#202a36" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="159.5" y="552">New users</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="159.5" y="584">users per week · ↑</tspan><tspan x="159.5" y="610.25">Owner: Enablement</tspan></text>
+<rect x="323" y="513" width="255" height="114" rx="12" fill="#edf2f6" stroke="#202a36" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="450.5" y="552">Returning users</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="450.5" y="584">users per week · ↑</tspan><tspan x="450.5" y="610.25">Owner: DPM</tspan></text>
+<rect x="614" y="513" width="255" height="114" rx="12" fill="#edf2f6" stroke="#202a36" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="741.5" y="552">Questions asked</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="741.5" y="584">per active user · ↑</tspan><tspan x="741.5" y="610.25">Owner: Analytics</tspan></text>
+<rect x="905" y="513" width="255" height="114" rx="12" fill="#edf2f6" stroke="#202a36" stroke-width="2"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="1032.5" y="552">Answer success</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="1032.5" y="584">% of questions · ↑</tspan><tspan x="1032.5" y="610.25">Owner: Data eng</tspan></text>
+<rect x="905" y="699" width="255" height="177" rx="12" fill="#e3f1fa" stroke="#155d8c" stroke-width="3"/>
+<text fill="#155d8c" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" xml:space="preserve"><tspan x="1032.5" y="731">Lever we pull</tspan></text>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="27" text-anchor="middle" xml:space="preserve"><tspan x="1032.5" y="767">Certified metric</tspan><tspan x="1032.5" y="800.75">coverage</tspan></text>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" xml:space="preserve"><tspan x="1032.5" y="833">% top questions · ↑</tspan><tspan x="1032.5" y="859.25">Owner: Analytics eng</tspan></text>
+<polyline points="596,255 596,291 305,291 305,327" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="309.95,316 305,327 300.05,316" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="596,255 596,291 887,291 887,327" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="891.95,316 887,327 882.05,316" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="32" text-anchor="middle" xml:space="preserve"><tspan x="596" y="395">×</tspan></text>
+<polyline points="305,441 305,477 159.5,477 159.5,513" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="164.45,502 159.5,513 154.55,502" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305,441 305,477 450.5,477 450.5,513" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="455.45,502 450.5,513 445.55,502" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="32" text-anchor="middle" xml:space="preserve"><tspan x="305" y="581">+</tspan></text>
+<polyline points="887,441 887,477 741.5,477 741.5,513" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="746.45,502 741.5,513 736.55,502" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="887,441 887,477 1032.5,477 1032.5,513" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="1037.45,502 1032.5,513 1027.55,502" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#202a36" font-family="Helvetica, Arial, sans-serif" font-size="32" text-anchor="middle" xml:space="preserve"><tspan x="887" y="581">×</tspan></text>
+<polyline points="1032.5,627 1032.5,699" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="1037.45,688 1032.5,699 1027.55,688" fill="none" stroke="#4f5d70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="end" xml:space="preserve"><tspan x="1018.5" y="671">assumed driver</tspan></text>
+<polyline points="766,183.5 830,183.5" fill="transparent" stroke="#4f5d70" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+<text fill="#4f5d70" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="start" xml:space="preserve"><tspan x="32" y="750">Solid arrow: formula. Dashed arrow: assumed driver.</tspan><tspan x="32" y="776.25">↑ higher is better. ↓ lower is better.</tspan><tspan x="32" y="802.5">Sample model. No real data.</tspan></text>
 </svg>

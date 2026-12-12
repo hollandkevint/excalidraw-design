@@ -1,34 +1,67 @@
 # Excalidraw Design
 
-Editable diagrams for data product teams.
+**A diagram reference library and agent skill for Excalidraw.** Choose a diagram, edit the worked example, or give an AI agent the same guide and ask it to draw your version.
 
-Use a decision map to show who acts when a metric crosses a threshold. Use a lineage diagram to trace a figure back to its source, or a metric tree to show which inputs can move an outcome. Each guide explains when to choose that diagram and what to leave out. The catalog includes 57 types and 17 guides for data product work. [Browse the gallery](docs/gallery.md).
+I like thinking in diagrams. Four boxes are still enough for me to get the arrows wrong. Start with what the diagram needs to explain.
 
-Write one Diagram Spec and render it to an editable Excalidraw scene. Export PNG and SVG for a deck or document, or layered HTML for a Paper handoff.
+## Find a diagram
 
-![A decision map linking a staffing rule to its metric, data source and owner](docs/gallery-assets/decision-map.png)
+| If you need to explain… | Read the guide | Try the example |
+|---|---|---|
+| Who adds a reviewer when cases are overdue | [Decision map](skills/excalidraw-design/references/type-decision-map.md) | [Preview](docs/gallery-assets/decision-map.png) · [Editable file](docs/gallery-assets/decision-map.excalidraw) |
+| Which source tables feed the order-rate report | [Data lineage](skills/excalidraw-design/references/type-lineage.md) | [Preview](docs/gallery-assets/lineage.png) · [Editable file](docs/gallery-assets/lineage.excalidraw) |
+| Which lever moves weekly self-serve answers, and who owns each driver | [Metric tree](skills/excalidraw-design/references/type-metric-tree.md) | [Preview](docs/gallery-assets/metric-tree.png) · [Editable file](docs/gallery-assets/metric-tree.excalidraw) |
+| Where operations hands a triaged report to engineering | [Swimlane](skills/excalidraw-design/references/type-swimlane.md) | [Preview](docs/gallery-assets/swimlane.png) · [Editable file](docs/gallery-assets/swimlane.excalidraw) |
 
-The example maps a staffing decision from the trigger to the data source and the person who acts. [Decision map guide](skills/excalidraw-design/references/type-decision-map.md) · [Editable example](docs/gallery-assets/decision-map.excalidraw).
+The [gallery](docs/gallery.md) covers 57 diagram types, including 17 core guides for data product work. Each entry links the guide, a worked example in four formats, the source JSON, and a published reference for the diagram form. Use a plotting tool when readers need to compare exact values.
 
-## Use it
+## Open an example in Excalidraw
 
-- [Install on your agent](docs/install.md)
-- [Write a Diagram Spec](skills/excalidraw-design/spec.md)
-- [Use a shared brand profile](docs/profiles.md)
-- [Open in Paper](docs/paper.md) or [use a live Excalidraw canvas](docs/excalidraw-mcp.md)
+Download the [decision map scene](docs/gallery-assets/decision-map.excalidraw) from GitHub and open it in [Excalidraw](https://excalidraw.com/). Change the staffing rule, the source, or the owner right on the canvas. You can do this without installing the skill.
 
-In Claude Code, run `/plugin install excalidraw-design --marketplace hollandkevint/excalidraw-design`. The install guide covers Codex, Gemini CLI, the plain skill installer and the Claude.ai ZIP.
+![Illustrative decision map. The operations lead adds a reviewer when more than 20 cases have been open for over 24 hours. The map names the case event log as the source.](docs/gallery-assets/decision-map.png)
 
-Try the medallion example from the repo root. Python 3.10+ is required. PNG export uses Chromium or Chrome.
+## Give the guides to an agent
+
+For example, install the plain skill in the project you're using with Codex. Start a new session after installing.
 
 ```bash
-python3 skills/excalidraw-design/scripts/diagram.py types
-python3 skills/excalidraw-design/scripts/diagram.py check skills/excalidraw-design/examples/medallion.json
-python3 skills/excalidraw-design/scripts/diagram.py render skills/excalidraw-design/examples/medallion.json --out-dir build
+npx skills add hollandkevint/excalidraw-design --skill excalidraw-design -a codex -y
 ```
 
-Open `build/medallion.excalidraw` in Excalidraw or an editor with native scene support. Keep the spec if you need to regenerate exports. Data Product Operator routes requests for editorial diagrams here from its `data-storytelling` skill. For exact-scale charts, use `dataviz` or a plotting tool.
+The [install guide](docs/install.md) has commands for Claude Code, Codex plugins, Gemini CLI, and the Claude.ai ZIP. Then give your agent a question and the facts the diagram should carry.
+
+```text
+Use Excalidraw Design to map when the operations lead adds a reviewer.
+The lead acts when more than 20 cases have been open for over 24 hours.
+The count comes from the case event log. This is an illustrative example.
+Check the Diagram Spec and return it with an editable Excalidraw file and an SVG.
+```
+
+Compare the result with the [decision map guide](skills/excalidraw-design/references/type-decision-map.md) and [worked spec](skills/excalidraw-design/examples/decision-map.json). Check that the rule, source, and owner are all visible.
+
+## Render a spec locally
+
+A [Diagram Spec](skills/excalidraw-design/spec.md) is the JSON source you can keep and rerender. From a terminal with Git and Python 3.10 or later, run the same decision map without a browser.
+
+```bash
+git clone https://github.com/hollandkevint/excalidraw-design.git
+cd excalidraw-design
+python3 skills/excalidraw-design/scripts/diagram.py check skills/excalidraw-design/examples/decision-map.json
+python3 skills/excalidraw-design/scripts/diagram.py render skills/excalidraw-design/examples/decision-map.json --no-png --out-dir build
+```
+
+Expect `decision-map.excalidraw`, `decision-map.svg`, and `decision-map.html` in `build/`. With Chromium or Chrome installed, remove `--no-png` to generate the PNG too. Edit the JSON and rerun the command when you want matching exports. Canvas edits stay in the scene you save from Excalidraw.
+
+| For this job | Decision map output |
+|---|---|
+| Edit the shapes, labels, and arrows | [Excalidraw scene](docs/gallery-assets/decision-map.excalidraw) |
+| Drop an image into a slide or document | [PNG](docs/gallery-assets/decision-map.png) · [SVG](docs/gallery-assets/decision-map.svg) |
+| Hand off text and shapes as layers | [HTML source](docs/gallery-assets/decision-map.html) · [Paper walkthrough](docs/paper.md) |
+| Show it in a compatible agent's live Excalidraw view | [MCP walkthrough with the same scene](docs/excalidraw-mcp.md) |
+
+To change the look, try the [brand profile example](docs/profiles.md#try-a-profile-on-the-decision-map). Data Product Operator can route diagram requests here through its [data storytelling skill](https://github.com/hollandkevint/data-product-operator/blob/main/skills/data-storytelling/SKILL.md).
 
 ## Credits
 
-The diagram vocabulary and design guidance come from [Cathryn Lavery's Diagram Design](https://github.com/cathrynlavery/diagram-design). The shared profile format, checker and packaging build on patterns from [Mitchell Stares's Draw.io Design](https://github.com/MitchStares/drawio-design). Licensed under [MIT](LICENSE).
+The diagram vocabulary and design guidance come from [Cathryn Lavery's Diagram Design](https://github.com/cathrynlavery/diagram-design). The shared profile format, checker, and packaging build on [Mitchell Stares's Draw.io Design](https://github.com/MitchStares/drawio-design). [MIT license](LICENSE).
